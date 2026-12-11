@@ -1,0 +1,13 @@
+# Minimum versions; the notebooks were tested with Python 3.14 (see README)
+pandas>=2.2
+numpy
+requests
+pymongo
+SQLAlchemy>=2.0
+psycopg2-binary
+matplotlib>=3.9   # boxplot(tick_labels=...)
+scipy
+statsmodels
+plotly
+dash>=2.11        # app.run(jupyter_mode=...)
+jupyter
