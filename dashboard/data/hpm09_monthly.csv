@@ -1,0 +1,4561 @@
+month_date,region,property_type,rppi
+2010-01-01,Border,houses,172.3
+2010-02-01,Border,houses,170.0
+2010-03-01,Border,houses,169.1
+2010-04-01,Border,houses,164.3
+2010-05-01,Border,houses,159.8
+2010-06-01,Border,houses,156.5
+2010-07-01,Border,houses,156.0
+2010-08-01,Border,houses,155.7
+2010-09-01,Border,houses,154.6
+2010-10-01,Border,houses,151.5
+2010-11-01,Border,houses,148.7
+2010-12-01,Border,houses,147.8
+2011-01-01,Border,houses,149.8
+2011-02-01,Border,houses,149.6
+2011-03-01,Border,houses,147.4
+2011-04-01,Border,houses,147.5
+2011-05-01,Border,houses,144.4
+2011-06-01,Border,houses,136.5
+2011-07-01,Border,houses,134.2
+2011-08-01,Border,houses,125.8
+2011-09-01,Border,houses,120.2
+2011-10-01,Border,houses,114.4
+2011-11-01,Border,houses,113.4
+2011-12-01,Border,houses,113.9
+2012-01-01,Border,houses,111.9
+2012-02-01,Border,houses,107.8
+2012-03-01,Border,houses,112.3
+2012-04-01,Border,houses,111.3
+2012-05-01,Border,houses,111.5
+2012-06-01,Border,houses,107.8
+2012-07-01,Border,houses,106.7
+2012-08-01,Border,houses,103.0
+2012-09-01,Border,houses,99.8
+2012-10-01,Border,houses,100.0
+2012-11-01,Border,houses,97.6
+2012-12-01,Border,houses,96.1
+2013-01-01,Border,houses,90.6
+2013-02-01,Border,houses,88.8
+2013-03-01,Border,houses,86.7
+2013-04-01,Border,houses,87.7
+2013-05-01,Border,houses,87.3
+2013-06-01,Border,houses,86.8
+2013-07-01,Border,houses,89.5
+2013-08-01,Border,houses,89.9
+2013-09-01,Border,houses,91.6
+2013-10-01,Border,houses,91.5
+2013-11-01,Border,houses,92.1
+2013-12-01,Border,houses,91.0
+2014-01-01,Border,houses,88.0
+2014-02-01,Border,houses,87.9
+2014-03-01,Border,houses,86.5
+2014-04-01,Border,houses,88.4
+2014-05-01,Border,houses,90.8
+2014-06-01,Border,houses,87.7
+2014-07-01,Border,houses,87.8
+2014-08-01,Border,houses,90.3
+2014-09-01,Border,houses,90.9
+2014-10-01,Border,houses,93.2
+2014-11-01,Border,houses,94.4
+2014-12-01,Border,houses,95.2
+2015-01-01,Border,houses,94.6
+2015-02-01,Border,houses,95.0
+2015-03-01,Border,houses,95.7
+2015-04-01,Border,houses,95.9
+2015-05-01,Border,houses,96.6
+2015-06-01,Border,houses,98.4
+2015-07-01,Border,houses,99.8
+2015-08-01,Border,houses,103.0
+2015-09-01,Border,houses,104.5
+2015-10-01,Border,houses,105.2
+2015-11-01,Border,houses,105.1
+2015-12-01,Border,houses,106.2
+2016-01-01,Border,houses,108.2
+2016-02-01,Border,houses,105.2
+2016-03-01,Border,houses,105.5
+2016-04-01,Border,houses,106.7
+2016-05-01,Border,houses,107.9
+2016-06-01,Border,houses,108.6
+2016-07-01,Border,houses,108.9
+2016-08-01,Border,houses,109.7
+2016-09-01,Border,houses,110.7
+2016-10-01,Border,houses,111.2
+2016-11-01,Border,houses,112.8
+2016-12-01,Border,houses,113.2
+2017-01-01,Border,houses,114.2
+2017-02-01,Border,houses,118.1
+2017-03-01,Border,houses,117.4
+2017-04-01,Border,houses,117.4
+2017-05-01,Border,houses,119.2
+2017-06-01,Border,houses,119.0
+2017-07-01,Border,houses,119.5
+2017-08-01,Border,houses,121.5
+2017-09-01,Border,houses,123.4
+2017-10-01,Border,houses,123.1
+2017-11-01,Border,houses,127.6
+2017-12-01,Border,houses,129.8
+2018-01-01,Border,houses,130.1
+2018-02-01,Border,houses,129.3
+2018-03-01,Border,houses,128.2
+2018-04-01,Border,houses,126.8
+2018-05-01,Border,houses,123.3
+2018-06-01,Border,houses,124.5
+2018-07-01,Border,houses,125.0
+2018-08-01,Border,houses,128.0
+2018-09-01,Border,houses,131.1
+2018-10-01,Border,houses,134.0
+2018-11-01,Border,houses,134.5
+2018-12-01,Border,houses,137.3
+2019-01-01,Border,houses,136.1
+2019-02-01,Border,houses,136.5
+2019-03-01,Border,houses,139.6
+2019-04-01,Border,houses,140.3
+2019-05-01,Border,houses,142.1
+2019-06-01,Border,houses,142.3
+2019-07-01,Border,houses,144.3
+2019-08-01,Border,houses,144.4
+2019-09-01,Border,houses,146.0
+2019-10-01,Border,houses,146.5
+2019-11-01,Border,houses,146.2
+2019-12-01,Border,houses,145.4
+2020-01-01,Border,houses,146.3
+2020-02-01,Border,houses,147.3
+2020-03-01,Border,houses,145.3
+2020-04-01,Border,houses,143.2
+2020-05-01,Border,houses,142.9
+2020-06-01,Border,houses,140.3
+2020-07-01,Border,houses,141.1
+2020-08-01,Border,houses,138.6
+2020-09-01,Border,houses,140.0
+2020-10-01,Border,houses,140.9
+2020-11-01,Border,houses,143.3
+2020-12-01,Border,houses,145.3
+2021-01-01,Border,houses,148.1
+2021-02-01,Border,houses,147.9
+2021-03-01,Border,houses,151.1
+2021-04-01,Border,houses,154.6
+2021-05-01,Border,houses,156.6
+2021-06-01,Border,houses,159.3
+2021-07-01,Border,houses,163.2
+2021-08-01,Border,houses,167.9
+2021-09-01,Border,houses,172.0
+2021-10-01,Border,houses,173.9
+2021-11-01,Border,houses,176.7
+2021-12-01,Border,houses,179.5
+2022-01-01,Border,houses,183.8
+2022-02-01,Border,houses,187.1
+2022-03-01,Border,houses,188.7
+2022-04-01,Border,houses,191.1
+2022-05-01,Border,houses,190.5
+2022-06-01,Border,houses,191.3
+2022-07-01,Border,houses,192.4
+2022-08-01,Border,houses,192.9
+2022-09-01,Border,houses,193.9
+2022-10-01,Border,houses,193.8
+2022-11-01,Border,houses,196.9
+2022-12-01,Border,houses,199.8
+2023-01-01,Border,houses,201.4
+2023-02-01,Border,houses,203.2
+2023-03-01,Border,houses,201.7
+2023-04-01,Border,houses,198.9
+2023-05-01,Border,houses,199.2
+2023-06-01,Border,houses,197.8
+2023-07-01,Border,houses,197.4
+2023-08-01,Border,houses,197.9
+2023-09-01,Border,houses,200.5
+2023-10-01,Border,houses,203.3
+2023-11-01,Border,houses,206.0
+2023-12-01,Border,houses,206.3
+2024-01-01,Border,houses,206.8
+2024-02-01,Border,houses,206.0
+2024-03-01,Border,houses,206.2
+2024-04-01,Border,houses,209.8
+2024-05-01,Border,houses,212.4
+2024-06-01,Border,houses,216.5
+2024-07-01,Border,houses,221.2
+2024-08-01,Border,houses,229.2
+2024-09-01,Border,houses,231.4
+2024-10-01,Border,houses,232.4
+2024-11-01,Border,houses,232.8
+2024-12-01,Border,houses,235.4
+2025-01-01,Border,houses,233.1
+2025-02-01,Border,houses,233.5
+2025-03-01,Border,houses,231.9
+2025-04-01,Border,houses,233.0
+2025-05-01,Border,houses,233.2
+2025-06-01,Border,houses,237.4
+2025-07-01,Border,houses,239.0
+2025-08-01,Border,houses,244.0
+2025-09-01,Border,houses,243.9
+2025-10-01,Border,houses,247.1
+2025-11-01,Border,houses,248.4
+2025-12-01,Border,houses,253.5
+2026-01-01,Border,houses,254.3
+2026-02-01,Border,houses,256.4
+2026-03-01,Border,houses,255.7
+2026-04-01,Border,houses,257.5
+2026-05-01,Border,houses,260.2
+2026-06-01,Border,houses,261.3
+2026-07-01,Border,houses,263.5
+2026-08-01,Border,houses,265.5
+2026-09-01,Border,houses,265.1
+2005-01-01,Dublin,all residential properties,118.5
+2005-02-01,Dublin,all residential properties,121.0
+2005-03-01,Dublin,all residential properties,121.9
+2005-04-01,Dublin,all residential properties,122.7
+2005-05-01,Dublin,all residential properties,123.7
+2005-06-01,Dublin,all residential properties,123.8
+2005-07-01,Dublin,all residential properties,125.3
+2005-08-01,Dublin,all residential properties,127.7
+2005-09-01,Dublin,all residential properties,130.0
+2005-10-01,Dublin,all residential properties,133.7
+2005-11-01,Dublin,all residential properties,135.4
+2005-12-01,Dublin,all residential properties,136.2
+2006-01-01,Dublin,all residential properties,136.8
+2006-02-01,Dublin,all residential properties,137.9
+2006-03-01,Dublin,all residential properties,138.7
+2006-04-01,Dublin,all residential properties,141.3
+2006-05-01,Dublin,all residential properties,145.0
+2006-06-01,Dublin,all residential properties,148.7
+2006-07-01,Dublin,all residential properties,153.4
+2006-08-01,Dublin,all residential properties,157.9
+2006-09-01,Dublin,all residential properties,158.2
+2006-10-01,Dublin,all residential properties,159.3
+2006-11-01,Dublin,all residential properties,158.7
+2006-12-01,Dublin,all residential properties,158.9
+2007-01-01,Dublin,all residential properties,159.2
+2007-02-01,Dublin,all residential properties,160.0
+2007-03-01,Dublin,all residential properties,158.5
+2007-04-01,Dublin,all residential properties,158.8
+2007-05-01,Dublin,all residential properties,157.2
+2007-06-01,Dublin,all residential properties,157.6
+2007-07-01,Dublin,all residential properties,158.5
+2007-08-01,Dublin,all residential properties,157.7
+2007-09-01,Dublin,all residential properties,157.9
+2007-10-01,Dublin,all residential properties,158.0
+2007-11-01,Dublin,all residential properties,156.6
+2007-12-01,Dublin,all residential properties,154.6
+2008-01-01,Dublin,all residential properties,151.1
+2008-02-01,Dublin,all residential properties,150.2
+2008-03-01,Dublin,all residential properties,149.5
+2008-04-01,Dublin,all residential properties,149.5
+2008-05-01,Dublin,all residential properties,149.5
+2008-06-01,Dublin,all residential properties,148.1
+2008-07-01,Dublin,all residential properties,146.2
+2008-08-01,Dublin,all residential properties,144.2
+2008-09-01,Dublin,all residential properties,139.3
+2008-10-01,Dublin,all residential properties,134.4
+2008-11-01,Dublin,all residential properties,130.6
+2008-12-01,Dublin,all residential properties,128.0
+2009-01-01,Dublin,all residential properties,124.4
+2009-02-01,Dublin,all residential properties,118.9
+2009-03-01,Dublin,all residential properties,114.5
+2009-04-01,Dublin,all residential properties,110.1
+2009-05-01,Dublin,all residential properties,107.7
+2009-06-01,Dublin,all residential properties,106.4
+2009-07-01,Dublin,all residential properties,105.4
+2009-08-01,Dublin,all residential properties,105.5
+2009-09-01,Dublin,all residential properties,105.0
+2009-10-01,Dublin,all residential properties,102.7
+2009-11-01,Dublin,all residential properties,100.7
+2009-12-01,Dublin,all residential properties,98.5
+2010-01-01,Dublin,all residential properties,96.1
+2010-02-01,Dublin,all residential properties,93.9
+2010-03-01,Dublin,all residential properties,91.8
+2010-04-01,Dublin,all residential properties,91.6
+2010-05-01,Dublin,all residential properties,90.7
+2010-06-01,Dublin,all residential properties,89.5
+2010-07-01,Dublin,all residential properties,88.8
+2010-08-01,Dublin,all residential properties,89.3
+2010-09-01,Dublin,all residential properties,89.1
+2010-10-01,Dublin,all residential properties,87.7
+2010-11-01,Dublin,all residential properties,85.9
+2010-12-01,Dublin,all residential properties,84.4
+2011-01-01,Dublin,all residential properties,83.5
+2011-02-01,Dublin,all residential properties,81.8
+2011-03-01,Dublin,all residential properties,79.5
+2011-04-01,Dublin,all residential properties,78.9
+2011-05-01,Dublin,all residential properties,77.6
+2011-06-01,Dublin,all residential properties,76.5
+2011-07-01,Dublin,all residential properties,75.4
+2011-08-01,Dublin,all residential properties,73.9
+2011-09-01,Dublin,all residential properties,71.8
+2011-10-01,Dublin,all residential properties,70.4
+2011-11-01,Dublin,all residential properties,68.9
+2011-12-01,Dublin,all residential properties,67.6
+2012-01-01,Dublin,all residential properties,66.4
+2012-02-01,Dublin,all residential properties,64.6
+2012-03-01,Dublin,all residential properties,65.1
+2012-04-01,Dublin,all residential properties,64.8
+2012-05-01,Dublin,all residential properties,64.8
+2012-06-01,Dublin,all residential properties,65.1
+2012-07-01,Dublin,all residential properties,66.5
+2012-08-01,Dublin,all residential properties,67.4
+2012-09-01,Dublin,all residential properties,68.1
+2012-10-01,Dublin,all residential properties,68.8
+2012-11-01,Dublin,all residential properties,69.2
+2012-12-01,Dublin,all residential properties,70.0
+2013-01-01,Dublin,all residential properties,69.4
+2013-02-01,Dublin,all residential properties,68.2
+2013-03-01,Dublin,all residential properties,67.8
+2013-04-01,Dublin,all residential properties,68.6
+2013-05-01,Dublin,all residential properties,69.1
+2013-06-01,Dublin,all residential properties,71.6
+2013-07-01,Dublin,all residential properties,74.2
+2013-08-01,Dublin,all residential properties,76.0
+2013-09-01,Dublin,all residential properties,77.4
+2013-10-01,Dublin,all residential properties,77.9
+2013-11-01,Dublin,all residential properties,78.8
+2013-12-01,Dublin,all residential properties,79.8
+2014-01-01,Dublin,all residential properties,80.1
+2014-02-01,Dublin,all residential properties,80.5
+2014-03-01,Dublin,all residential properties,81.8
+2014-04-01,Dublin,all residential properties,84.2
+2014-05-01,Dublin,all residential properties,87.2
+2014-06-01,Dublin,all residential properties,90.8
+2014-07-01,Dublin,all residential properties,94.5
+2014-08-01,Dublin,all residential properties,96.6
+2014-09-01,Dublin,all residential properties,99.0
+2014-10-01,Dublin,all residential properties,99.5
+2014-11-01,Dublin,all residential properties,99.3
+2014-12-01,Dublin,all residential properties,97.9
+2015-01-01,Dublin,all residential properties,98.3
+2015-02-01,Dublin,all residential properties,97.9
+2015-03-01,Dublin,all residential properties,97.8
+2015-04-01,Dublin,all residential properties,97.9
+2015-05-01,Dublin,all residential properties,98.5
+2015-06-01,Dublin,all residential properties,99.9
+2015-07-01,Dublin,all residential properties,100.4
+2015-08-01,Dublin,all residential properties,101.4
+2015-09-01,Dublin,all residential properties,101.4
+2015-10-01,Dublin,all residential properties,102.6
+2015-11-01,Dublin,all residential properties,102.2
+2015-12-01,Dublin,all residential properties,101.6
+2016-01-01,Dublin,all residential properties,103.1
+2016-02-01,Dublin,all residential properties,102.3
+2016-03-01,Dublin,all residential properties,102.6
+2016-04-01,Dublin,all residential properties,103.2
+2016-05-01,Dublin,all residential properties,102.9
+2016-06-01,Dublin,all residential properties,103.1
+2016-07-01,Dublin,all residential properties,104.4
+2016-08-01,Dublin,all residential properties,106.0
+2016-09-01,Dublin,all residential properties,107.6
+2016-10-01,Dublin,all residential properties,107.9
+2016-11-01,Dublin,all residential properties,109.1
+2016-12-01,Dublin,all residential properties,108.4
+2017-01-01,Dublin,all residential properties,109.0
+2017-02-01,Dublin,all residential properties,109.3
+2017-03-01,Dublin,all residential properties,110.0
+2017-04-01,Dublin,all residential properties,109.2
+2017-05-01,Dublin,all residential properties,112.0
+2017-06-01,Dublin,all residential properties,114.1
+2017-07-01,Dublin,all residential properties,116.7
+2017-08-01,Dublin,all residential properties,118.4
+2017-09-01,Dublin,all residential properties,119.7
+2017-10-01,Dublin,all residential properties,120.3
+2017-11-01,Dublin,all residential properties,120.6
+2017-12-01,Dublin,all residential properties,121.1
+2018-01-01,Dublin,all residential properties,121.8
+2018-02-01,Dublin,all residential properties,122.9
+2018-03-01,Dublin,all residential properties,122.8
+2018-04-01,Dublin,all residential properties,123.3
+2018-05-01,Dublin,all residential properties,124.2
+2018-06-01,Dublin,all residential properties,124.4
+2018-07-01,Dublin,all residential properties,125.3
+2018-08-01,Dublin,all residential properties,126.3
+2018-09-01,Dublin,all residential properties,127.3
+2018-10-01,Dublin,all residential properties,127.7
+2018-11-01,Dublin,all residential properties,126.8
+2018-12-01,Dublin,all residential properties,125.8
+2019-01-01,Dublin,all residential properties,125.1
+2019-02-01,Dublin,all residential properties,124.7
+2019-03-01,Dublin,all residential properties,123.9
+2019-04-01,Dublin,all residential properties,123.9
+2019-05-01,Dublin,all residential properties,124.2
+2019-06-01,Dublin,all residential properties,124.5
+2019-07-01,Dublin,all residential properties,125.3
+2019-08-01,Dublin,all residential properties,125.8
+2019-09-01,Dublin,all residential properties,125.9
+2019-10-01,Dublin,all residential properties,125.9
+2019-11-01,Dublin,all residential properties,125.6
+2019-12-01,Dublin,all residential properties,123.6
+2020-01-01,Dublin,all residential properties,124.5
+2020-02-01,Dublin,all residential properties,124.6
+2020-03-01,Dublin,all residential properties,124.7
+2020-04-01,Dublin,all residential properties,124.2
+2020-05-01,Dublin,all residential properties,123.9
+2020-06-01,Dublin,all residential properties,123.7
+2020-07-01,Dublin,all residential properties,123.5
+2020-08-01,Dublin,all residential properties,123.6
+2020-09-01,Dublin,all residential properties,123.7
+2020-10-01,Dublin,all residential properties,124.3
+2020-11-01,Dublin,all residential properties,124.8
+2020-12-01,Dublin,all residential properties,125.4
+2021-01-01,Dublin,all residential properties,125.7
+2021-02-01,Dublin,all residential properties,126.4
+2021-03-01,Dublin,all residential properties,127.6
+2021-04-01,Dublin,all residential properties,128.8
+2021-05-01,Dublin,all residential properties,129.9
+2021-06-01,Dublin,all residential properties,131.6
+2021-07-01,Dublin,all residential properties,133.5
+2021-08-01,Dublin,all residential properties,136.3
+2021-09-01,Dublin,all residential properties,138.1
+2021-10-01,Dublin,all residential properties,139.3
+2021-11-01,Dublin,all residential properties,140.7
+2021-12-01,Dublin,all residential properties,141.5
+2022-01-01,Dublin,all residential properties,142.2
+2022-02-01,Dublin,all residential properties,143.1
+2022-03-01,Dublin,all residential properties,143.6
+2022-04-01,Dublin,all residential properties,143.9
+2022-05-01,Dublin,all residential properties,144.9
+2022-06-01,Dublin,all residential properties,146.6
+2022-07-01,Dublin,all residential properties,147.8
+2022-08-01,Dublin,all residential properties,149.6
+2022-09-01,Dublin,all residential properties,150.9
+2022-10-01,Dublin,all residential properties,150.8
+2022-11-01,Dublin,all residential properties,150.4
+2022-12-01,Dublin,all residential properties,149.9
+2023-01-01,Dublin,all residential properties,148.3
+2023-02-01,Dublin,all residential properties,147.6
+2023-03-01,Dublin,all residential properties,146.3
+2023-04-01,Dublin,all residential properties,145.1
+2023-05-01,Dublin,all residential properties,144.8
+2023-06-01,Dublin,all residential properties,145.4
+2023-07-01,Dublin,all residential properties,145.9
+2023-08-01,Dublin,all residential properties,146.9
+2023-09-01,Dublin,all residential properties,148.3
+2023-10-01,Dublin,all residential properties,149.9
+2023-11-01,Dublin,all residential properties,151.8
+2023-12-01,Dublin,all residential properties,153.7
+2024-01-01,Dublin,all residential properties,155.1
+2024-02-01,Dublin,all residential properties,155.8
+2024-03-01,Dublin,all residential properties,157.0
+2024-04-01,Dublin,all residential properties,157.0
+2024-05-01,Dublin,all residential properties,157.6
+2024-06-01,Dublin,all residential properties,158.9
+2024-07-01,Dublin,all residential properties,161.0
+2024-08-01,Dublin,all residential properties,162.9
+2024-09-01,Dublin,all residential properties,164.3
+2024-10-01,Dublin,all residential properties,165.3
+2024-11-01,Dublin,all residential properties,166.5
+2024-12-01,Dublin,all residential properties,166.7
+2025-01-01,Dublin,all residential properties,167.0
+2025-02-01,Dublin,all residential properties,166.9
+2025-03-01,Dublin,all residential properties,166.4
+2025-04-01,Dublin,all residential properties,167.2
+2025-05-01,Dublin,all residential properties,168.2
+2025-06-01,Dublin,all residential properties,169.7
+2025-07-01,Dublin,all residential properties,170.6
+2025-08-01,Dublin,all residential properties,171.8
+2025-09-01,Dublin,all residential properties,173.1
+2025-10-01,Dublin,all residential properties,174.4
+2025-11-01,Dublin,all residential properties,175.2
+2025-12-01,Dublin,all residential properties,175.9
+2026-01-01,Dublin,all residential properties,177.1
+2026-02-01,Dublin,all residential properties,176.3
+2026-03-01,Dublin,all residential properties,176.4
+2026-04-01,Dublin,all residential properties,176.6
+2026-05-01,Dublin,all residential properties,176.8
+2026-06-01,Dublin,all residential properties,177.5
+2026-07-01,Dublin,all residential properties,178.1
+2026-08-01,Dublin,all residential properties,178.8
+2026-09-01,Dublin,all residential properties,179.8
+2005-01-01,Dublin,apartments,144.0
+2005-02-01,Dublin,apartments,148.8
+2005-03-01,Dublin,apartments,150.0
+2005-04-01,Dublin,apartments,150.1
+2005-05-01,Dublin,apartments,150.1
+2005-06-01,Dublin,apartments,149.4
+2005-07-01,Dublin,apartments,148.8
+2005-08-01,Dublin,apartments,150.6
+2005-09-01,Dublin,apartments,153.8
+2005-10-01,Dublin,apartments,156.2
+2005-11-01,Dublin,apartments,157.8
+2005-12-01,Dublin,apartments,160.1
+2006-01-01,Dublin,apartments,159.9
+2006-02-01,Dublin,apartments,160.7
+2006-03-01,Dublin,apartments,161.4
+2006-04-01,Dublin,apartments,164.8
+2006-05-01,Dublin,apartments,167.5
+2006-06-01,Dublin,apartments,169.8
+2006-07-01,Dublin,apartments,172.0
+2006-08-01,Dublin,apartments,176.7
+2006-09-01,Dublin,apartments,179.7
+2006-10-01,Dublin,apartments,179.6
+2006-11-01,Dublin,apartments,180.4
+2006-12-01,Dublin,apartments,181.3
+2007-01-01,Dublin,apartments,183.4
+2007-02-01,Dublin,apartments,185.1
+2007-03-01,Dublin,apartments,181.7
+2007-04-01,Dublin,apartments,178.0
+2007-05-01,Dublin,apartments,179.6
+2007-06-01,Dublin,apartments,178.6
+2007-07-01,Dublin,apartments,178.6
+2007-08-01,Dublin,apartments,178.5
+2007-09-01,Dublin,apartments,176.9
+2007-10-01,Dublin,apartments,176.0
+2007-11-01,Dublin,apartments,174.3
+2007-12-01,Dublin,apartments,176.1
+2008-01-01,Dublin,apartments,175.6
+2008-02-01,Dublin,apartments,176.4
+2008-03-01,Dublin,apartments,176.0
+2008-04-01,Dublin,apartments,173.6
+2008-05-01,Dublin,apartments,169.0
+2008-06-01,Dublin,apartments,164.8
+2008-07-01,Dublin,apartments,161.8
+2008-08-01,Dublin,apartments,158.7
+2008-09-01,Dublin,apartments,153.6
+2008-10-01,Dublin,apartments,145.2
+2008-11-01,Dublin,apartments,139.9
+2008-12-01,Dublin,apartments,136.6
+2009-01-01,Dublin,apartments,133.8
+2009-02-01,Dublin,apartments,128.4
+2009-03-01,Dublin,apartments,124.5
+2009-04-01,Dublin,apartments,121.0
+2009-05-01,Dublin,apartments,119.6
+2009-06-01,Dublin,apartments,117.9
+2009-07-01,Dublin,apartments,115.8
+2009-08-01,Dublin,apartments,113.4
+2009-09-01,Dublin,apartments,109.8
+2009-10-01,Dublin,apartments,107.7
+2009-11-01,Dublin,apartments,107.3
+2009-12-01,Dublin,apartments,105.5
+2010-01-01,Dublin,apartments,104.0
+2010-02-01,Dublin,apartments,103.1
+2010-03-01,Dublin,apartments,101.0
+2010-04-01,Dublin,apartments,102.0
+2010-05-01,Dublin,apartments,99.9
+2010-06-01,Dublin,apartments,97.1
+2010-07-01,Dublin,apartments,95.0
+2010-08-01,Dublin,apartments,95.1
+2010-09-01,Dublin,apartments,92.3
+2010-10-01,Dublin,apartments,90.9
+2010-11-01,Dublin,apartments,88.8
+2010-12-01,Dublin,apartments,88.4
+2011-01-01,Dublin,apartments,89.1
+2011-02-01,Dublin,apartments,88.0
+2011-03-01,Dublin,apartments,86.1
+2011-04-01,Dublin,apartments,85.9
+2011-05-01,Dublin,apartments,84.5
+2011-06-01,Dublin,apartments,82.6
+2011-07-01,Dublin,apartments,81.2
+2011-08-01,Dublin,apartments,80.7
+2011-09-01,Dublin,apartments,78.3
+2011-10-01,Dublin,apartments,77.0
+2011-11-01,Dublin,apartments,75.5
+2011-12-01,Dublin,apartments,74.4
+2012-01-01,Dublin,apartments,72.5
+2012-02-01,Dublin,apartments,69.7
+2012-03-01,Dublin,apartments,67.3
+2012-04-01,Dublin,apartments,66.7
+2012-05-01,Dublin,apartments,65.9
+2012-06-01,Dublin,apartments,65.3
+2012-07-01,Dublin,apartments,66.1
+2012-08-01,Dublin,apartments,66.7
+2012-09-01,Dublin,apartments,67.5
+2012-10-01,Dublin,apartments,68.7
+2012-11-01,Dublin,apartments,68.7
+2012-12-01,Dublin,apartments,69.0
+2013-01-01,Dublin,apartments,69.6
+2013-02-01,Dublin,apartments,69.4
+2013-03-01,Dublin,apartments,69.2
+2013-04-01,Dublin,apartments,69.0
+2013-05-01,Dublin,apartments,69.1
+2013-06-01,Dublin,apartments,69.9
+2013-07-01,Dublin,apartments,70.8
+2013-08-01,Dublin,apartments,71.1
+2013-09-01,Dublin,apartments,71.7
+2013-10-01,Dublin,apartments,72.6
+2013-11-01,Dublin,apartments,74.7
+2013-12-01,Dublin,apartments,75.8
+2014-01-01,Dublin,apartments,78.3
+2014-02-01,Dublin,apartments,78.5
+2014-03-01,Dublin,apartments,79.8
+2014-04-01,Dublin,apartments,81.4
+2014-05-01,Dublin,apartments,84.6
+2014-06-01,Dublin,apartments,87.1
+2014-07-01,Dublin,apartments,89.4
+2014-08-01,Dublin,apartments,93.7
+2014-09-01,Dublin,apartments,98.9
+2014-10-01,Dublin,apartments,101.0
+2014-11-01,Dublin,apartments,101.4
+2014-12-01,Dublin,apartments,100.5
+2015-01-01,Dublin,apartments,100.9
+2015-02-01,Dublin,apartments,99.2
+2015-03-01,Dublin,apartments,95.6
+2015-04-01,Dublin,apartments,95.3
+2015-05-01,Dublin,apartments,96.5
+2015-06-01,Dublin,apartments,98.8
+2015-07-01,Dublin,apartments,100.6
+2015-08-01,Dublin,apartments,101.8
+2015-09-01,Dublin,apartments,102.7
+2015-10-01,Dublin,apartments,105.3
+2015-11-01,Dublin,apartments,102.1
+2015-12-01,Dublin,apartments,101.2
+2016-01-01,Dublin,apartments,102.2
+2016-02-01,Dublin,apartments,102.2
+2016-03-01,Dublin,apartments,102.0
+2016-04-01,Dublin,apartments,103.8
+2016-05-01,Dublin,apartments,104.8
+2016-06-01,Dublin,apartments,106.0
+2016-07-01,Dublin,apartments,105.6
+2016-08-01,Dublin,apartments,107.2
+2016-09-01,Dublin,apartments,109.0
+2016-10-01,Dublin,apartments,109.5
+2016-11-01,Dublin,apartments,111.4
+2016-12-01,Dublin,apartments,109.8
+2017-01-01,Dublin,apartments,110.8
+2017-02-01,Dublin,apartments,110.2
+2017-03-01,Dublin,apartments,110.0
+2017-04-01,Dublin,apartments,108.9
+2017-05-01,Dublin,apartments,112.3
+2017-06-01,Dublin,apartments,114.0
+2017-07-01,Dublin,apartments,116.9
+2017-08-01,Dublin,apartments,119.7
+2017-09-01,Dublin,apartments,121.8
+2017-10-01,Dublin,apartments,123.0
+2017-11-01,Dublin,apartments,123.8
+2017-12-01,Dublin,apartments,126.2
+2018-01-01,Dublin,apartments,126.4
+2018-02-01,Dublin,apartments,125.7
+2018-03-01,Dublin,apartments,125.2
+2018-04-01,Dublin,apartments,126.4
+2018-05-01,Dublin,apartments,128.0
+2018-06-01,Dublin,apartments,129.2
+2018-07-01,Dublin,apartments,129.7
+2018-08-01,Dublin,apartments,131.0
+2018-09-01,Dublin,apartments,131.8
+2018-10-01,Dublin,apartments,131.2
+2018-11-01,Dublin,apartments,131.2
+2018-12-01,Dublin,apartments,130.5
+2019-01-01,Dublin,apartments,129.7
+2019-02-01,Dublin,apartments,128.3
+2019-03-01,Dublin,apartments,127.8
+2019-04-01,Dublin,apartments,128.4
+2019-05-01,Dublin,apartments,128.4
+2019-06-01,Dublin,apartments,129.2
+2019-07-01,Dublin,apartments,131.2
+2019-08-01,Dublin,apartments,132.1
+2019-09-01,Dublin,apartments,131.9
+2019-10-01,Dublin,apartments,131.1
+2019-11-01,Dublin,apartments,129.1
+2019-12-01,Dublin,apartments,124.1
+2020-01-01,Dublin,apartments,127.2
+2020-02-01,Dublin,apartments,128.4
+2020-03-01,Dublin,apartments,129.6
+2020-04-01,Dublin,apartments,130.3
+2020-05-01,Dublin,apartments,130.4
+2020-06-01,Dublin,apartments,131.8
+2020-07-01,Dublin,apartments,131.6
+2020-08-01,Dublin,apartments,131.6
+2020-09-01,Dublin,apartments,131.0
+2020-10-01,Dublin,apartments,131.6
+2020-11-01,Dublin,apartments,130.9
+2020-12-01,Dublin,apartments,130.6
+2021-01-01,Dublin,apartments,129.8
+2021-02-01,Dublin,apartments,129.8
+2021-03-01,Dublin,apartments,130.2
+2021-04-01,Dublin,apartments,131.1
+2021-05-01,Dublin,apartments,132.1
+2021-06-01,Dublin,apartments,134.6
+2021-07-01,Dublin,apartments,136.9
+2021-08-01,Dublin,apartments,139.2
+2021-09-01,Dublin,apartments,141.3
+2021-10-01,Dublin,apartments,142.0
+2021-11-01,Dublin,apartments,143.9
+2021-12-01,Dublin,apartments,144.9
+2022-01-01,Dublin,apartments,145.8
+2022-02-01,Dublin,apartments,146.3
+2022-03-01,Dublin,apartments,147.2
+2022-04-01,Dublin,apartments,147.7
+2022-05-01,Dublin,apartments,148.0
+2022-06-01,Dublin,apartments,149.3
+2022-07-01,Dublin,apartments,149.9
+2022-08-01,Dublin,apartments,151.4
+2022-09-01,Dublin,apartments,151.8
+2022-10-01,Dublin,apartments,153.4
+2022-11-01,Dublin,apartments,153.5
+2022-12-01,Dublin,apartments,153.1
+2023-01-01,Dublin,apartments,151.6
+2023-02-01,Dublin,apartments,151.7
+2023-03-01,Dublin,apartments,150.6
+2023-04-01,Dublin,apartments,149.4
+2023-05-01,Dublin,apartments,149.2
+2023-06-01,Dublin,apartments,149.3
+2023-07-01,Dublin,apartments,150.0
+2023-08-01,Dublin,apartments,151.1
+2023-09-01,Dublin,apartments,152.5
+2023-10-01,Dublin,apartments,152.8
+2023-11-01,Dublin,apartments,154.8
+2023-12-01,Dublin,apartments,156.6
+2024-01-01,Dublin,apartments,157.6
+2024-02-01,Dublin,apartments,158.3
+2024-03-01,Dublin,apartments,158.2
+2024-04-01,Dublin,apartments,158.7
+2024-05-01,Dublin,apartments,158.8
+2024-06-01,Dublin,apartments,159.9
+2024-07-01,Dublin,apartments,162.6
+2024-08-01,Dublin,apartments,163.9
+2024-09-01,Dublin,apartments,164.7
+2024-10-01,Dublin,apartments,166.2
+2024-11-01,Dublin,apartments,167.9
+2024-12-01,Dublin,apartments,168.1
+2025-01-01,Dublin,apartments,167.6
+2025-02-01,Dublin,apartments,167.4
+2025-03-01,Dublin,apartments,167.9
+2025-04-01,Dublin,apartments,169.1
+2025-05-01,Dublin,apartments,171.0
+2025-06-01,Dublin,apartments,171.1
+2025-07-01,Dublin,apartments,171.7
+2025-08-01,Dublin,apartments,173.2
+2025-09-01,Dublin,apartments,174.9
+2025-10-01,Dublin,apartments,176.8
+2025-11-01,Dublin,apartments,177.5
+2025-12-01,Dublin,apartments,180.0
+2026-01-01,Dublin,apartments,181.4
+2026-02-01,Dublin,apartments,180.8
+2026-03-01,Dublin,apartments,181.8
+2026-04-01,Dublin,apartments,181.7
+2026-05-01,Dublin,apartments,181.9
+2026-06-01,Dublin,apartments,183.1
+2026-07-01,Dublin,apartments,183.4
+2026-08-01,Dublin,apartments,183.5
+2026-09-01,Dublin,apartments,183.6
+2005-01-01,Dublin,houses,112.0
+2005-02-01,Dublin,houses,113.9
+2005-03-01,Dublin,houses,114.9
+2005-04-01,Dublin,houses,116.2
+2005-05-01,Dublin,houses,117.4
+2005-06-01,Dublin,houses,117.7
+2005-07-01,Dublin,houses,119.7
+2005-08-01,Dublin,houses,122.0
+2005-09-01,Dublin,houses,123.8
+2005-10-01,Dublin,houses,127.7
+2005-11-01,Dublin,houses,129.5
+2005-12-01,Dublin,houses,129.9
+2006-01-01,Dublin,houses,130.9
+2006-02-01,Dublin,houses,132.3
+2006-03-01,Dublin,houses,133.1
+2006-04-01,Dublin,houses,135.2
+2006-05-01,Dublin,houses,139.1
+2006-06-01,Dublin,houses,143.1
+2006-07-01,Dublin,houses,148.6
+2006-08-01,Dublin,houses,152.9
+2006-09-01,Dublin,houses,152.6
+2006-10-01,Dublin,houses,154.2
+2006-11-01,Dublin,houses,153.4
+2006-12-01,Dublin,houses,153.4
+2007-01-01,Dublin,houses,153.0
+2007-02-01,Dublin,houses,153.4
+2007-03-01,Dublin,houses,152.8
+2007-04-01,Dublin,houses,154.7
+2007-05-01,Dublin,houses,151.7
+2007-06-01,Dublin,houses,152.4
+2007-07-01,Dublin,houses,153.4
+2007-08-01,Dublin,houses,152.3
+2007-09-01,Dublin,houses,153.3
+2007-10-01,Dublin,houses,153.7
+2007-11-01,Dublin,houses,152.4
+2007-12-01,Dublin,houses,149.0
+2008-01-01,Dublin,houses,144.5
+2008-02-01,Dublin,houses,143.1
+2008-03-01,Dublin,houses,142.4
+2008-04-01,Dublin,houses,143.6
+2008-05-01,Dublin,houses,145.9
+2008-06-01,Dublin,houses,145.6
+2008-07-01,Dublin,houses,144.0
+2008-08-01,Dublin,houses,142.1
+2008-09-01,Dublin,houses,137.1
+2008-10-01,Dublin,houses,133.9
+2008-11-01,Dublin,houses,130.5
+2008-12-01,Dublin,houses,127.6
+2009-01-01,Dublin,houses,123.3
+2009-02-01,Dublin,houses,117.7
+2009-03-01,Dublin,houses,113.0
+2009-04-01,Dublin,houses,108.2
+2009-05-01,Dublin,houses,105.0
+2009-06-01,Dublin,houses,103.8
+2009-07-01,Dublin,houses,103.3
+2009-08-01,Dublin,houses,104.7
+2009-09-01,Dublin,houses,105.7
+2009-10-01,Dublin,houses,103.2
+2009-11-01,Dublin,houses,100.3
+2009-12-01,Dublin,houses,98.0
+2010-01-01,Dublin,houses,95.2
+2010-02-01,Dublin,houses,92.7
+2010-03-01,Dublin,houses,90.6
+2010-04-01,Dublin,houses,90.1
+2010-05-01,Dublin,houses,89.5
+2010-06-01,Dublin,houses,88.7
+2010-07-01,Dublin,houses,88.4
+2010-08-01,Dublin,houses,88.8
+2010-09-01,Dublin,houses,89.2
+2010-10-01,Dublin,houses,87.8
+2010-11-01,Dublin,houses,85.9
+2010-12-01,Dublin,houses,84.2
+2011-01-01,Dublin,houses,82.9
+2011-02-01,Dublin,houses,81.1
+2011-03-01,Dublin,houses,78.8
+2011-04-01,Dublin,houses,78.1
+2011-05-01,Dublin,houses,76.9
+2011-06-01,Dublin,houses,76.0
+2011-07-01,Dublin,houses,74.8
+2011-08-01,Dublin,houses,73.1
+2011-09-01,Dublin,houses,71.2
+2011-10-01,Dublin,houses,69.7
+2011-11-01,Dublin,houses,68.1
+2011-12-01,Dublin,houses,66.8
+2012-01-01,Dublin,houses,65.7
+2012-02-01,Dublin,houses,64.0
+2012-03-01,Dublin,houses,64.9
+2012-04-01,Dublin,houses,64.6
+2012-05-01,Dublin,houses,64.7
+2012-06-01,Dublin,houses,65.1
+2012-07-01,Dublin,houses,66.6
+2012-08-01,Dublin,houses,67.4
+2012-09-01,Dublin,houses,68.2
+2012-10-01,Dublin,houses,68.8
+2012-11-01,Dublin,houses,69.3
+2012-12-01,Dublin,houses,70.3
+2013-01-01,Dublin,houses,69.5
+2013-02-01,Dublin,houses,68.2
+2013-03-01,Dublin,houses,67.8
+2013-04-01,Dublin,houses,68.6
+2013-05-01,Dublin,houses,69.2
+2013-06-01,Dublin,houses,71.9
+2013-07-01,Dublin,houses,74.8
+2013-08-01,Dublin,houses,76.9
+2013-09-01,Dublin,houses,78.4
+2013-10-01,Dublin,houses,78.8
+2013-11-01,Dublin,houses,79.4
+2013-12-01,Dublin,houses,80.5
+2014-01-01,Dublin,houses,80.4
+2014-02-01,Dublin,houses,80.9
+2014-03-01,Dublin,houses,82.2
+2014-04-01,Dublin,houses,84.7
+2014-05-01,Dublin,houses,87.5
+2014-06-01,Dublin,houses,91.4
+2014-07-01,Dublin,houses,95.4
+2014-08-01,Dublin,houses,97.0
+2014-09-01,Dublin,houses,98.7
+2014-10-01,Dublin,houses,99.1
+2014-11-01,Dublin,houses,99.0
+2014-12-01,Dublin,houses,97.7
+2015-01-01,Dublin,houses,98.0
+2015-02-01,Dublin,houses,97.9
+2015-03-01,Dublin,houses,98.7
+2015-04-01,Dublin,houses,98.7
+2015-05-01,Dublin,houses,98.9
+2015-06-01,Dublin,houses,99.8
+2015-07-01,Dublin,houses,100.0
+2015-08-01,Dublin,houses,101.0
+2015-09-01,Dublin,houses,100.9
+2015-10-01,Dublin,houses,101.9
+2015-11-01,Dublin,houses,102.3
+2015-12-01,Dublin,houses,101.9
+2016-01-01,Dublin,houses,103.3
+2016-02-01,Dublin,houses,102.4
+2016-03-01,Dublin,houses,102.7
+2016-04-01,Dublin,houses,102.9
+2016-05-01,Dublin,houses,102.2
+2016-06-01,Dublin,houses,102.2
+2016-07-01,Dublin,houses,104.0
+2016-08-01,Dublin,houses,105.6
+2016-09-01,Dublin,houses,107.2
+2016-10-01,Dublin,houses,107.4
+2016-11-01,Dublin,houses,108.4
+2016-12-01,Dublin,houses,108.2
+2017-01-01,Dublin,houses,108.7
+2017-02-01,Dublin,houses,109.1
+2017-03-01,Dublin,houses,110.1
+2017-04-01,Dublin,houses,109.3
+2017-05-01,Dublin,houses,111.7
+2017-06-01,Dublin,houses,113.8
+2017-07-01,Dublin,houses,116.3
+2017-08-01,Dublin,houses,117.8
+2017-09-01,Dublin,houses,119.0
+2017-10-01,Dublin,houses,119.6
+2017-11-01,Dublin,houses,119.9
+2017-12-01,Dublin,houses,119.9
+2018-01-01,Dublin,houses,120.8
+2018-02-01,Dublin,houses,122.5
+2018-03-01,Dublin,houses,122.5
+2018-04-01,Dublin,houses,122.7
+2018-05-01,Dublin,houses,123.3
+2018-06-01,Dublin,houses,123.1
+2018-07-01,Dublin,houses,124.2
+2018-08-01,Dublin,houses,125.1
+2018-09-01,Dublin,houses,126.2
+2018-10-01,Dublin,houses,126.9
+2018-11-01,Dublin,houses,125.9
+2018-12-01,Dublin,houses,124.8
+2019-01-01,Dublin,houses,124.2
+2019-02-01,Dublin,houses,124.0
+2019-03-01,Dublin,houses,123.1
+2019-04-01,Dublin,houses,122.8
+2019-05-01,Dublin,houses,123.0
+2019-06-01,Dublin,houses,123.2
+2019-07-01,Dublin,houses,123.7
+2019-08-01,Dublin,houses,124.1
+2019-09-01,Dublin,houses,124.4
+2019-10-01,Dublin,houses,124.7
+2019-11-01,Dublin,houses,125.0
+2019-12-01,Dublin,houses,124.0
+2020-01-01,Dublin,houses,124.4
+2020-02-01,Dublin,houses,124.2
+2020-03-01,Dublin,houses,124.1
+2020-04-01,Dublin,houses,123.3
+2020-05-01,Dublin,houses,122.9
+2020-06-01,Dublin,houses,122.3
+2020-07-01,Dublin,houses,122.1
+2020-08-01,Dublin,houses,122.1
+2020-09-01,Dublin,houses,122.4
+2020-10-01,Dublin,houses,123.0
+2020-11-01,Dublin,houses,123.9
+2020-12-01,Dublin,houses,124.7
+2021-01-01,Dublin,houses,125.2
+2021-02-01,Dublin,houses,126.1
+2021-03-01,Dublin,houses,127.4
+2021-04-01,Dublin,houses,128.7
+2021-05-01,Dublin,houses,129.8
+2021-06-01,Dublin,houses,131.3
+2021-07-01,Dublin,houses,133.2
+2021-08-01,Dublin,houses,136.1
+2021-09-01,Dublin,houses,137.8
+2021-10-01,Dublin,houses,139.2
+2021-11-01,Dublin,houses,140.4
+2021-12-01,Dublin,houses,141.2
+2022-01-01,Dublin,houses,141.9
+2022-02-01,Dublin,houses,142.9
+2022-03-01,Dublin,houses,143.3
+2022-04-01,Dublin,houses,143.5
+2022-05-01,Dublin,houses,144.7
+2022-06-01,Dublin,houses,146.4
+2022-07-01,Dublin,houses,147.8
+2022-08-01,Dublin,houses,149.7
+2022-09-01,Dublin,houses,151.1
+2022-10-01,Dublin,houses,150.7
+2022-11-01,Dublin,houses,150.2
+2022-12-01,Dublin,houses,149.7
+2023-01-01,Dublin,houses,148.1
+2023-02-01,Dublin,houses,147.1
+2023-03-01,Dublin,houses,145.8
+2023-04-01,Dublin,houses,144.6
+2023-05-01,Dublin,houses,144.3
+2023-06-01,Dublin,houses,144.9
+2023-07-01,Dublin,houses,145.4
+2023-08-01,Dublin,houses,146.4
+2023-09-01,Dublin,houses,147.8
+2023-10-01,Dublin,houses,149.8
+2023-11-01,Dublin,houses,151.6
+2023-12-01,Dublin,houses,153.6
+2024-01-01,Dublin,houses,155.1
+2024-02-01,Dublin,houses,155.8
+2024-03-01,Dublin,houses,157.3
+2024-04-01,Dublin,houses,157.2
+2024-05-01,Dublin,houses,157.9
+2024-06-01,Dublin,houses,159.3
+2024-07-01,Dublin,houses,161.3
+2024-08-01,Dublin,houses,163.3
+2024-09-01,Dublin,houses,164.9
+2024-10-01,Dublin,houses,165.7
+2024-11-01,Dublin,houses,166.8
+2024-12-01,Dublin,houses,166.9
+2025-01-01,Dublin,houses,167.5
+2025-02-01,Dublin,houses,167.5
+2025-03-01,Dublin,houses,166.7
+2025-04-01,Dublin,houses,167.4
+2025-05-01,Dublin,houses,168.2
+2025-06-01,Dublin,houses,170.0
+2025-07-01,Dublin,houses,171.0
+2025-08-01,Dublin,houses,172.1
+2025-09-01,Dublin,houses,173.3
+2025-10-01,Dublin,houses,174.5
+2025-11-01,Dublin,houses,175.3
+2025-12-01,Dublin,houses,175.5
+2026-01-01,Dublin,houses,176.6
+2026-02-01,Dublin,houses,175.8
+2026-03-01,Dublin,houses,175.6
+2026-04-01,Dublin,houses,175.8
+2026-05-01,Dublin,houses,176.1
+2026-06-01,Dublin,houses,176.6
+2026-07-01,Dublin,houses,177.4
+2026-08-01,Dublin,houses,178.2
+2026-09-01,Dublin,houses,179.4
+2010-01-01,Dublin City,houses,94.4
+2010-02-01,Dublin City,houses,91.0
+2010-03-01,Dublin City,houses,88.4
+2010-04-01,Dublin City,houses,87.3
+2010-05-01,Dublin City,houses,85.4
+2010-06-01,Dublin City,houses,84.3
+2010-07-01,Dublin City,houses,83.5
+2010-08-01,Dublin City,houses,83.0
+2010-09-01,Dublin City,houses,83.6
+2010-10-01,Dublin City,houses,82.7
+2010-11-01,Dublin City,houses,82.1
+2010-12-01,Dublin City,houses,81.6
+2011-01-01,Dublin City,houses,81.8
+2011-02-01,Dublin City,houses,79.8
+2011-03-01,Dublin City,houses,77.9
+2011-04-01,Dublin City,houses,76.4
+2011-05-01,Dublin City,houses,74.8
+2011-06-01,Dublin City,houses,73.7
+2011-07-01,Dublin City,houses,71.9
+2011-08-01,Dublin City,houses,70.6
+2011-09-01,Dublin City,houses,68.9
+2011-10-01,Dublin City,houses,67.2
+2011-11-01,Dublin City,houses,65.5
+2011-12-01,Dublin City,houses,64.6
+2012-01-01,Dublin City,houses,62.6
+2012-02-01,Dublin City,houses,60.6
+2012-03-01,Dublin City,houses,59.8
+2012-04-01,Dublin City,houses,59.6
+2012-05-01,Dublin City,houses,59.9
+2012-06-01,Dublin City,houses,60.0
+2012-07-01,Dublin City,houses,60.8
+2012-08-01,Dublin City,houses,61.6
+2012-09-01,Dublin City,houses,63.0
+2012-10-01,Dublin City,houses,63.4
+2012-11-01,Dublin City,houses,64.3
+2012-12-01,Dublin City,houses,66.0
+2013-01-01,Dublin City,houses,65.7
+2013-02-01,Dublin City,houses,65.2
+2013-03-01,Dublin City,houses,65.6
+2013-04-01,Dublin City,houses,65.4
+2013-05-01,Dublin City,houses,65.4
+2013-06-01,Dublin City,houses,66.7
+2013-07-01,Dublin City,houses,68.5
+2013-08-01,Dublin City,houses,70.5
+2013-09-01,Dublin City,houses,72.5
+2013-10-01,Dublin City,houses,73.4
+2013-11-01,Dublin City,houses,74.8
+2013-12-01,Dublin City,houses,76.9
+2014-01-01,Dublin City,houses,77.5
+2014-02-01,Dublin City,houses,78.9
+2014-03-01,Dublin City,houses,79.5
+2014-04-01,Dublin City,houses,81.8
+2014-05-01,Dublin City,houses,84.5
+2014-06-01,Dublin City,houses,87.7
+2014-07-01,Dublin City,houses,91.7
+2014-08-01,Dublin City,houses,94.0
+2014-09-01,Dublin City,houses,97.0
+2014-10-01,Dublin City,houses,98.8
+2014-11-01,Dublin City,houses,100.5
+2014-12-01,Dublin City,houses,100.3
+2015-01-01,Dublin City,houses,100.5
+2015-02-01,Dublin City,houses,100.8
+2015-03-01,Dublin City,houses,100.2
+2015-04-01,Dublin City,houses,99.2
+2015-05-01,Dublin City,houses,99.1
+2015-06-01,Dublin City,houses,99.3
+2015-07-01,Dublin City,houses,99.1
+2015-08-01,Dublin City,houses,99.7
+2015-09-01,Dublin City,houses,99.3
+2015-10-01,Dublin City,houses,100.5
+2015-11-01,Dublin City,houses,101.3
+2015-12-01,Dublin City,houses,101.1
+2016-01-01,Dublin City,houses,101.3
+2016-02-01,Dublin City,houses,100.8
+2016-03-01,Dublin City,houses,100.6
+2016-04-01,Dublin City,houses,101.2
+2016-05-01,Dublin City,houses,101.3
+2016-06-01,Dublin City,houses,101.1
+2016-07-01,Dublin City,houses,102.5
+2016-08-01,Dublin City,houses,104.3
+2016-09-01,Dublin City,houses,106.0
+2016-10-01,Dublin City,houses,106.6
+2016-11-01,Dublin City,houses,107.7
+2016-12-01,Dublin City,houses,107.5
+2017-01-01,Dublin City,houses,108.5
+2017-02-01,Dublin City,houses,109.1
+2017-03-01,Dublin City,houses,109.9
+2017-04-01,Dublin City,houses,108.9
+2017-05-01,Dublin City,houses,110.5
+2017-06-01,Dublin City,houses,113.1
+2017-07-01,Dublin City,houses,115.6
+2017-08-01,Dublin City,houses,117.5
+2017-09-01,Dublin City,houses,119.3
+2017-10-01,Dublin City,houses,120.6
+2017-11-01,Dublin City,houses,121.5
+2017-12-01,Dublin City,houses,121.4
+2018-01-01,Dublin City,houses,122.6
+2018-02-01,Dublin City,houses,124.5
+2018-03-01,Dublin City,houses,125.4
+2018-04-01,Dublin City,houses,125.6
+2018-05-01,Dublin City,houses,126.3
+2018-06-01,Dublin City,houses,125.9
+2018-07-01,Dublin City,houses,126.3
+2018-08-01,Dublin City,houses,126.7
+2018-09-01,Dublin City,houses,127.5
+2018-10-01,Dublin City,houses,127.6
+2018-11-01,Dublin City,houses,127.1
+2018-12-01,Dublin City,houses,126.3
+2019-01-01,Dublin City,houses,126.5
+2019-02-01,Dublin City,houses,126.6
+2019-03-01,Dublin City,houses,125.7
+2019-04-01,Dublin City,houses,125.2
+2019-05-01,Dublin City,houses,124.3
+2019-06-01,Dublin City,houses,124.3
+2019-07-01,Dublin City,houses,124.9
+2019-08-01,Dublin City,houses,125.5
+2019-09-01,Dublin City,houses,126.3
+2019-10-01,Dublin City,houses,126.3
+2019-11-01,Dublin City,houses,126.0
+2019-12-01,Dublin City,houses,125.4
+2020-01-01,Dublin City,houses,124.7
+2020-02-01,Dublin City,houses,124.2
+2020-03-01,Dublin City,houses,123.6
+2020-04-01,Dublin City,houses,123.0
+2020-05-01,Dublin City,houses,122.6
+2020-06-01,Dublin City,houses,122.5
+2020-07-01,Dublin City,houses,121.4
+2020-08-01,Dublin City,houses,120.8
+2020-09-01,Dublin City,houses,120.7
+2020-10-01,Dublin City,houses,121.3
+2020-11-01,Dublin City,houses,123.2
+2020-12-01,Dublin City,houses,124.2
+2021-01-01,Dublin City,houses,124.6
+2021-02-01,Dublin City,houses,126.2
+2021-03-01,Dublin City,houses,127.7
+2021-04-01,Dublin City,houses,129.1
+2021-05-01,Dublin City,houses,129.5
+2021-06-01,Dublin City,houses,131.1
+2021-07-01,Dublin City,houses,132.8
+2021-08-01,Dublin City,houses,135.5
+2021-09-01,Dublin City,houses,137.8
+2021-10-01,Dublin City,houses,139.9
+2021-11-01,Dublin City,houses,141.5
+2021-12-01,Dublin City,houses,142.3
+2022-01-01,Dublin City,houses,143.1
+2022-02-01,Dublin City,houses,144.4
+2022-03-01,Dublin City,houses,144.9
+2022-04-01,Dublin City,houses,145.7
+2022-05-01,Dublin City,houses,146.6
+2022-06-01,Dublin City,houses,147.9
+2022-07-01,Dublin City,houses,149.2
+2022-08-01,Dublin City,houses,149.8
+2022-09-01,Dublin City,houses,151.0
+2022-10-01,Dublin City,houses,149.4
+2022-11-01,Dublin City,houses,148.4
+2022-12-01,Dublin City,houses,147.1
+2023-01-01,Dublin City,houses,144.4
+2023-02-01,Dublin City,houses,143.6
+2023-03-01,Dublin City,houses,142.9
+2023-04-01,Dublin City,houses,141.9
+2023-05-01,Dublin City,houses,141.7
+2023-06-01,Dublin City,houses,141.9
+2023-07-01,Dublin City,houses,142.9
+2023-08-01,Dublin City,houses,144.3
+2023-09-01,Dublin City,houses,145.8
+2023-10-01,Dublin City,houses,147.6
+2023-11-01,Dublin City,houses,149.1
+2023-12-01,Dublin City,houses,151.0
+2024-01-01,Dublin City,houses,152.9
+2024-02-01,Dublin City,houses,154.7
+2024-03-01,Dublin City,houses,156.2
+2024-04-01,Dublin City,houses,156.1
+2024-05-01,Dublin City,houses,156.6
+2024-06-01,Dublin City,houses,158.0
+2024-07-01,Dublin City,houses,159.2
+2024-08-01,Dublin City,houses,161.8
+2024-09-01,Dublin City,houses,163.7
+2024-10-01,Dublin City,houses,165.1
+2024-11-01,Dublin City,houses,166.1
+2024-12-01,Dublin City,houses,165.7
+2025-01-01,Dublin City,houses,165.7
+2025-02-01,Dublin City,houses,165.7
+2025-03-01,Dublin City,houses,165.7
+2025-04-01,Dublin City,houses,165.7
+2025-05-01,Dublin City,houses,166.9
+2025-06-01,Dublin City,houses,169.1
+2025-07-01,Dublin City,houses,171.2
+2025-08-01,Dublin City,houses,173.5
+2025-09-01,Dublin City,houses,173.9
+2025-10-01,Dublin City,houses,174.9
+2025-11-01,Dublin City,houses,175.4
+2025-12-01,Dublin City,houses,176.8
+2026-01-01,Dublin City,houses,178.5
+2026-02-01,Dublin City,houses,177.4
+2026-03-01,Dublin City,houses,175.7
+2026-04-01,Dublin City,houses,174.8
+2026-05-01,Dublin City,houses,174.6
+2026-06-01,Dublin City,houses,175.3
+2026-07-01,Dublin City,houses,174.5
+2026-08-01,Dublin City,houses,175.3
+2026-09-01,Dublin City,houses,176.6
+2010-01-01,Dun Laoghaire-Rathdown,houses,95.4
+2010-02-01,Dun Laoghaire-Rathdown,houses,93.2
+2010-03-01,Dun Laoghaire-Rathdown,houses,90.6
+2010-04-01,Dun Laoghaire-Rathdown,houses,89.2
+2010-05-01,Dun Laoghaire-Rathdown,houses,88.6
+2010-06-01,Dun Laoghaire-Rathdown,houses,88.2
+2010-07-01,Dun Laoghaire-Rathdown,houses,88.0
+2010-08-01,Dun Laoghaire-Rathdown,houses,89.2
+2010-09-01,Dun Laoghaire-Rathdown,houses,90.3
+2010-10-01,Dun Laoghaire-Rathdown,houses,89.6
+2010-11-01,Dun Laoghaire-Rathdown,houses,87.8
+2010-12-01,Dun Laoghaire-Rathdown,houses,86.2
+2011-01-01,Dun Laoghaire-Rathdown,houses,82.8
+2011-02-01,Dun Laoghaire-Rathdown,houses,79.9
+2011-03-01,Dun Laoghaire-Rathdown,houses,76.9
+2011-04-01,Dun Laoghaire-Rathdown,houses,75.9
+2011-05-01,Dun Laoghaire-Rathdown,houses,75.0
+2011-06-01,Dun Laoghaire-Rathdown,houses,73.8
+2011-07-01,Dun Laoghaire-Rathdown,houses,72.5
+2011-08-01,Dun Laoghaire-Rathdown,houses,70.5
+2011-09-01,Dun Laoghaire-Rathdown,houses,68.9
+2011-10-01,Dun Laoghaire-Rathdown,houses,67.0
+2011-11-01,Dun Laoghaire-Rathdown,houses,65.7
+2011-12-01,Dun Laoghaire-Rathdown,houses,64.0
+2012-01-01,Dun Laoghaire-Rathdown,houses,64.0
+2012-02-01,Dun Laoghaire-Rathdown,houses,63.2
+2012-03-01,Dun Laoghaire-Rathdown,houses,63.9
+2012-04-01,Dun Laoghaire-Rathdown,houses,62.9
+2012-05-01,Dun Laoghaire-Rathdown,houses,62.8
+2012-06-01,Dun Laoghaire-Rathdown,houses,63.2
+2012-07-01,Dun Laoghaire-Rathdown,houses,64.7
+2012-08-01,Dun Laoghaire-Rathdown,houses,66.5
+2012-09-01,Dun Laoghaire-Rathdown,houses,67.7
+2012-10-01,Dun Laoghaire-Rathdown,houses,69.7
+2012-11-01,Dun Laoghaire-Rathdown,houses,70.9
+2012-12-01,Dun Laoghaire-Rathdown,houses,71.9
+2013-01-01,Dun Laoghaire-Rathdown,houses,73.0
+2013-02-01,Dun Laoghaire-Rathdown,houses,72.4
+2013-03-01,Dun Laoghaire-Rathdown,houses,72.0
+2013-04-01,Dun Laoghaire-Rathdown,houses,72.5
+2013-05-01,Dun Laoghaire-Rathdown,houses,72.2
+2013-06-01,Dun Laoghaire-Rathdown,houses,74.7
+2013-07-01,Dun Laoghaire-Rathdown,houses,77.5
+2013-08-01,Dun Laoghaire-Rathdown,houses,79.4
+2013-09-01,Dun Laoghaire-Rathdown,houses,81.0
+2013-10-01,Dun Laoghaire-Rathdown,houses,82.8
+2013-11-01,Dun Laoghaire-Rathdown,houses,84.8
+2013-12-01,Dun Laoghaire-Rathdown,houses,85.7
+2014-01-01,Dun Laoghaire-Rathdown,houses,87.2
+2014-02-01,Dun Laoghaire-Rathdown,houses,87.9
+2014-03-01,Dun Laoghaire-Rathdown,houses,88.5
+2014-04-01,Dun Laoghaire-Rathdown,houses,89.1
+2014-05-01,Dun Laoghaire-Rathdown,houses,89.2
+2014-06-01,Dun Laoghaire-Rathdown,houses,91.9
+2014-07-01,Dun Laoghaire-Rathdown,houses,94.8
+2014-08-01,Dun Laoghaire-Rathdown,houses,97.0
+2014-09-01,Dun Laoghaire-Rathdown,houses,99.2
+2014-10-01,Dun Laoghaire-Rathdown,houses,100.5
+2014-11-01,Dun Laoghaire-Rathdown,houses,100.8
+2014-12-01,Dun Laoghaire-Rathdown,houses,100.6
+2015-01-01,Dun Laoghaire-Rathdown,houses,99.8
+2015-02-01,Dun Laoghaire-Rathdown,houses,98.1
+2015-03-01,Dun Laoghaire-Rathdown,houses,99.3
+2015-04-01,Dun Laoghaire-Rathdown,houses,99.9
+2015-05-01,Dun Laoghaire-Rathdown,houses,99.0
+2015-06-01,Dun Laoghaire-Rathdown,houses,99.4
+2015-07-01,Dun Laoghaire-Rathdown,houses,99.6
+2015-08-01,Dun Laoghaire-Rathdown,houses,99.9
+2015-09-01,Dun Laoghaire-Rathdown,houses,100.3
+2015-10-01,Dun Laoghaire-Rathdown,houses,100.4
+2015-11-01,Dun Laoghaire-Rathdown,houses,102.0
+2015-12-01,Dun Laoghaire-Rathdown,houses,102.4
+2016-01-01,Dun Laoghaire-Rathdown,houses,103.8
+2016-02-01,Dun Laoghaire-Rathdown,houses,103.3
+2016-03-01,Dun Laoghaire-Rathdown,houses,103.8
+2016-04-01,Dun Laoghaire-Rathdown,houses,104.1
+2016-05-01,Dun Laoghaire-Rathdown,houses,103.4
+2016-06-01,Dun Laoghaire-Rathdown,houses,103.4
+2016-07-01,Dun Laoghaire-Rathdown,houses,104.5
+2016-08-01,Dun Laoghaire-Rathdown,houses,106.4
+2016-09-01,Dun Laoghaire-Rathdown,houses,108.2
+2016-10-01,Dun Laoghaire-Rathdown,houses,109.3
+2016-11-01,Dun Laoghaire-Rathdown,houses,110.6
+2016-12-01,Dun Laoghaire-Rathdown,houses,111.4
+2017-01-01,Dun Laoghaire-Rathdown,houses,112.2
+2017-02-01,Dun Laoghaire-Rathdown,houses,112.3
+2017-03-01,Dun Laoghaire-Rathdown,houses,112.7
+2017-04-01,Dun Laoghaire-Rathdown,houses,111.8
+2017-05-01,Dun Laoghaire-Rathdown,houses,113.1
+2017-06-01,Dun Laoghaire-Rathdown,houses,113.8
+2017-07-01,Dun Laoghaire-Rathdown,houses,115.2
+2017-08-01,Dun Laoghaire-Rathdown,houses,116.6
+2017-09-01,Dun Laoghaire-Rathdown,houses,118.1
+2017-10-01,Dun Laoghaire-Rathdown,houses,119.9
+2017-11-01,Dun Laoghaire-Rathdown,houses,120.6
+2017-12-01,Dun Laoghaire-Rathdown,houses,121.5
+2018-01-01,Dun Laoghaire-Rathdown,houses,122.1
+2018-02-01,Dun Laoghaire-Rathdown,houses,123.1
+2018-03-01,Dun Laoghaire-Rathdown,houses,123.0
+2018-04-01,Dun Laoghaire-Rathdown,houses,123.8
+2018-05-01,Dun Laoghaire-Rathdown,houses,124.9
+2018-06-01,Dun Laoghaire-Rathdown,houses,125.0
+2018-07-01,Dun Laoghaire-Rathdown,houses,126.7
+2018-08-01,Dun Laoghaire-Rathdown,houses,127.9
+2018-09-01,Dun Laoghaire-Rathdown,houses,128.6
+2018-10-01,Dun Laoghaire-Rathdown,houses,129.3
+2018-11-01,Dun Laoghaire-Rathdown,houses,128.9
+2018-12-01,Dun Laoghaire-Rathdown,houses,127.7
+2019-01-01,Dun Laoghaire-Rathdown,houses,126.6
+2019-02-01,Dun Laoghaire-Rathdown,houses,125.1
+2019-03-01,Dun Laoghaire-Rathdown,houses,123.4
+2019-04-01,Dun Laoghaire-Rathdown,houses,122.3
+2019-05-01,Dun Laoghaire-Rathdown,houses,121.2
+2019-06-01,Dun Laoghaire-Rathdown,houses,120.2
+2019-07-01,Dun Laoghaire-Rathdown,houses,119.4
+2019-08-01,Dun Laoghaire-Rathdown,houses,119.7
+2019-09-01,Dun Laoghaire-Rathdown,houses,119.7
+2019-10-01,Dun Laoghaire-Rathdown,houses,120.6
+2019-11-01,Dun Laoghaire-Rathdown,houses,121.3
+2019-12-01,Dun Laoghaire-Rathdown,houses,120.8
+2020-01-01,Dun Laoghaire-Rathdown,houses,121.4
+2020-02-01,Dun Laoghaire-Rathdown,houses,121.1
+2020-03-01,Dun Laoghaire-Rathdown,houses,121.4
+2020-04-01,Dun Laoghaire-Rathdown,houses,120.4
+2020-05-01,Dun Laoghaire-Rathdown,houses,120.6
+2020-06-01,Dun Laoghaire-Rathdown,houses,120.6
+2020-07-01,Dun Laoghaire-Rathdown,houses,120.1
+2020-08-01,Dun Laoghaire-Rathdown,houses,120.1
+2020-09-01,Dun Laoghaire-Rathdown,houses,119.8
+2020-10-01,Dun Laoghaire-Rathdown,houses,119.4
+2020-11-01,Dun Laoghaire-Rathdown,houses,119.8
+2020-12-01,Dun Laoghaire-Rathdown,houses,120.9
+2021-01-01,Dun Laoghaire-Rathdown,houses,122.4
+2021-02-01,Dun Laoghaire-Rathdown,houses,123.1
+2021-03-01,Dun Laoghaire-Rathdown,houses,124.6
+2021-04-01,Dun Laoghaire-Rathdown,houses,126.5
+2021-05-01,Dun Laoghaire-Rathdown,houses,128.2
+2021-06-01,Dun Laoghaire-Rathdown,houses,130.0
+2021-07-01,Dun Laoghaire-Rathdown,houses,131.8
+2021-08-01,Dun Laoghaire-Rathdown,houses,134.7
+2021-09-01,Dun Laoghaire-Rathdown,houses,135.6
+2021-10-01,Dun Laoghaire-Rathdown,houses,137.2
+2021-11-01,Dun Laoghaire-Rathdown,houses,138.4
+2021-12-01,Dun Laoghaire-Rathdown,houses,138.4
+2022-01-01,Dun Laoghaire-Rathdown,houses,138.3
+2022-02-01,Dun Laoghaire-Rathdown,houses,139.7
+2022-03-01,Dun Laoghaire-Rathdown,houses,139.4
+2022-04-01,Dun Laoghaire-Rathdown,houses,138.8
+2022-05-01,Dun Laoghaire-Rathdown,houses,140.5
+2022-06-01,Dun Laoghaire-Rathdown,houses,142.8
+2022-07-01,Dun Laoghaire-Rathdown,houses,144.6
+2022-08-01,Dun Laoghaire-Rathdown,houses,147.4
+2022-09-01,Dun Laoghaire-Rathdown,houses,148.4
+2022-10-01,Dun Laoghaire-Rathdown,houses,147.3
+2022-11-01,Dun Laoghaire-Rathdown,houses,146.4
+2022-12-01,Dun Laoghaire-Rathdown,houses,145.7
+2023-01-01,Dun Laoghaire-Rathdown,houses,143.9
+2023-02-01,Dun Laoghaire-Rathdown,houses,142.3
+2023-03-01,Dun Laoghaire-Rathdown,houses,141.6
+2023-04-01,Dun Laoghaire-Rathdown,houses,139.9
+2023-05-01,Dun Laoghaire-Rathdown,houses,138.6
+2023-06-01,Dun Laoghaire-Rathdown,houses,140.0
+2023-07-01,Dun Laoghaire-Rathdown,houses,141.4
+2023-08-01,Dun Laoghaire-Rathdown,houses,141.5
+2023-09-01,Dun Laoghaire-Rathdown,houses,143.1
+2023-10-01,Dun Laoghaire-Rathdown,houses,145.1
+2023-11-01,Dun Laoghaire-Rathdown,houses,146.7
+2023-12-01,Dun Laoghaire-Rathdown,houses,147.2
+2024-01-01,Dun Laoghaire-Rathdown,houses,148.4
+2024-02-01,Dun Laoghaire-Rathdown,houses,148.0
+2024-03-01,Dun Laoghaire-Rathdown,houses,149.0
+2024-04-01,Dun Laoghaire-Rathdown,houses,150.0
+2024-05-01,Dun Laoghaire-Rathdown,houses,150.6
+2024-06-01,Dun Laoghaire-Rathdown,houses,152.2
+2024-07-01,Dun Laoghaire-Rathdown,houses,153.7
+2024-08-01,Dun Laoghaire-Rathdown,houses,155.3
+2024-09-01,Dun Laoghaire-Rathdown,houses,156.0
+2024-10-01,Dun Laoghaire-Rathdown,houses,156.8
+2024-11-01,Dun Laoghaire-Rathdown,houses,157.5
+2024-12-01,Dun Laoghaire-Rathdown,houses,158.0
+2025-01-01,Dun Laoghaire-Rathdown,houses,158.2
+2022-02-01,Mid-West,houses,178.2
+2025-02-01,Dun Laoghaire-Rathdown,houses,158.4
+2025-03-01,Dun Laoghaire-Rathdown,houses,156.8
+2025-04-01,Dun Laoghaire-Rathdown,houses,156.7
+2025-05-01,Dun Laoghaire-Rathdown,houses,157.8
+2025-06-01,Dun Laoghaire-Rathdown,houses,160.5
+2025-07-01,Dun Laoghaire-Rathdown,houses,160.8
+2025-08-01,Dun Laoghaire-Rathdown,houses,161.6
+2025-09-01,Dun Laoghaire-Rathdown,houses,163.5
+2025-10-01,Dun Laoghaire-Rathdown,houses,164.3
+2025-11-01,Dun Laoghaire-Rathdown,houses,164.7
+2025-12-01,Dun Laoghaire-Rathdown,houses,164.6
+2026-01-01,Dun Laoghaire-Rathdown,houses,166.0
+2026-02-01,Dun Laoghaire-Rathdown,houses,165.6
+2026-03-01,Dun Laoghaire-Rathdown,houses,166.0
+2026-04-01,Dun Laoghaire-Rathdown,houses,166.6
+2026-05-01,Dun Laoghaire-Rathdown,houses,167.7
+2026-06-01,Dun Laoghaire-Rathdown,houses,168.6
+2026-07-01,Dun Laoghaire-Rathdown,houses,171.2
+2026-08-01,Dun Laoghaire-Rathdown,houses,172.8
+2026-09-01,Dun Laoghaire-Rathdown,houses,173.9
+2010-01-01,Fingal,houses,98.9
+2010-02-01,Fingal,houses,96.7
+2010-03-01,Fingal,houses,94.7
+2010-04-01,Fingal,houses,93.2
+2010-05-01,Fingal,houses,92.1
+2010-06-01,Fingal,houses,89.9
+2010-07-01,Fingal,houses,89.0
+2010-08-01,Fingal,houses,88.5
+2010-09-01,Fingal,houses,87.7
+2010-10-01,Fingal,houses,88.5
+2010-11-01,Fingal,houses,87.8
+2010-12-01,Fingal,houses,86.7
+2011-01-01,Fingal,houses,87.1
+2011-02-01,Fingal,houses,87.6
+2011-03-01,Fingal,houses,86.2
+2011-04-01,Fingal,houses,85.4
+2011-05-01,Fingal,houses,83.4
+2011-06-01,Fingal,houses,81.9
+2011-07-01,Fingal,houses,80.4
+2011-08-01,Fingal,houses,78.3
+2011-09-01,Fingal,houses,75.9
+2011-10-01,Fingal,houses,75.3
+2011-11-01,Fingal,houses,73.2
+2011-12-01,Fingal,houses,71.0
+2012-01-01,Fingal,houses,69.9
+2012-02-01,Fingal,houses,68.2
+2012-03-01,Fingal,houses,69.2
+2012-04-01,Fingal,houses,68.8
+2012-05-01,Fingal,houses,67.8
+2012-06-01,Fingal,houses,68.2
+2012-07-01,Fingal,houses,69.0
+2012-08-01,Fingal,houses,69.5
+2012-09-01,Fingal,houses,70.3
+2012-10-01,Fingal,houses,70.9
+2012-11-01,Fingal,houses,71.5
+2012-12-01,Fingal,houses,71.7
+2013-01-01,Fingal,houses,71.1
+2013-02-01,Fingal,houses,70.7
+2013-03-01,Fingal,houses,69.7
+2013-04-01,Fingal,houses,71.2
+2013-05-01,Fingal,houses,71.5
+2013-06-01,Fingal,houses,72.3
+2013-07-01,Fingal,houses,73.4
+2013-08-01,Fingal,houses,74.7
+2013-09-01,Fingal,houses,76.4
+2013-10-01,Fingal,houses,77.6
+2013-11-01,Fingal,houses,77.1
+2013-12-01,Fingal,houses,77.9
+2014-01-01,Fingal,houses,76.7
+2014-02-01,Fingal,houses,76.2
+2014-03-01,Fingal,houses,78.3
+2014-04-01,Fingal,houses,79.7
+2014-05-01,Fingal,houses,83.0
+2014-06-01,Fingal,houses,86.4
+2014-07-01,Fingal,houses,89.5
+2014-08-01,Fingal,houses,91.4
+2014-09-01,Fingal,houses,93.4
+2014-10-01,Fingal,houses,94.6
+2014-11-01,Fingal,houses,95.7
+2014-12-01,Fingal,houses,96.0
+2015-01-01,Fingal,houses,97.6
+2015-02-01,Fingal,houses,98.2
+2015-03-01,Fingal,houses,98.5
+2015-04-01,Fingal,houses,98.3
+2015-05-01,Fingal,houses,99.4
+2015-06-01,Fingal,houses,99.9
+2015-07-01,Fingal,houses,100.1
+2015-08-01,Fingal,houses,100.7
+2015-09-01,Fingal,houses,101.0
+2015-10-01,Fingal,houses,102.3
+2015-11-01,Fingal,houses,102.1
+2015-12-01,Fingal,houses,101.7
+2016-01-01,Fingal,houses,103.3
+2016-02-01,Fingal,houses,103.3
+2016-03-01,Fingal,houses,104.5
+2016-04-01,Fingal,houses,104.1
+2016-05-01,Fingal,houses,103.5
+2016-06-01,Fingal,houses,103.2
+2016-07-01,Fingal,houses,103.1
+2016-08-01,Fingal,houses,102.3
+2016-09-01,Fingal,houses,102.2
+2016-10-01,Fingal,houses,102.3
+2016-11-01,Fingal,houses,102.9
+2016-12-01,Fingal,houses,103.1
+2017-01-01,Fingal,houses,103.1
+2017-02-01,Fingal,houses,104.4
+2017-03-01,Fingal,houses,105.7
+2017-04-01,Fingal,houses,106.4
+2017-05-01,Fingal,houses,108.5
+2017-06-01,Fingal,houses,109.3
+2017-07-01,Fingal,houses,111.0
+2017-08-01,Fingal,houses,112.3
+2017-09-01,Fingal,houses,113.1
+2017-10-01,Fingal,houses,113.8
+2017-11-01,Fingal,houses,115.5
+2017-12-01,Fingal,houses,116.5
+2018-01-01,Fingal,houses,117.4
+2018-02-01,Fingal,houses,119.3
+2018-03-01,Fingal,houses,119.8
+2018-04-01,Fingal,houses,120.3
+2018-05-01,Fingal,houses,120.0
+2018-06-01,Fingal,houses,120.0
+2018-07-01,Fingal,houses,119.5
+2018-08-01,Fingal,houses,118.8
+2018-09-01,Fingal,houses,119.6
+2018-10-01,Fingal,houses,121.0
+2018-11-01,Fingal,houses,120.5
+2018-12-01,Fingal,houses,120.5
+2019-01-01,Fingal,houses,120.0
+2019-02-01,Fingal,houses,120.7
+2019-03-01,Fingal,houses,120.2
+2019-04-01,Fingal,houses,119.8
+2019-05-01,Fingal,houses,121.3
+2019-06-01,Fingal,houses,121.5
+2019-07-01,Fingal,houses,121.4
+2019-08-01,Fingal,houses,121.3
+2019-09-01,Fingal,houses,121.9
+2019-10-01,Fingal,houses,122.5
+2019-11-01,Fingal,houses,123.7
+2019-12-01,Fingal,houses,123.6
+2020-01-01,Fingal,houses,125.6
+2020-02-01,Fingal,houses,126.1
+2020-03-01,Fingal,houses,126.0
+2020-04-01,Fingal,houses,123.8
+2020-05-01,Fingal,houses,123.2
+2020-06-01,Fingal,houses,121.8
+2020-07-01,Fingal,houses,122.5
+2020-08-01,Fingal,houses,123.5
+2020-09-01,Fingal,houses,124.2
+2020-10-01,Fingal,houses,124.9
+2020-11-01,Fingal,houses,124.4
+2020-12-01,Fingal,houses,125.0
+2021-01-01,Fingal,houses,124.7
+2021-02-01,Fingal,houses,125.6
+2021-03-01,Fingal,houses,127.0
+2021-04-01,Fingal,houses,127.5
+2021-05-01,Fingal,houses,127.8
+2021-06-01,Fingal,houses,128.6
+2021-07-01,Fingal,houses,129.9
+2021-08-01,Fingal,houses,133.5
+2021-09-01,Fingal,houses,135.7
+2021-10-01,Fingal,houses,136.1
+2021-11-01,Fingal,houses,137.8
+2021-12-01,Fingal,houses,139.2
+2022-01-01,Fingal,houses,140.5
+2022-02-01,Fingal,houses,141.8
+2022-03-01,Fingal,houses,142.5
+2022-04-01,Fingal,houses,142.0
+2022-05-01,Fingal,houses,143.1
+2022-06-01,Fingal,houses,144.6
+2022-07-01,Fingal,houses,144.9
+2022-08-01,Fingal,houses,146.9
+2022-09-01,Fingal,houses,148.8
+2022-10-01,Fingal,houses,149.6
+2022-11-01,Fingal,houses,149.8
+2022-12-01,Fingal,houses,150.1
+2023-01-01,Fingal,houses,149.6
+2023-02-01,Fingal,houses,148.8
+2023-03-01,Fingal,houses,146.7
+2023-04-01,Fingal,houses,146.4
+2023-05-01,Fingal,houses,146.6
+2023-06-01,Fingal,houses,147.5
+2023-07-01,Fingal,houses,146.7
+2023-08-01,Fingal,houses,147.9
+2023-09-01,Fingal,houses,149.0
+2023-10-01,Fingal,houses,151.2
+2023-11-01,Fingal,houses,153.1
+2023-12-01,Fingal,houses,154.2
+2024-01-01,Fingal,houses,156.2
+2024-02-01,Fingal,houses,156.3
+2024-03-01,Fingal,houses,158.5
+2024-04-01,Fingal,houses,157.6
+2024-05-01,Fingal,houses,158.6
+2024-06-01,Fingal,houses,160.3
+2024-07-01,Fingal,houses,164.0
+2024-08-01,Fingal,houses,165.8
+2024-09-01,Fingal,houses,168.2
+2024-10-01,Fingal,houses,168.4
+2024-11-01,Fingal,houses,170.1
+2024-12-01,Fingal,houses,169.5
+2025-01-01,Fingal,houses,171.1
+2025-02-01,Fingal,houses,170.9
+2025-03-01,Fingal,houses,170.8
+2025-04-01,Fingal,houses,173.0
+2025-05-01,Fingal,houses,173.2
+2025-06-01,Fingal,houses,174.0
+2025-07-01,Fingal,houses,173.9
+2025-08-01,Fingal,houses,173.1
+2025-09-01,Fingal,houses,174.6
+2025-10-01,Fingal,houses,176.2
+2025-11-01,Fingal,houses,177.5
+2025-12-01,Fingal,houses,176.2
+2026-01-01,Fingal,houses,176.7
+2026-02-01,Fingal,houses,176.0
+2026-03-01,Fingal,houses,178.0
+2026-04-01,Fingal,houses,179.9
+2026-05-01,Fingal,houses,180.0
+2026-06-01,Fingal,houses,179.7
+2026-07-01,Fingal,houses,180.9
+2026-08-01,Fingal,houses,180.7
+2026-09-01,Fingal,houses,181.3
+2010-01-01,Mid-East,houses,114.4
+2010-02-01,Mid-East,houses,112.7
+2010-03-01,Mid-East,houses,112.0
+2010-04-01,Mid-East,houses,111.4
+2010-05-01,Mid-East,houses,110.0
+2010-06-01,Mid-East,houses,108.3
+2010-07-01,Mid-East,houses,106.7
+2010-08-01,Mid-East,houses,106.3
+2010-09-01,Mid-East,houses,104.7
+2010-10-01,Mid-East,houses,103.1
+2010-11-01,Mid-East,houses,101.8
+2010-12-01,Mid-East,houses,99.5
+2011-01-01,Mid-East,houses,99.1
+2011-02-01,Mid-East,houses,97.8
+2011-03-01,Mid-East,houses,95.2
+2011-04-01,Mid-East,houses,93.1
+2011-05-01,Mid-East,houses,91.7
+2011-06-01,Mid-East,houses,90.8
+2011-07-01,Mid-East,houses,88.2
+2011-08-01,Mid-East,houses,86.0
+2011-09-01,Mid-East,houses,84.0
+2011-10-01,Mid-East,houses,81.2
+2011-11-01,Mid-East,houses,79.9
+2011-12-01,Mid-East,houses,78.2
+2012-01-01,Mid-East,houses,76.1
+2012-02-01,Mid-East,houses,74.4
+2012-03-01,Mid-East,houses,73.8
+2012-04-01,Mid-East,houses,72.0
+2012-05-01,Mid-East,houses,71.8
+2012-06-01,Mid-East,houses,71.8
+2012-07-01,Mid-East,houses,72.5
+2012-08-01,Mid-East,houses,73.3
+2012-09-01,Mid-East,houses,74.0
+2012-10-01,Mid-East,houses,74.7
+2012-11-01,Mid-East,houses,75.1
+2012-12-01,Mid-East,houses,75.9
+2013-01-01,Mid-East,houses,74.7
+2013-02-01,Mid-East,houses,75.5
+2013-03-01,Mid-East,houses,74.2
+2013-04-01,Mid-East,houses,73.4
+2013-05-01,Mid-East,houses,73.1
+2013-06-01,Mid-East,houses,72.5
+2013-07-01,Mid-East,houses,72.4
+2013-08-01,Mid-East,houses,72.6
+2013-09-01,Mid-East,houses,74.2
+2013-10-01,Mid-East,houses,74.8
+2013-11-01,Mid-East,houses,75.0
+2013-12-01,Mid-East,houses,76.2
+2014-01-01,Mid-East,houses,77.1
+2014-02-01,Mid-East,houses,78.0
+2014-03-01,Mid-East,houses,78.6
+2014-04-01,Mid-East,houses,79.3
+2014-05-01,Mid-East,houses,80.7
+2014-06-01,Mid-East,houses,82.6
+2014-07-01,Mid-East,houses,84.5
+2014-08-01,Mid-East,houses,86.7
+2014-09-01,Mid-East,houses,88.7
+2014-10-01,Mid-East,houses,90.5
+2014-11-01,Mid-East,houses,92.5
+2014-12-01,Mid-East,houses,93.9
+2015-01-01,Mid-East,houses,95.4
+2015-02-01,Mid-East,houses,96.1
+2015-03-01,Mid-East,houses,96.4
+2015-04-01,Mid-East,houses,97.4
+2015-05-01,Mid-East,houses,98.4
+2015-06-01,Mid-East,houses,99.7
+2015-07-01,Mid-East,houses,100.9
+2015-08-01,Mid-East,houses,101.7
+2015-09-01,Mid-East,houses,102.5
+2015-10-01,Mid-East,houses,103.8
+2015-11-01,Mid-East,houses,103.8
+2015-12-01,Mid-East,houses,103.9
+2016-01-01,Mid-East,houses,102.9
+2016-02-01,Mid-East,houses,103.1
+2016-03-01,Mid-East,houses,103.1
+2016-04-01,Mid-East,houses,103.1
+2016-05-01,Mid-East,houses,102.9
+2016-06-01,Mid-East,houses,103.5
+2016-07-01,Mid-East,houses,105.2
+2016-08-01,Mid-East,houses,106.4
+2016-09-01,Mid-East,houses,107.7
+2016-10-01,Mid-East,houses,109.7
+2016-11-01,Mid-East,houses,111.5
+2016-12-01,Mid-East,houses,112.5
+2017-01-01,Mid-East,houses,113.2
+2017-02-01,Mid-East,houses,114.4
+2017-03-01,Mid-East,houses,114.8
+2017-04-01,Mid-East,houses,116.1
+2017-05-01,Mid-East,houses,115.6
+2017-06-01,Mid-East,houses,116.5
+2017-07-01,Mid-East,houses,117.8
+2017-08-01,Mid-East,houses,118.9
+2017-09-01,Mid-East,houses,121.4
+2017-10-01,Mid-East,houses,123.2
+2017-11-01,Mid-East,houses,124.1
+2017-12-01,Mid-East,houses,125.6
+2018-01-01,Mid-East,houses,126.1
+2018-02-01,Mid-East,houses,127.6
+2018-03-01,Mid-East,houses,129.1
+2018-04-01,Mid-East,houses,130.0
+2018-05-01,Mid-East,houses,130.9
+2018-06-01,Mid-East,houses,132.4
+2018-07-01,Mid-East,houses,132.6
+2018-08-01,Mid-East,houses,132.9
+2018-09-01,Mid-East,houses,133.4
+2018-10-01,Mid-East,houses,133.5
+2018-11-01,Mid-East,houses,133.4
+2018-12-01,Mid-East,houses,132.9
+2019-01-01,Mid-East,houses,132.3
+2019-02-01,Mid-East,houses,131.5
+2019-03-01,Mid-East,houses,131.7
+2019-04-01,Mid-East,houses,131.7
+2019-05-01,Mid-East,houses,132.0
+2019-06-01,Mid-East,houses,132.5
+2019-07-01,Mid-East,houses,133.1
+2019-08-01,Mid-East,houses,133.1
+2019-09-01,Mid-East,houses,133.4
+2019-10-01,Mid-East,houses,133.8
+2019-11-01,Mid-East,houses,133.8
+2019-12-01,Mid-East,houses,133.8
+2020-01-01,Mid-East,houses,132.6
+2020-02-01,Mid-East,houses,131.3
+2020-03-01,Mid-East,houses,131.8
+2020-04-01,Mid-East,houses,132.8
+2020-05-01,Mid-East,houses,131.9
+2020-06-01,Mid-East,houses,132.2
+2020-07-01,Mid-East,houses,133.4
+2020-08-01,Mid-East,houses,133.9
+2020-09-01,Mid-East,houses,135.1
+2020-10-01,Mid-East,houses,136.1
+2020-11-01,Mid-East,houses,137.2
+2020-12-01,Mid-East,houses,138.3
+2021-01-01,Mid-East,houses,138.0
+2021-02-01,Mid-East,houses,138.3
+2021-03-01,Mid-East,houses,139.2
+2021-04-01,Mid-East,houses,140.1
+2021-05-01,Mid-East,houses,140.5
+2021-06-01,Mid-East,houses,142.1
+2021-07-01,Mid-East,houses,144.1
+2021-08-01,Mid-East,houses,146.8
+2021-09-01,Mid-East,houses,149.2
+2021-10-01,Mid-East,houses,151.7
+2021-11-01,Mid-East,houses,154.5
+2021-12-01,Mid-East,houses,157.2
+2022-01-01,Mid-East,houses,158.3
+2022-02-01,Mid-East,houses,159.1
+2022-03-01,Mid-East,houses,160.1
+2022-04-01,Mid-East,houses,160.7
+2022-05-01,Mid-East,houses,161.7
+2022-06-01,Mid-East,houses,164.0
+2022-07-01,Mid-East,houses,165.7
+2022-08-01,Mid-East,houses,166.8
+2022-09-01,Mid-East,houses,167.3
+2022-10-01,Mid-East,houses,168.5
+2022-11-01,Mid-East,houses,170.2
+2022-12-01,Mid-East,houses,171.6
+2023-01-01,Mid-East,houses,170.7
+2023-02-01,Mid-East,houses,171.0
+2023-03-01,Mid-East,houses,169.7
+2023-04-01,Mid-East,houses,170.8
+2023-05-01,Mid-East,houses,170.5
+2023-06-01,Mid-East,houses,171.7
+2023-07-01,Mid-East,houses,171.7
+2023-08-01,Mid-East,houses,172.3
+2023-09-01,Mid-East,houses,173.3
+2023-10-01,Mid-East,houses,174.9
+2023-11-01,Mid-East,houses,176.8
+2023-12-01,Mid-East,houses,180.1
+2024-01-01,Mid-East,houses,180.7
+2024-02-01,Mid-East,houses,181.2
+2024-03-01,Mid-East,houses,181.1
+2024-04-01,Mid-East,houses,181.8
+2024-05-01,Mid-East,houses,181.4
+2024-06-01,Mid-East,houses,183.4
+2024-07-01,Mid-East,houses,185.3
+2024-08-01,Mid-East,houses,185.7
+2024-09-01,Mid-East,houses,186.1
+2024-10-01,Mid-East,houses,187.6
+2024-11-01,Mid-East,houses,188.7
+2024-12-01,Mid-East,houses,191.4
+2025-01-01,Mid-East,houses,192.0
+2025-02-01,Mid-East,houses,191.8
+2025-03-01,Mid-East,houses,193.6
+2025-04-01,Mid-East,houses,195.3
+2025-05-01,Mid-East,houses,197.0
+2025-06-01,Mid-East,houses,199.4
+2025-07-01,Mid-East,houses,201.6
+2025-08-01,Mid-East,houses,202.6
+2025-09-01,Mid-East,houses,203.2
+2025-10-01,Mid-East,houses,203.2
+2025-11-01,Mid-East,houses,203.1
+2025-12-01,Mid-East,houses,203.9
+2026-01-01,Mid-East,houses,204.6
+2026-02-01,Mid-East,houses,205.0
+2026-03-01,Mid-East,houses,206.2
+2026-04-01,Mid-East,houses,207.3
+2026-05-01,Mid-East,houses,208.6
+2026-06-01,Mid-East,houses,211.0
+2026-07-01,Mid-East,houses,211.8
+2026-08-01,Mid-East,houses,212.4
+2026-09-01,Mid-East,houses,211.7
+2010-01-01,Mid-West,houses,152.6
+2010-02-01,Mid-West,houses,154.2
+2010-03-01,Mid-West,houses,154.4
+2010-04-01,Mid-West,houses,152.9
+2010-05-01,Mid-West,houses,152.7
+2010-06-01,Mid-West,houses,150.1
+2010-07-01,Mid-West,houses,149.0
+2010-08-01,Mid-West,houses,147.4
+2010-09-01,Mid-West,houses,145.6
+2010-10-01,Mid-West,houses,144.3
+2010-11-01,Mid-West,houses,141.4
+2010-12-01,Mid-West,houses,142.3
+2011-01-01,Mid-West,houses,137.3
+2011-02-01,Mid-West,houses,134.7
+2011-03-01,Mid-West,houses,133.7
+2011-04-01,Mid-West,houses,130.9
+2011-05-01,Mid-West,houses,126.6
+2011-06-01,Mid-West,houses,124.6
+2011-07-01,Mid-West,houses,120.3
+2011-08-01,Mid-West,houses,116.3
+2011-09-01,Mid-West,houses,114.8
+2011-10-01,Mid-West,houses,114.2
+2011-11-01,Mid-West,houses,110.3
+2011-12-01,Mid-West,houses,110.5
+2012-01-01,Mid-West,houses,110.3
+2012-02-01,Mid-West,houses,108.3
+2012-03-01,Mid-West,houses,107.3
+2012-04-01,Mid-West,houses,104.6
+2012-05-01,Mid-West,houses,104.9
+2012-06-01,Mid-West,houses,103.2
+2012-07-01,Mid-West,houses,102.5
+2012-08-01,Mid-West,houses,102.0
+2012-09-01,Mid-West,houses,101.8
+2012-10-01,Mid-West,houses,100.7
+2012-11-01,Mid-West,houses,99.6
+2012-12-01,Mid-West,houses,97.5
+2013-01-01,Mid-West,houses,95.7
+2013-02-01,Mid-West,houses,95.2
+2013-03-01,Mid-West,houses,91.3
+2013-04-01,Mid-West,houses,87.9
+2013-05-01,Mid-West,houses,86.3
+2013-06-01,Mid-West,houses,84.6
+2013-07-01,Mid-West,houses,85.0
+2013-08-01,Mid-West,houses,86.9
+2013-09-01,Mid-West,houses,87.5
+2013-10-01,Mid-West,houses,87.7
+2013-11-01,Mid-West,houses,86.5
+2013-12-01,Mid-West,houses,87.7
+2014-01-01,Mid-West,houses,89.4
+2014-02-01,Mid-West,houses,89.3
+2014-03-01,Mid-West,houses,88.3
+2014-04-01,Mid-West,houses,87.6
+2014-05-01,Mid-West,houses,88.7
+2014-06-01,Mid-West,houses,90.3
+2014-07-01,Mid-West,houses,90.4
+2014-08-01,Mid-West,houses,89.5
+2014-09-01,Mid-West,houses,90.2
+2014-10-01,Mid-West,houses,92.0
+2014-11-01,Mid-West,houses,92.0
+2014-12-01,Mid-West,houses,93.0
+2015-01-01,Mid-West,houses,94.7
+2015-02-01,Mid-West,houses,94.1
+2015-03-01,Mid-West,houses,95.5
+2015-04-01,Mid-West,houses,96.6
+2015-05-01,Mid-West,houses,99.1
+2015-06-01,Mid-West,houses,100.7
+2015-07-01,Mid-West,houses,102.1
+2015-08-01,Mid-West,houses,102.5
+2015-09-01,Mid-West,houses,103.4
+2015-10-01,Mid-West,houses,102.9
+2015-11-01,Mid-West,houses,103.6
+2015-12-01,Mid-West,houses,104.8
+2016-01-01,Mid-West,houses,104.7
+2016-02-01,Mid-West,houses,105.0
+2016-03-01,Mid-West,houses,104.5
+2016-04-01,Mid-West,houses,104.8
+2016-05-01,Mid-West,houses,104.3
+2016-06-01,Mid-West,houses,106.6
+2016-07-01,Mid-West,houses,109.5
+2016-08-01,Mid-West,houses,112.0
+2016-09-01,Mid-West,houses,113.0
+2016-10-01,Mid-West,houses,112.9
+2016-11-01,Mid-West,houses,115.6
+2016-12-01,Mid-West,houses,115.1
+2017-01-01,Mid-West,houses,115.2
+2017-02-01,Mid-West,houses,115.0
+2017-03-01,Mid-West,houses,114.2
+2017-04-01,Mid-West,houses,114.7
+2017-05-01,Mid-West,houses,115.5
+2017-06-01,Mid-West,houses,116.8
+2017-07-01,Mid-West,houses,119.2
+2017-08-01,Mid-West,houses,121.9
+2017-09-01,Mid-West,houses,123.8
+2017-10-01,Mid-West,houses,123.8
+2017-11-01,Mid-West,houses,125.7
+2017-12-01,Mid-West,houses,127.2
+2018-01-01,Mid-West,houses,129.7
+2018-02-01,Mid-West,houses,131.1
+2018-03-01,Mid-West,houses,133.4
+2018-04-01,Mid-West,houses,136.3
+2018-05-01,Mid-West,houses,139.5
+2018-06-01,Mid-West,houses,143.8
+2018-07-01,Mid-West,houses,146.0
+2018-08-01,Mid-West,houses,147.9
+2018-09-01,Mid-West,houses,149.8
+2018-10-01,Mid-West,houses,150.0
+2018-11-01,Mid-West,houses,151.9
+2018-12-01,Mid-West,houses,150.4
+2019-01-01,Mid-West,houses,150.4
+2019-02-01,Mid-West,houses,150.4
+2019-03-01,Mid-West,houses,148.8
+2019-04-01,Mid-West,houses,148.2
+2019-05-01,Mid-West,houses,147.8
+2019-06-01,Mid-West,houses,149.1
+2019-07-01,Mid-West,houses,151.8
+2019-08-01,Mid-West,houses,153.9
+2019-09-01,Mid-West,houses,156.8
+2019-10-01,Mid-West,houses,156.9
+2019-11-01,Mid-West,houses,157.8
+2019-12-01,Mid-West,houses,156.3
+2020-01-01,Mid-West,houses,153.7
+2020-02-01,Mid-West,houses,153.1
+2020-03-01,Mid-West,houses,153.1
+2020-04-01,Mid-West,houses,151.4
+2020-05-01,Mid-West,houses,149.8
+2020-06-01,Mid-West,houses,149.8
+2020-07-01,Mid-West,houses,152.7
+2020-08-01,Mid-West,houses,150.9
+2020-09-01,Mid-West,houses,149.9
+2020-10-01,Mid-West,houses,149.3
+2020-11-01,Mid-West,houses,151.4
+2020-12-01,Mid-West,houses,153.7
+2021-01-01,Mid-West,houses,153.8
+2021-02-01,Mid-West,houses,154.7
+2021-03-01,Mid-West,houses,154.3
+2021-04-01,Mid-West,houses,157.6
+2021-05-01,Mid-West,houses,160.8
+2021-06-01,Mid-West,houses,161.9
+2021-07-01,Mid-West,houses,165.9
+2021-08-01,Mid-West,houses,168.6
+2021-09-01,Mid-West,houses,169.6
+2021-10-01,Mid-West,houses,171.2
+2021-11-01,Mid-West,houses,171.5
+2021-12-01,Mid-West,houses,172.0
+2022-01-01,Mid-West,houses,176.6
+2022-03-01,Mid-West,houses,178.9
+2022-04-01,Mid-West,houses,177.3
+2022-05-01,Mid-West,houses,179.3
+2022-06-01,Mid-West,houses,181.2
+2022-07-01,Mid-West,houses,185.1
+2022-08-01,Mid-West,houses,187.5
+2022-09-01,Mid-West,houses,188.3
+2022-10-01,Mid-West,houses,187.5
+2022-11-01,Mid-West,houses,186.8
+2022-12-01,Mid-West,houses,188.0
+2023-01-01,Mid-West,houses,186.6
+2023-02-01,Mid-West,houses,184.9
+2023-03-01,Mid-West,houses,182.9
+2023-04-01,Mid-West,houses,187.6
+2023-05-01,Mid-West,houses,187.9
+2023-06-01,Mid-West,houses,190.7
+2023-07-01,Mid-West,houses,194.0
+2023-08-01,Mid-West,houses,195.2
+2023-09-01,Mid-West,houses,196.8
+2023-10-01,Mid-West,houses,199.0
+2023-11-01,Mid-West,houses,201.4
+2023-12-01,Mid-West,houses,202.2
+2024-01-01,Mid-West,houses,203.7
+2024-02-01,Mid-West,houses,204.0
+2024-03-01,Mid-West,houses,204.7
+2024-04-01,Mid-West,houses,205.4
+2024-05-01,Mid-West,houses,209.3
+2024-06-01,Mid-West,houses,214.0
+2024-07-01,Mid-West,houses,218.4
+2024-08-01,Mid-West,houses,219.4
+2024-09-01,Mid-West,houses,218.8
+2024-10-01,Mid-West,houses,223.6
+2024-11-01,Mid-West,houses,225.5
+2024-12-01,Mid-West,houses,229.3
+2025-01-01,Mid-West,houses,229.4
+2025-02-01,Mid-West,houses,229.4
+2025-03-01,Mid-West,houses,228.8
+2025-04-01,Mid-West,houses,229.7
+2025-05-01,Mid-West,houses,232.9
+2025-06-01,Mid-West,houses,236.3
+2025-07-01,Mid-West,houses,239.8
+2025-08-01,Mid-West,houses,241.0
+2025-09-01,Mid-West,houses,243.4
+2025-10-01,Mid-West,houses,242.2
+2025-11-01,Mid-West,houses,241.8
+2025-12-01,Mid-West,houses,243.1
+2026-01-01,Mid-West,houses,241.8
+2026-02-01,Mid-West,houses,242.6
+2026-03-01,Mid-West,houses,243.6
+2026-04-01,Mid-West,houses,241.2
+2026-05-01,Mid-West,houses,244.2
+2026-06-01,Mid-West,houses,246.4
+2026-07-01,Mid-West,houses,249.5
+2026-08-01,Mid-West,houses,251.7
+2026-09-01,Mid-West,houses,256.6
+2010-01-01,Midland,houses,159.3
+2010-02-01,Midland,houses,157.3
+2010-03-01,Midland,houses,155.5
+2010-04-01,Midland,houses,153.7
+2010-05-01,Midland,houses,153.1
+2010-06-01,Midland,houses,151.7
+2010-07-01,Midland,houses,146.6
+2010-08-01,Midland,houses,145.5
+2010-09-01,Midland,houses,142.5
+2010-10-01,Midland,houses,140.3
+2010-11-01,Midland,houses,133.4
+2010-12-01,Midland,houses,131.8
+2011-01-01,Midland,houses,127.6
+2011-02-01,Midland,houses,124.1
+2011-03-01,Midland,houses,119.9
+2011-04-01,Midland,houses,115.3
+2011-05-01,Midland,houses,110.7
+2011-06-01,Midland,houses,111.3
+2011-07-01,Midland,houses,108.7
+2011-08-01,Midland,houses,106.7
+2011-09-01,Midland,houses,105.0
+2011-10-01,Midland,houses,103.2
+2011-11-01,Midland,houses,100.8
+2011-12-01,Midland,houses,96.7
+2012-01-01,Midland,houses,96.2
+2012-02-01,Midland,houses,94.6
+2012-03-01,Midland,houses,96.5
+2012-04-01,Midland,houses,96.3
+2012-05-01,Midland,houses,96.6
+2012-06-01,Midland,houses,92.9
+2012-07-01,Midland,houses,90.5
+2012-08-01,Midland,houses,90.1
+2012-09-01,Midland,houses,91.8
+2012-10-01,Midland,houses,90.0
+2012-11-01,Midland,houses,88.2
+2012-12-01,Midland,houses,87.3
+2013-01-01,Midland,houses,85.2
+2013-02-01,Midland,houses,84.9
+2013-03-01,Midland,houses,81.7
+2013-04-01,Midland,houses,83.1
+2013-05-01,Midland,houses,82.7
+2013-06-01,Midland,houses,84.3
+2013-07-01,Midland,houses,83.9
+2013-08-01,Midland,houses,80.3
+2013-09-01,Midland,houses,81.0
+2013-10-01,Midland,houses,80.6
+2013-11-01,Midland,houses,82.9
+2013-12-01,Midland,houses,84.2
+2014-01-01,Midland,houses,83.2
+2014-02-01,Midland,houses,83.6
+2014-03-01,Midland,houses,83.9
+2014-04-01,Midland,houses,85.6
+2014-05-01,Midland,houses,86.3
+2014-06-01,Midland,houses,88.5
+2014-07-01,Midland,houses,88.4
+2014-08-01,Midland,houses,88.9
+2014-09-01,Midland,houses,90.1
+2014-10-01,Midland,houses,91.5
+2014-11-01,Midland,houses,91.0
+2014-12-01,Midland,houses,91.5
+2015-01-01,Midland,houses,94.6
+2015-02-01,Midland,houses,95.1
+2015-03-01,Midland,houses,96.4
+2015-04-01,Midland,houses,95.5
+2015-05-01,Midland,houses,95.8
+2015-06-01,Midland,houses,96.9
+2015-07-01,Midland,houses,98.1
+2015-08-01,Midland,houses,102.0
+2015-09-01,Midland,houses,104.3
+2015-10-01,Midland,houses,106.2
+2015-11-01,Midland,houses,106.3
+2015-12-01,Midland,houses,108.9
+2016-01-01,Midland,houses,110.5
+2016-02-01,Midland,houses,109.5
+2016-03-01,Midland,houses,110.0
+2016-04-01,Midland,houses,111.4
+2016-05-01,Midland,houses,112.2
+2016-06-01,Midland,houses,113.2
+2016-07-01,Midland,houses,115.4
+2016-08-01,Midland,houses,116.3
+2016-09-01,Midland,houses,119.1
+2016-10-01,Midland,houses,121.6
+2016-11-01,Midland,houses,121.6
+2016-12-01,Midland,houses,122.2
+2017-01-01,Midland,houses,121.9
+2017-02-01,Midland,houses,121.4
+2017-03-01,Midland,houses,124.6
+2017-04-01,Midland,houses,126.8
+2017-05-01,Midland,houses,125.4
+2017-06-01,Midland,houses,128.5
+2017-07-01,Midland,houses,131.2
+2017-08-01,Midland,houses,132.8
+2017-09-01,Midland,houses,134.2
+2017-10-01,Midland,houses,132.8
+2017-11-01,Midland,houses,134.4
+2017-12-01,Midland,houses,135.6
+2018-01-01,Midland,houses,136.8
+2018-02-01,Midland,houses,138.9
+2018-03-01,Midland,houses,141.5
+2018-04-01,Midland,houses,143.5
+2018-05-01,Midland,houses,143.3
+2018-06-01,Midland,houses,144.6
+2018-07-01,Midland,houses,146.6
+2018-08-01,Midland,houses,146.6
+2018-09-01,Midland,houses,149.8
+2018-10-01,Midland,houses,151.5
+2018-11-01,Midland,houses,151.0
+2018-12-01,Midland,houses,150.7
+2019-01-01,Midland,houses,150.7
+2019-02-01,Midland,houses,151.8
+2019-03-01,Midland,houses,153.6
+2019-04-01,Midland,houses,154.6
+2019-05-01,Midland,houses,154.8
+2019-06-01,Midland,houses,154.6
+2019-07-01,Midland,houses,152.0
+2019-08-01,Midland,houses,154.2
+2019-09-01,Midland,houses,155.5
+2019-10-01,Midland,houses,156.4
+2019-11-01,Midland,houses,157.6
+2019-12-01,Midland,houses,158.4
+2020-01-01,Midland,houses,156.2
+2020-02-01,Midland,houses,156.3
+2020-03-01,Midland,houses,153.7
+2020-04-01,Midland,houses,153.9
+2020-05-01,Midland,houses,153.3
+2020-06-01,Midland,houses,155.6
+2020-07-01,Midland,houses,156.4
+2020-08-01,Midland,houses,159.3
+2020-09-01,Midland,houses,159.8
+2020-10-01,Midland,houses,159.2
+2020-11-01,Midland,houses,159.5
+2020-12-01,Midland,houses,161.1
+2021-01-01,Midland,houses,161.2
+2021-02-01,Midland,houses,163.5
+2021-03-01,Midland,houses,164.6
+2021-04-01,Midland,houses,165.8
+2021-05-01,Midland,houses,166.8
+2021-06-01,Midland,houses,170.7
+2021-07-01,Midland,houses,173.7
+2021-08-01,Midland,houses,177.2
+2021-09-01,Midland,houses,179.4
+2021-10-01,Midland,houses,181.8
+2021-11-01,Midland,houses,186.6
+2021-12-01,Midland,houses,189.3
+2022-01-01,Midland,houses,191.5
+2022-02-01,Midland,houses,193.4
+2022-03-01,Midland,houses,194.3
+2022-04-01,Midland,houses,194.6
+2022-05-01,Midland,houses,197.4
+2022-06-01,Midland,houses,200.3
+2022-07-01,Midland,houses,202.2
+2022-08-01,Midland,houses,203.9
+2022-09-01,Midland,houses,204.0
+2022-10-01,Midland,houses,203.5
+2022-11-01,Midland,houses,204.2
+2022-12-01,Midland,houses,203.4
+2023-01-01,Midland,houses,205.0
+2023-02-01,Midland,houses,207.0
+2023-03-01,Midland,houses,208.0
+2023-04-01,Midland,houses,207.9
+2023-05-01,Midland,houses,207.6
+2023-06-01,Midland,houses,207.1
+2023-07-01,Midland,houses,208.0
+2023-08-01,Midland,houses,207.8
+2023-09-01,Midland,houses,209.1
+2023-10-01,Midland,houses,210.6
+2023-11-01,Midland,houses,212.1
+2023-12-01,Midland,houses,218.7
+2024-01-01,Midland,houses,223.2
+2024-02-01,Midland,houses,223.8
+2024-03-01,Midland,houses,224.4
+2024-04-01,Midland,houses,226.6
+2024-05-01,Midland,houses,228.6
+2024-06-01,Midland,houses,229.3
+2024-07-01,Midland,houses,230.6
+2024-08-01,Midland,houses,233.4
+2024-09-01,Midland,houses,234.3
+2024-10-01,Midland,houses,236.9
+2024-11-01,Midland,houses,239.1
+2024-12-01,Midland,houses,241.6
+2025-01-01,Midland,houses,244.1
+2025-02-01,Midland,houses,246.3
+2025-03-01,Midland,houses,248.9
+2025-04-01,Midland,houses,248.6
+2025-05-01,Midland,houses,249.3
+2025-06-01,Midland,houses,253.2
+2025-07-01,Midland,houses,257.1
+2025-08-01,Midland,houses,261.9
+2025-09-01,Midland,houses,266.5
+2025-10-01,Midland,houses,272.2
+2025-11-01,Midland,houses,272.5
+2025-12-01,Midland,houses,277.0
+2026-01-01,Midland,houses,282.5
+2026-02-01,Midland,houses,284.0
+2026-03-01,Midland,houses,282.1
+2026-04-01,Midland,houses,279.5
+2026-05-01,Midland,houses,279.8
+2026-06-01,Midland,houses,279.7
+2026-07-01,Midland,houses,279.6
+2026-08-01,Midland,houses,283.7
+2026-09-01,Midland,houses,283.3
+2005-01-01,National,all residential properties,124.9
+2005-02-01,National,all residential properties,125.9
+2005-03-01,National,all residential properties,126.6
+2005-04-01,National,all residential properties,127.5
+2005-05-01,National,all residential properties,128.4
+2005-06-01,National,all residential properties,129.5
+2005-07-01,National,all residential properties,131.6
+2005-08-01,National,all residential properties,133.8
+2005-09-01,National,all residential properties,135.2
+2005-10-01,National,all residential properties,138.1
+2005-11-01,National,all residential properties,139.3
+2005-12-01,National,all residential properties,140.7
+2006-01-01,National,all residential properties,141.4
+2006-02-01,National,all residential properties,141.7
+2006-03-01,National,all residential properties,142.5
+2006-04-01,National,all residential properties,144.6
+2006-05-01,National,all residential properties,147.6
+2006-06-01,National,all residential properties,150.3
+2006-07-01,National,all residential properties,153.7
+2006-08-01,National,all residential properties,157.1
+2006-09-01,National,all residential properties,158.4
+2006-10-01,National,all residential properties,159.4
+2006-11-01,National,all residential properties,159.4
+2006-12-01,National,all residential properties,160.6
+2007-01-01,National,all residential properties,162.0
+2007-02-01,National,all residential properties,162.7
+2007-03-01,National,all residential properties,162.9
+2007-04-01,National,all residential properties,163.6
+2007-05-01,National,all residential properties,163.1
+2007-06-01,National,all residential properties,162.7
+2007-07-01,National,all residential properties,163.2
+2007-08-01,National,all residential properties,162.8
+2007-09-01,National,all residential properties,162.9
+2007-10-01,National,all residential properties,162.4
+2007-11-01,National,all residential properties,162.3
+2007-12-01,National,all residential properties,161.4
+2008-01-01,National,all residential properties,160.0
+2008-02-01,National,all residential properties,158.6
+2008-03-01,National,all residential properties,157.3
+2008-04-01,National,all residential properties,155.9
+2008-05-01,National,all residential properties,154.2
+2008-06-01,National,all residential properties,152.7
+2008-07-01,National,all residential properties,151.8
+2008-08-01,National,all residential properties,150.3
+2008-09-01,National,all residential properties,148.3
+2008-10-01,National,all residential properties,145.1
+2008-11-01,National,all residential properties,142.5
+2008-12-01,National,all residential properties,139.8
+2009-01-01,National,all residential properties,136.2
+2009-02-01,National,all residential properties,132.3
+2009-03-01,National,all residential properties,128.9
+2009-04-01,National,all residential properties,126.0
+2009-05-01,National,all residential properties,123.1
+2009-06-01,National,all residential properties,121.0
+2009-07-01,National,all residential properties,119.3
+2009-08-01,National,all residential properties,117.7
+2009-09-01,National,all residential properties,117.7
+2009-10-01,National,all residential properties,116.3
+2009-11-01,National,all residential properties,115.9
+2009-12-01,National,all residential properties,114.3
+2010-01-01,National,all residential properties,113.2
+2010-02-01,National,all residential properties,111.4
+2010-03-01,National,all residential properties,110.0
+2010-04-01,National,all residential properties,109.4
+2010-05-01,National,all residential properties,107.5
+2010-06-01,National,all residential properties,106.3
+2010-07-01,National,all residential properties,105.2
+2010-08-01,National,all residential properties,104.9
+2010-09-01,National,all residential properties,103.6
+2010-10-01,National,all residential properties,101.9
+2010-11-01,National,all residential properties,99.8
+2010-12-01,National,all residential properties,98.3
+2011-01-01,National,all residential properties,97.5
+2011-02-01,National,all residential properties,95.6
+2011-03-01,National,all residential properties,93.3
+2011-04-01,National,all residential properties,92.0
+2011-05-01,National,all residential properties,90.4
+2011-06-01,National,all residential properties,89.1
+2011-07-01,National,all residential properties,87.2
+2011-08-01,National,all residential properties,85.0
+2011-09-01,National,all residential properties,83.2
+2011-10-01,National,all residential properties,81.7
+2011-11-01,National,all residential properties,80.3
+2011-12-01,National,all residential properties,79.1
+2012-01-01,National,all residential properties,77.8
+2012-02-01,National,all residential properties,76.0
+2012-03-01,National,all residential properties,76.4
+2012-04-01,National,all residential properties,75.2
+2012-05-01,National,all residential properties,75.0
+2012-06-01,National,all residential properties,74.8
+2012-07-01,National,all residential properties,75.6
+2012-08-01,National,all residential properties,75.7
+2012-09-01,National,all residential properties,76.3
+2012-10-01,National,all residential properties,76.6
+2012-11-01,National,all residential properties,76.3
+2012-12-01,National,all residential properties,76.6
+2013-01-01,National,all residential properties,75.2
+2013-02-01,National,all residential properties,74.4
+2013-03-01,National,all residential properties,73.4
+2013-04-01,National,all residential properties,73.7
+2013-05-01,National,all residential properties,73.7
+2013-06-01,National,all residential properties,75.6
+2013-07-01,National,all residential properties,77.4
+2013-08-01,National,all residential properties,78.5
+2013-09-01,National,all residential properties,79.7
+2013-10-01,National,all residential properties,80.2
+2013-11-01,National,all residential properties,80.6
+2013-12-01,National,all residential properties,81.5
+2014-01-01,National,all residential properties,81.6
+2014-02-01,National,all residential properties,82.0
+2014-03-01,National,all residential properties,82.5
+2014-04-01,National,all residential properties,84.3
+2014-05-01,National,all residential properties,86.5
+2014-06-01,National,all residential properties,89.0
+2014-07-01,National,all residential properties,91.7
+2014-08-01,National,all residential properties,93.6
+2014-09-01,National,all residential properties,95.6
+2014-10-01,National,all residential properties,96.6
+2014-11-01,National,all residential properties,96.9
+2014-12-01,National,all residential properties,96.2
+2015-01-01,National,all residential properties,96.5
+2015-02-01,National,all residential properties,96.2
+2015-03-01,National,all residential properties,96.5
+2015-04-01,National,all residential properties,97.3
+2015-05-01,National,all residential properties,98.4
+2015-06-01,National,all residential properties,100.0
+2015-07-01,National,all residential properties,100.8
+2015-08-01,National,all residential properties,102.0
+2015-09-01,National,all residential properties,102.4
+2015-10-01,National,all residential properties,103.5
+2015-11-01,National,all residential properties,103.2
+2015-12-01,National,all residential properties,103.0
+2016-01-01,National,all residential properties,104.0
+2016-02-01,National,all residential properties,103.4
+2016-03-01,National,all residential properties,103.7
+2016-04-01,National,all residential properties,104.3
+2016-05-01,National,all residential properties,104.5
+2016-06-01,National,all residential properties,105.6
+2016-07-01,National,all residential properties,107.9
+2016-08-01,National,all residential properties,109.4
+2016-09-01,National,all residential properties,110.7
+2016-10-01,National,all residential properties,111.2
+2016-11-01,National,all residential properties,112.7
+2016-12-01,National,all residential properties,112.2
+2017-01-01,National,all residential properties,113.0
+2017-02-01,National,all residential properties,113.3
+2017-03-01,National,all residential properties,113.8
+2017-04-01,National,all residential properties,114.2
+2017-05-01,National,all residential properties,115.9
+2017-06-01,National,all residential properties,117.5
+2017-07-01,National,all residential properties,120.4
+2017-08-01,National,all residential properties,122.2
+2017-09-01,National,all residential properties,123.9
+2017-10-01,National,all residential properties,124.3
+2017-11-01,National,all residential properties,125.3
+2017-12-01,National,all residential properties,125.9
+2018-01-01,National,all residential properties,126.5
+2018-02-01,National,all residential properties,127.4
+2018-03-01,National,all residential properties,128.2
+2018-04-01,National,all residential properties,129.5
+2018-05-01,National,all residential properties,130.3
+2018-06-01,National,all residential properties,131.6
+2018-07-01,National,all residential properties,132.4
+2018-08-01,National,all residential properties,133.1
+2018-09-01,National,all residential properties,134.4
+2018-10-01,National,all residential properties,134.7
+2018-11-01,National,all residential properties,134.2
+2018-12-01,National,all residential properties,133.8
+2019-01-01,National,all residential properties,133.1
+2019-02-01,National,all residential properties,132.9
+2019-03-01,National,all residential properties,133.0
+2019-04-01,National,all residential properties,133.3
+2019-05-01,National,all residential properties,133.6
+2019-06-01,National,all residential properties,134.2
+2019-07-01,National,all residential properties,135.3
+2019-08-01,National,all residential properties,135.7
+2019-09-01,National,all residential properties,135.9
+2019-10-01,National,all residential properties,136.0
+2019-11-01,National,all residential properties,135.7
+2019-12-01,National,all residential properties,134.2
+2020-01-01,National,all residential properties,134.4
+2020-02-01,National,all residential properties,134.2
+2020-03-01,National,all residential properties,134.3
+2020-04-01,National,all residential properties,134.2
+2020-05-01,National,all residential properties,134.1
+2020-06-01,National,all residential properties,134.2
+2020-07-01,National,all residential properties,134.4
+2020-08-01,National,all residential properties,134.5
+2020-09-01,National,all residential properties,134.8
+2020-10-01,National,all residential properties,135.4
+2020-11-01,National,all residential properties,136.2
+2020-12-01,National,all residential properties,137.2
+2021-01-01,National,all residential properties,137.8
+2021-02-01,National,all residential properties,138.3
+2021-03-01,National,all residential properties,139.0
+2021-04-01,National,all residential properties,140.2
+2021-05-01,National,all residential properties,141.3
+2021-06-01,National,all residential properties,143.4
+2021-07-01,National,all residential properties,145.8
+2021-08-01,National,all residential properties,149.1
+2021-09-01,National,all residential properties,151.5
+2021-10-01,National,all residential properties,153.3
+2021-11-01,National,all residential properties,155.3
+2021-12-01,National,all residential properties,156.7
+2022-01-01,National,all residential properties,158.1
+2022-02-01,National,all residential properties,159.1
+2022-03-01,National,all residential properties,159.9
+2022-04-01,National,all residential properties,160.5
+2022-05-01,National,all residential properties,161.7
+2022-06-01,National,all residential properties,163.4
+2022-07-01,National,all residential properties,165.0
+2022-08-01,National,all residential properties,166.7
+2022-09-01,National,all residential properties,167.7
+2022-10-01,National,all residential properties,168.1
+2022-11-01,National,all residential properties,168.4
+2022-12-01,National,all residential properties,168.8
+2023-01-01,National,all residential properties,167.9
+2023-02-01,National,all residential properties,167.3
+2023-03-01,National,all residential properties,166.3
+2023-04-01,National,all residential properties,166.1
+2023-05-01,National,all residential properties,165.9
+2023-06-01,National,all residential properties,166.9
+2023-07-01,National,all residential properties,167.7
+2023-08-01,National,all residential properties,168.5
+2023-09-01,National,all residential properties,170.1
+2023-10-01,National,all residential properties,171.9
+2023-11-01,National,all residential properties,173.5
+2023-12-01,National,all residential properties,175.7
+2024-01-01,National,all residential properties,176.9
+2024-02-01,National,all residential properties,177.7
+2024-03-01,National,all residential properties,178.6
+2024-04-01,National,all residential properties,179.3
+2024-05-01,National,all residential properties,180.0
+2024-06-01,National,all residential properties,181.7
+2024-07-01,National,all residential properties,183.9
+2024-08-01,National,all residential properties,185.6
+2024-09-01,National,all residential properties,187.0
+2024-10-01,National,all residential properties,188.5
+2024-11-01,National,all residential properties,190.1
+2024-12-01,National,all residential properties,191.3
+2025-01-01,National,all residential properties,191.6
+2025-02-01,National,all residential properties,191.8
+2025-03-01,National,all residential properties,192.1
+2025-04-01,National,all residential properties,192.9
+2025-05-01,National,all residential properties,194.0
+2025-06-01,National,all residential properties,196.1
+2025-07-01,National,all residential properties,197.7
+2025-08-01,National,all residential properties,199.4
+2025-09-01,National,all residential properties,201.0
+2025-10-01,National,all residential properties,202.2
+2025-11-01,National,all residential properties,203.1
+2025-12-01,National,all residential properties,204.4
+2026-01-01,National,all residential properties,205.2
+2026-02-01,National,all residential properties,204.7
+2026-03-01,National,all residential properties,204.9
+2026-04-01,National,all residential properties,205.0
+2026-05-01,National,all residential properties,205.9
+2026-06-01,National,all residential properties,207.0
+2026-07-01,National,all residential properties,208.2
+2026-08-01,National,all residential properties,209.5
+2026-09-01,National,all residential properties,210.5
+2005-01-01,National,apartments,153.4
+2005-02-01,National,apartments,153.8
+2005-03-01,National,apartments,153.7
+2005-04-01,National,apartments,153.5
+2005-05-01,National,apartments,153.7
+2005-06-01,National,apartments,153.2
+2005-07-01,National,apartments,153.6
+2005-08-01,National,apartments,155.8
+2005-09-01,National,apartments,158.3
+2005-10-01,National,apartments,161.4
+2005-11-01,National,apartments,163.4
+2005-12-01,National,apartments,166.4
+2006-01-01,National,apartments,167.8
+2006-02-01,National,apartments,169.0
+2006-03-01,National,apartments,170.1
+2006-04-01,National,apartments,172.7
+2006-05-01,National,apartments,175.0
+2006-06-01,National,apartments,176.9
+2006-07-01,National,apartments,179.1
+2006-08-01,National,apartments,182.5
+2006-09-01,National,apartments,185.5
+2006-10-01,National,apartments,186.9
+2006-11-01,National,apartments,187.8
+2006-12-01,National,apartments,189.0
+2007-01-01,National,apartments,190.9
+2007-02-01,National,apartments,192.3
+2007-03-01,National,apartments,191.0
+2007-04-01,National,apartments,189.4
+2007-05-01,National,apartments,190.3
+2007-06-01,National,apartments,189.7
+2007-07-01,National,apartments,188.7
+2007-08-01,National,apartments,188.3
+2007-09-01,National,apartments,187.1
+2007-10-01,National,apartments,186.5
+2007-11-01,National,apartments,185.4
+2007-12-01,National,apartments,185.6
+2008-01-01,National,apartments,184.1
+2008-02-01,National,apartments,183.4
+2008-03-01,National,apartments,183.3
+2008-04-01,National,apartments,181.1
+2008-05-01,National,apartments,177.6
+2008-06-01,National,apartments,175.0
+2008-07-01,National,apartments,172.9
+2008-08-01,National,apartments,170.0
+2008-09-01,National,apartments,166.9
+2008-10-01,National,apartments,160.6
+2008-11-01,National,apartments,155.8
+2008-12-01,National,apartments,152.0
+2009-01-01,National,apartments,146.9
+2009-02-01,National,apartments,141.7
+2009-03-01,National,apartments,137.7
+2009-04-01,National,apartments,132.7
+2009-05-01,National,apartments,129.3
+2009-06-01,National,apartments,126.0
+2009-07-01,National,apartments,123.2
+2009-08-01,National,apartments,120.0
+2009-09-01,National,apartments,116.6
+2009-10-01,National,apartments,114.5
+2009-11-01,National,apartments,113.5
+2009-12-01,National,apartments,112.0
+2010-01-01,National,apartments,110.8
+2010-02-01,National,apartments,109.7
+2010-03-01,National,apartments,107.9
+2010-04-01,National,apartments,108.6
+2010-05-01,National,apartments,106.5
+2010-06-01,National,apartments,104.6
+2010-07-01,National,apartments,102.8
+2010-08-01,National,apartments,102.4
+2010-09-01,National,apartments,100.4
+2010-10-01,National,apartments,98.8
+2010-11-01,National,apartments,96.8
+2010-12-01,National,apartments,95.8
+2011-01-01,National,apartments,96.0
+2011-02-01,National,apartments,94.4
+2011-03-01,National,apartments,92.5
+2011-04-01,National,apartments,92.0
+2011-05-01,National,apartments,90.1
+2011-06-01,National,apartments,88.2
+2011-07-01,National,apartments,86.0
+2011-08-01,National,apartments,83.4
+2011-09-01,National,apartments,80.4
+2011-10-01,National,apartments,78.2
+2011-11-01,National,apartments,76.7
+2011-12-01,National,apartments,75.9
+2012-01-01,National,apartments,74.5
+2012-02-01,National,apartments,72.9
+2012-03-01,National,apartments,71.2
+2012-04-01,National,apartments,70.1
+2012-05-01,National,apartments,69.1
+2012-06-01,National,apartments,68.2
+2012-07-01,National,apartments,68.6
+2012-08-01,National,apartments,68.4
+2012-09-01,National,apartments,69.2
+2012-10-01,National,apartments,70.1
+2012-11-01,National,apartments,70.5
+2012-12-01,National,apartments,71.0
+2013-01-01,National,apartments,71.9
+2013-02-01,National,apartments,72.2
+2013-03-01,National,apartments,72.0
+2013-04-01,National,apartments,71.8
+2013-05-01,National,apartments,71.9
+2013-06-01,National,apartments,72.2
+2013-07-01,National,apartments,72.7
+2013-08-01,National,apartments,73.1
+2013-09-01,National,apartments,73.1
+2013-10-01,National,apartments,73.7
+2013-11-01,National,apartments,74.6
+2013-12-01,National,apartments,75.8
+2014-01-01,National,apartments,77.3
+2014-02-01,National,apartments,78.2
+2014-03-01,National,apartments,79.5
+2014-04-01,National,apartments,80.9
+2014-05-01,National,apartments,83.2
+2014-06-01,National,apartments,85.5
+2014-07-01,National,apartments,88.0
+2014-08-01,National,apartments,91.3
+2014-09-01,National,apartments,95.2
+2014-10-01,National,apartments,97.3
+2014-11-01,National,apartments,98.7
+2014-12-01,National,apartments,99.1
+2015-01-01,National,apartments,99.9
+2015-02-01,National,apartments,99.1
+2015-03-01,National,apartments,98.0
+2015-04-01,National,apartments,97.4
+2015-05-01,National,apartments,97.7
+2015-06-01,National,apartments,98.8
+2015-07-01,National,apartments,99.7
+2015-08-01,National,apartments,100.8
+2015-09-01,National,apartments,101.6
+2015-10-01,National,apartments,103.3
+2015-11-01,National,apartments,102.0
+2015-12-01,National,apartments,101.7
+2016-01-01,National,apartments,102.6
+2016-02-01,National,apartments,102.7
+2016-03-01,National,apartments,103.2
+2016-04-01,National,apartments,104.3
+2016-05-01,National,apartments,105.2
+2016-06-01,National,apartments,107.0
+2016-07-01,National,apartments,107.4
+2016-08-01,National,apartments,108.6
+2016-09-01,National,apartments,109.7
+2016-10-01,National,apartments,110.4
+2016-11-01,National,apartments,112.1
+2016-12-01,National,apartments,111.7
+2017-01-01,National,apartments,113.1
+2017-02-01,National,apartments,113.3
+2017-03-01,National,apartments,113.6
+2017-04-01,National,apartments,113.7
+2017-05-01,National,apartments,115.8
+2017-06-01,National,apartments,116.5
+2017-07-01,National,apartments,118.8
+2017-08-01,National,apartments,121.3
+2017-09-01,National,apartments,122.8
+2017-10-01,National,apartments,124.4
+2017-11-01,National,apartments,125.7
+2017-12-01,National,apartments,127.5
+2018-01-01,National,apartments,127.7
+2018-02-01,National,apartments,128.8
+2018-03-01,National,apartments,129.8
+2018-04-01,National,apartments,132.1
+2018-05-01,National,apartments,133.4
+2018-06-01,National,apartments,134.5
+2018-07-01,National,apartments,135.4
+2018-08-01,National,apartments,136.7
+2018-09-01,National,apartments,137.3
+2018-10-01,National,apartments,137.3
+2018-11-01,National,apartments,137.8
+2018-12-01,National,apartments,137.5
+2019-01-01,National,apartments,136.8
+2019-02-01,National,apartments,135.8
+2019-03-01,National,apartments,135.5
+2019-04-01,National,apartments,135.7
+2019-05-01,National,apartments,135.6
+2019-06-01,National,apartments,136.1
+2019-07-01,National,apartments,137.4
+2019-08-01,National,apartments,138.0
+2019-09-01,National,apartments,138.3
+2019-10-01,National,apartments,138.3
+2019-11-01,National,apartments,137.3
+2019-12-01,National,apartments,134.2
+2020-01-01,National,apartments,135.7
+2020-02-01,National,apartments,136.3
+2020-03-01,National,apartments,136.9
+2020-04-01,National,apartments,137.7
+2020-05-01,National,apartments,138.1
+2020-06-01,National,apartments,139.1
+2020-07-01,National,apartments,139.6
+2020-08-01,National,apartments,139.4
+2020-09-01,National,apartments,139.9
+2020-10-01,National,apartments,140.8
+2020-11-01,National,apartments,140.6
+2020-12-01,National,apartments,140.9
+2021-01-01,National,apartments,140.2
+2021-02-01,National,apartments,140.6
+2021-03-01,National,apartments,141.3
+2021-04-01,National,apartments,142.8
+2021-05-01,National,apartments,144.7
+2021-06-01,National,apartments,146.9
+2021-07-01,National,apartments,149.3
+2021-08-01,National,apartments,151.5
+2021-09-01,National,apartments,153.7
+2021-10-01,National,apartments,155.0
+2021-11-01,National,apartments,157.5
+2021-12-01,National,apartments,158.8
+2022-01-01,National,apartments,159.7
+2022-02-01,National,apartments,160.7
+2022-03-01,National,apartments,161.6
+2022-04-01,National,apartments,162.3
+2022-05-01,National,apartments,163.0
+2022-06-01,National,apartments,164.3
+2022-07-01,National,apartments,165.0
+2022-08-01,National,apartments,166.3
+2022-09-01,National,apartments,166.0
+2022-10-01,National,apartments,167.5
+2022-11-01,National,apartments,167.1
+2022-12-01,National,apartments,167.3
+2023-01-01,National,apartments,166.5
+2023-02-01,National,apartments,166.3
+2023-03-01,National,apartments,165.3
+2023-04-01,National,apartments,164.9
+2023-05-01,National,apartments,165.0
+2023-06-01,National,apartments,165.3
+2023-07-01,National,apartments,166.0
+2023-08-01,National,apartments,167.3
+2023-09-01,National,apartments,169.0
+2023-10-01,National,apartments,169.8
+2023-11-01,National,apartments,171.9
+2023-12-01,National,apartments,174.0
+2024-01-01,National,apartments,174.8
+2024-02-01,National,apartments,176.1
+2024-03-01,National,apartments,176.5
+2024-04-01,National,apartments,177.2
+2024-05-01,National,apartments,177.8
+2024-06-01,National,apartments,178.4
+2024-07-01,National,apartments,180.7
+2024-08-01,National,apartments,181.5
+2024-09-01,National,apartments,182.4
+2024-10-01,National,apartments,183.8
+2024-11-01,National,apartments,185.1
+2024-12-01,National,apartments,185.7
+2025-01-01,National,apartments,185.3
+2025-02-01,National,apartments,185.3
+2025-03-01,National,apartments,186.4
+2025-04-01,National,apartments,188.4
+2025-05-01,National,apartments,190.3
+2025-06-01,National,apartments,190.9
+2025-07-01,National,apartments,192.1
+2025-08-01,National,apartments,194.0
+2025-09-01,National,apartments,195.9
+2025-10-01,National,apartments,197.8
+2025-11-01,National,apartments,198.7
+2025-12-01,National,apartments,201.8
+2026-01-01,National,apartments,203.2
+2026-02-01,National,apartments,202.9
+2026-03-01,National,apartments,203.8
+2026-04-01,National,apartments,203.8
+2026-05-01,National,apartments,204.4
+2026-06-01,National,apartments,206.1
+2026-07-01,National,apartments,206.5
+2026-08-01,National,apartments,206.9
+2026-09-01,National,apartments,207.3
+2005-01-01,National,houses,120.7
+2005-02-01,National,houses,121.8
+2005-03-01,National,houses,122.7
+2005-04-01,National,houses,123.7
+2005-05-01,National,houses,124.6
+2005-06-01,National,houses,126.0
+2005-07-01,National,houses,128.2
+2005-08-01,National,houses,130.2
+2005-09-01,National,houses,131.3
+2005-10-01,National,houses,134.1
+2005-11-01,National,houses,135.3
+2005-12-01,National,houses,136.5
+2006-01-01,National,houses,137.3
+2006-02-01,National,houses,137.7
+2006-03-01,National,houses,138.5
+2006-04-01,National,houses,140.5
+2006-05-01,National,houses,143.4
+2006-06-01,National,houses,146.2
+2006-07-01,National,houses,149.7
+2006-08-01,National,houses,153.0
+2006-09-01,National,houses,154.1
+2006-10-01,National,houses,155.1
+2006-11-01,National,houses,155.2
+2006-12-01,National,houses,156.5
+2007-01-01,National,houses,157.7
+2007-02-01,National,houses,158.3
+2007-03-01,National,houses,158.9
+2007-04-01,National,houses,160.0
+2007-05-01,National,houses,159.2
+2007-06-01,National,houses,158.8
+2007-07-01,National,houses,159.4
+2007-08-01,National,houses,159.0
+2007-09-01,National,houses,159.2
+2007-10-01,National,houses,158.7
+2007-11-01,National,houses,158.8
+2007-12-01,National,houses,157.6
+2008-01-01,National,houses,156.3
+2008-02-01,National,houses,154.8
+2008-03-01,National,houses,153.2
+2008-04-01,National,houses,152.1
+2008-05-01,National,houses,151.0
+2008-06-01,National,houses,149.7
+2008-07-01,National,houses,148.9
+2008-08-01,National,houses,147.5
+2008-09-01,National,houses,145.7
+2008-10-01,National,houses,143.3
+2008-11-01,National,houses,141.1
+2008-12-01,National,houses,138.3
+2009-01-01,National,houses,134.9
+2009-02-01,National,houses,131.2
+2009-03-01,National,houses,127.7
+2009-04-01,National,houses,125.1
+2009-05-01,National,houses,122.1
+2009-06-01,National,houses,120.1
+2009-07-01,National,houses,118.4
+2009-08-01,National,houses,117.2
+2009-09-01,National,houses,117.8
+2009-10-01,National,houses,116.5
+2009-11-01,National,houses,116.0
+2009-12-01,National,houses,114.4
+2010-01-01,National,houses,113.3
+2010-02-01,National,houses,111.5
+2010-03-01,National,houses,110.2
+2010-04-01,National,houses,109.3
+2010-05-01,National,houses,107.6
+2010-06-01,National,houses,106.6
+2010-07-01,National,houses,105.7
+2010-08-01,National,houses,105.3
+2010-09-01,National,houses,104.1
+2010-10-01,National,houses,102.3
+2010-11-01,National,houses,100.2
+2010-12-01,National,houses,98.6
+2011-01-01,National,houses,97.6
+2011-02-01,National,houses,95.7
+2011-03-01,National,houses,93.4
+2011-04-01,National,houses,92.0
+2011-05-01,National,houses,90.5
+2011-06-01,National,houses,89.3
+2011-07-01,National,houses,87.5
+2011-08-01,National,houses,85.4
+2011-09-01,National,houses,83.8
+2011-10-01,National,houses,82.3
+2011-11-01,National,houses,80.8
+2011-12-01,National,houses,79.4
+2012-01-01,National,houses,78.1
+2012-02-01,National,houses,76.3
+2012-03-01,National,houses,77.0
+2012-04-01,National,houses,75.7
+2012-05-01,National,houses,75.5
+2012-06-01,National,houses,75.5
+2012-07-01,National,houses,76.2
+2012-08-01,National,houses,76.4
+2012-09-01,National,houses,76.9
+2012-10-01,National,houses,77.1
+2012-11-01,National,houses,76.8
+2012-12-01,National,houses,77.1
+2013-01-01,National,houses,75.5
+2013-02-01,National,houses,74.6
+2013-03-01,National,houses,73.6
+2013-04-01,National,houses,74.0
+2013-05-01,National,houses,74.0
+2013-06-01,National,houses,76.0
+2013-07-01,National,houses,77.9
+2013-08-01,National,houses,79.1
+2013-09-01,National,houses,80.4
+2013-10-01,National,houses,80.9
+2013-11-01,National,houses,81.1
+2013-12-01,National,houses,82.1
+2014-01-01,National,houses,81.9
+2014-02-01,National,houses,82.3
+2014-03-01,National,houses,82.7
+2014-04-01,National,houses,84.5
+2014-05-01,National,houses,86.7
+2014-06-01,National,houses,89.2
+2014-07-01,National,houses,92.0
+2014-08-01,National,houses,93.5
+2014-09-01,National,houses,95.2
+2014-10-01,National,houses,96.2
+2014-11-01,National,houses,96.6
+2014-12-01,National,houses,96.0
+2015-01-01,National,houses,96.3
+2015-02-01,National,houses,96.2
+2015-03-01,National,houses,96.7
+2015-04-01,National,houses,97.6
+2015-05-01,National,houses,98.7
+2015-06-01,National,houses,100.0
+2015-07-01,National,houses,100.7
+2015-08-01,National,houses,101.8
+2015-09-01,National,houses,102.2
+2015-10-01,National,houses,103.2
+2015-11-01,National,houses,103.3
+2015-12-01,National,houses,103.3
+2016-01-01,National,houses,104.1
+2016-02-01,National,houses,103.4
+2016-03-01,National,houses,103.6
+2016-04-01,National,houses,104.1
+2016-05-01,National,houses,104.1
+2016-06-01,National,houses,105.0
+2016-07-01,National,houses,107.7
+2016-08-01,National,houses,109.3
+2016-09-01,National,houses,110.6
+2016-10-01,National,houses,111.2
+2016-11-01,National,houses,112.6
+2016-12-01,National,houses,112.3
+2017-01-01,National,houses,112.9
+2017-02-01,National,houses,113.2
+2017-03-01,National,houses,113.8
+2017-04-01,National,houses,114.2
+2017-05-01,National,houses,115.7
+2017-06-01,National,houses,117.4
+2017-07-01,National,houses,120.3
+2017-08-01,National,houses,121.9
+2017-09-01,National,houses,123.6
+2017-10-01,National,houses,124.0
+2017-11-01,National,houses,125.0
+2017-12-01,National,houses,125.4
+2018-01-01,National,houses,126.3
+2018-02-01,National,houses,127.2
+2018-03-01,National,houses,127.9
+2018-04-01,National,houses,128.9
+2018-05-01,National,houses,129.6
+2018-06-01,National,houses,130.9
+2018-07-01,National,houses,131.8
+2018-08-01,National,houses,132.4
+2018-09-01,National,houses,133.8
+2018-10-01,National,houses,134.3
+2018-11-01,National,houses,133.7
+2018-12-01,National,houses,133.3
+2019-01-01,National,houses,132.6
+2019-02-01,National,houses,132.5
+2019-03-01,National,houses,132.7
+2019-04-01,National,houses,132.8
+2019-05-01,National,houses,133.1
+2019-06-01,National,houses,133.6
+2019-07-01,National,houses,134.6
+2019-08-01,National,houses,134.9
+2019-09-01,National,houses,135.2
+2019-10-01,National,houses,135.5
+2019-11-01,National,houses,135.5
+2019-12-01,National,houses,134.6
+2020-01-01,National,houses,134.6
+2020-02-01,National,houses,134.3
+2020-03-01,National,houses,134.2
+2020-04-01,National,houses,134.0
+2020-05-01,National,houses,133.8
+2020-06-01,National,houses,133.8
+2020-07-01,National,houses,134.0
+2020-08-01,National,houses,134.1
+2020-09-01,National,houses,134.3
+2020-10-01,National,houses,134.9
+2020-11-01,National,houses,135.9
+2020-12-01,National,houses,137.0
+2021-01-01,National,houses,137.7
+2021-02-01,National,houses,138.2
+2021-03-01,National,houses,139.0
+2021-04-01,National,houses,140.2
+2021-05-01,National,houses,141.2
+2021-06-01,National,houses,143.2
+2021-07-01,National,houses,145.7
+2021-08-01,National,houses,149.1
+2021-09-01,National,houses,151.5
+2021-10-01,National,houses,153.4
+2021-11-01,National,houses,155.3
+2021-12-01,National,houses,156.7
+2022-01-01,National,houses,158.2
+2022-02-01,National,houses,159.3
+2022-03-01,National,houses,160.0
+2022-04-01,National,houses,160.6
+2022-05-01,National,houses,161.9
+2022-06-01,National,houses,163.6
+2022-07-01,National,houses,165.3
+2022-08-01,National,houses,167.1
+2022-09-01,National,houses,168.3
+2022-10-01,National,houses,168.5
+2022-11-01,National,houses,168.9
+2022-12-01,National,houses,169.3
+2023-01-01,National,houses,168.4
+2023-02-01,National,houses,167.8
+2023-03-01,National,houses,166.8
+2023-04-01,National,houses,166.7
+2023-05-01,National,houses,166.4
+2023-06-01,National,houses,167.4
+2023-07-01,National,houses,168.3
+2023-08-01,National,houses,169.0
+2023-09-01,National,houses,170.6
+2023-10-01,National,houses,172.5
+2023-11-01,National,houses,174.1
+2023-12-01,National,houses,176.3
+2024-01-01,National,houses,177.5
+2024-02-01,National,houses,178.3
+2024-03-01,National,houses,179.2
+2024-04-01,National,houses,180.0
+2024-05-01,National,houses,180.7
+2024-06-01,National,houses,182.5
+2024-07-01,National,houses,184.8
+2024-08-01,National,houses,186.6
+2024-09-01,National,houses,188.1
+2024-10-01,National,houses,189.6
+2024-11-01,National,houses,191.3
+2024-12-01,National,houses,192.5
+2025-01-01,National,houses,193.0
+2025-02-01,National,houses,193.2
+2025-03-01,National,houses,193.3
+2025-04-01,National,houses,194.0
+2025-05-01,National,houses,195.0
+2025-06-01,National,houses,197.2
+2025-07-01,National,houses,198.9
+2025-08-01,National,houses,200.7
+2025-09-01,National,houses,202.2
+2025-10-01,National,houses,203.3
+2025-11-01,National,houses,204.2
+2025-12-01,National,houses,205.1
+2026-01-01,National,houses,205.9
+2026-02-01,National,houses,205.3
+2026-03-01,National,houses,205.4
+2026-04-01,National,houses,205.6
+2026-05-01,National,houses,206.4
+2026-06-01,National,houses,207.5
+2026-07-01,National,houses,208.8
+2026-08-01,National,houses,210.3
+2026-09-01,National,houses,211.4
+2005-01-01,National excluding Dublin,all residential properties,142.1
+2005-02-01,National excluding Dublin,all residential properties,142.2
+2005-03-01,National excluding Dublin,all residential properties,142.9
+2005-04-01,National excluding Dublin,all residential properties,143.8
+2005-05-01,National excluding Dublin,all residential properties,144.8
+2005-06-01,National excluding Dublin,all residential properties,146.7
+2005-07-01,National excluding Dublin,all residential properties,149.3
+2005-08-01,National excluding Dublin,all residential properties,151.6
+2005-09-01,National excluding Dublin,all residential properties,152.7
+2005-10-01,National excluding Dublin,all residential properties,155.3
+2005-11-01,National excluding Dublin,all residential properties,156.3
+2005-12-01,National excluding Dublin,all residential properties,158.2
+2006-01-01,National excluding Dublin,all residential properties,159.0
+2006-02-01,National excluding Dublin,all residential properties,158.9
+2006-03-01,National excluding Dublin,all residential properties,159.7
+2006-04-01,National excluding Dublin,all residential properties,161.8
+2006-05-01,National excluding Dublin,all residential properties,164.6
+2006-06-01,National excluding Dublin,all residential properties,166.9
+2006-07-01,National excluding Dublin,all residential properties,169.7
+2006-08-01,National excluding Dublin,all residential properties,172.8
+2006-09-01,National excluding Dublin,all residential properties,174.9
+2006-10-01,National excluding Dublin,all residential properties,176.0
+2006-11-01,National excluding Dublin,all residential properties,176.3
+2006-12-01,National excluding Dublin,all residential properties,178.4
+2007-01-01,National excluding Dublin,all residential properties,180.6
+2007-02-01,National excluding Dublin,all residential properties,181.4
+2007-03-01,National excluding Dublin,all residential properties,182.7
+2007-04-01,National excluding Dublin,all residential properties,183.6
+2007-05-01,National excluding Dublin,all residential properties,183.7
+2007-06-01,National excluding Dublin,all residential properties,182.9
+2007-07-01,National excluding Dublin,all residential properties,183.1
+2007-08-01,National excluding Dublin,all residential properties,183.0
+2007-09-01,National excluding Dublin,all residential properties,182.9
+2007-10-01,National excluding Dublin,all residential properties,182.1
+2007-11-01,National excluding Dublin,all residential properties,182.8
+2007-12-01,National excluding Dublin,all residential properties,182.5
+2008-01-01,National excluding Dublin,all residential properties,182.2
+2008-02-01,National excluding Dublin,all residential properties,180.3
+2008-03-01,National excluding Dublin,all residential properties,178.5
+2008-04-01,National excluding Dublin,all residential properties,176.3
+2008-05-01,National excluding Dublin,all residential properties,173.4
+2008-06-01,National excluding Dublin,all residential properties,171.8
+2008-07-01,National excluding Dublin,all residential properties,171.3
+2008-08-01,National excluding Dublin,all residential properties,169.9
+2008-09-01,National excluding Dublin,all residential properties,169.3
+2008-10-01,National excluding Dublin,all residential properties,166.6
+2008-11-01,National excluding Dublin,all residential properties,164.4
+2008-12-01,National excluding Dublin,all residential properties,161.3
+2009-01-01,National excluding Dublin,all residential properties,157.4
+2009-02-01,National excluding Dublin,all residential properties,154.2
+2009-03-01,National excluding Dublin,all residential properties,151.0
+2009-04-01,National excluding Dublin,all residential properties,148.6
+2009-05-01,National excluding Dublin,all residential properties,145.1
+2009-06-01,National excluding Dublin,all residential properties,142.4
+2009-07-01,National excluding Dublin,all residential properties,140.0
+2009-08-01,National excluding Dublin,all residential properties,137.3
+2009-09-01,National excluding Dublin,all residential properties,137.6
+2009-10-01,National excluding Dublin,all residential properties,136.7
+2009-11-01,National excluding Dublin,all residential properties,137.0
+2009-12-01,National excluding Dublin,all residential properties,135.7
+2010-01-01,National excluding Dublin,all residential properties,135.3
+2010-02-01,National excluding Dublin,all residential properties,133.7
+2010-03-01,National excluding Dublin,all residential properties,132.9
+2010-04-01,National excluding Dublin,all residential properties,131.8
+2010-05-01,National excluding Dublin,all residential properties,128.8
+2010-06-01,National excluding Dublin,all residential properties,127.8
+2010-07-01,National excluding Dublin,all residential properties,126.2
+2010-08-01,National excluding Dublin,all residential properties,125.0
+2010-09-01,National excluding Dublin,all residential properties,122.4
+2010-10-01,National excluding Dublin,all residential properties,120.2
+2010-11-01,National excluding Dublin,all residential properties,117.7
+2010-12-01,National excluding Dublin,all residential properties,116.3
+2011-01-01,National excluding Dublin,all residential properties,115.5
+2011-02-01,National excluding Dublin,all residential properties,113.4
+2011-03-01,National excluding Dublin,all residential properties,110.9
+2011-04-01,National excluding Dublin,all residential properties,108.9
+2011-05-01,National excluding Dublin,all residential properties,106.9
+2011-06-01,National excluding Dublin,all residential properties,105.3
+2011-07-01,National excluding Dublin,all residential properties,102.5
+2011-08-01,National excluding Dublin,all residential properties,99.4
+2011-09-01,National excluding Dublin,all residential properties,97.8
+2011-10-01,National excluding Dublin,all residential properties,96.3
+2011-11-01,National excluding Dublin,all residential properties,95.1
+2011-12-01,National excluding Dublin,all residential properties,93.9
+2012-01-01,National excluding Dublin,all residential properties,92.5
+2012-02-01,National excluding Dublin,all residential properties,90.8
+2012-03-01,National excluding Dublin,all residential properties,91.1
+2012-04-01,National excluding Dublin,all residential properties,88.7
+2012-05-01,National excluding Dublin,all residential properties,88.1
+2012-06-01,National excluding Dublin,all residential properties,87.3
+2012-07-01,National excluding Dublin,all residential properties,87.4
+2012-08-01,National excluding Dublin,all residential properties,86.6
+2012-09-01,National excluding Dublin,all residential properties,87.0
+2012-10-01,National excluding Dublin,all residential properties,86.8
+2012-11-01,National excluding Dublin,all residential properties,85.6
+2012-12-01,National excluding Dublin,all residential properties,85.3
+2013-01-01,National excluding Dublin,all residential properties,82.9
+2013-02-01,National excluding Dublin,all residential properties,82.5
+2013-03-01,National excluding Dublin,all residential properties,80.7
+2013-04-01,National excluding Dublin,all residential properties,80.5
+2013-05-01,National excluding Dublin,all residential properties,79.8
+2013-06-01,National excluding Dublin,all residential properties,80.9
+2013-07-01,National excluding Dublin,all residential properties,81.6
+2013-08-01,National excluding Dublin,all residential properties,81.8
+2013-09-01,National excluding Dublin,all residential properties,82.9
+2013-10-01,National excluding Dublin,all residential properties,83.4
+2013-11-01,National excluding Dublin,all residential properties,83.0
+2013-12-01,National excluding Dublin,all residential properties,84.0
+2014-01-01,National excluding Dublin,all residential properties,83.7
+2014-02-01,National excluding Dublin,all residential properties,84.0
+2014-03-01,National excluding Dublin,all residential properties,83.6
+2014-04-01,National excluding Dublin,all residential properties,84.6
+2014-05-01,National excluding Dublin,all residential properties,86.0
+2014-06-01,National excluding Dublin,all residential properties,87.0
+2014-07-01,National excluding Dublin,all residential properties,88.5
+2014-08-01,National excluding Dublin,all residential properties,90.0
+2014-09-01,National excluding Dublin,all residential properties,91.5
+2014-10-01,National excluding Dublin,all residential properties,93.1
+2014-11-01,National excluding Dublin,all residential properties,94.2
+2014-12-01,National excluding Dublin,all residential properties,94.3
+2015-01-01,National excluding Dublin,all residential properties,94.6
+2015-02-01,National excluding Dublin,all residential properties,94.5
+2015-03-01,National excluding Dublin,all residential properties,95.2
+2015-04-01,National excluding Dublin,all residential properties,96.7
+2015-05-01,National excluding Dublin,all residential properties,98.4
+2015-06-01,National excluding Dublin,all residential properties,100.1
+2015-07-01,National excluding Dublin,all residential properties,101.2
+2015-08-01,National excluding Dublin,all residential properties,102.6
+2015-09-01,National excluding Dublin,all residential properties,103.4
+2015-10-01,National excluding Dublin,all residential properties,104.5
+2015-11-01,National excluding Dublin,all residential properties,104.3
+2015-12-01,National excluding Dublin,all residential properties,104.4
+2016-01-01,National excluding Dublin,all residential properties,104.9
+2016-02-01,National excluding Dublin,all residential properties,104.4
+2016-03-01,National excluding Dublin,all residential properties,104.8
+2016-04-01,National excluding Dublin,all residential properties,105.5
+2016-05-01,National excluding Dublin,all residential properties,106.2
+2016-06-01,National excluding Dublin,all residential properties,108.2
+2016-07-01,National excluding Dublin,all residential properties,111.5
+2016-08-01,National excluding Dublin,all residential properties,112.9
+2016-09-01,National excluding Dublin,all residential properties,113.9
+2016-10-01,National excluding Dublin,all residential properties,114.7
+2016-11-01,National excluding Dublin,all residential properties,116.4
+2016-12-01,National excluding Dublin,all residential properties,116.2
+2017-01-01,National excluding Dublin,all residential properties,117.1
+2017-02-01,National excluding Dublin,all residential properties,117.5
+2017-03-01,National excluding Dublin,all residential properties,117.7
+2017-04-01,National excluding Dublin,all residential properties,119.5
+2017-05-01,National excluding Dublin,all residential properties,120.0
+2017-06-01,National excluding Dublin,all residential properties,120.9
+2017-07-01,National excluding Dublin,all residential properties,124.3
+2017-08-01,National excluding Dublin,all residential properties,126.2
+2017-09-01,National excluding Dublin,all residential properties,128.1
+2017-10-01,National excluding Dublin,all residential properties,128.4
+2017-11-01,National excluding Dublin,all residential properties,130.1
+2017-12-01,National excluding Dublin,all residential properties,130.8
+2018-01-01,National excluding Dublin,all residential properties,131.3
+2018-02-01,National excluding Dublin,all residential properties,132.0
+2018-03-01,National excluding Dublin,all residential properties,133.8
+2018-04-01,National excluding Dublin,all residential properties,136.0
+2018-05-01,National excluding Dublin,all residential properties,136.7
+2018-06-01,National excluding Dublin,all residential properties,139.3
+2018-07-01,National excluding Dublin,all residential properties,140.0
+2018-08-01,National excluding Dublin,all residential properties,140.4
+2018-09-01,National excluding Dublin,all residential properties,141.9
+2018-10-01,National excluding Dublin,all residential properties,142.1
+2018-11-01,National excluding Dublin,all residential properties,142.1
+2018-12-01,National excluding Dublin,all residential properties,142.4
+2019-01-01,National excluding Dublin,all residential properties,141.6
+2019-02-01,National excluding Dublin,all residential properties,141.6
+2019-03-01,National excluding Dublin,all residential properties,142.9
+2019-04-01,National excluding Dublin,all residential properties,143.4
+2019-05-01,National excluding Dublin,all residential properties,143.9
+2019-06-01,National excluding Dublin,all residential properties,144.8
+2019-07-01,National excluding Dublin,all residential properties,146.2
+2019-08-01,National excluding Dublin,all residential properties,146.5
+2019-09-01,National excluding Dublin,all residential properties,146.7
+2019-10-01,National excluding Dublin,all residential properties,147.0
+2019-11-01,National excluding Dublin,all residential properties,146.8
+2019-12-01,National excluding Dublin,all residential properties,145.9
+2020-01-01,National excluding Dublin,all residential properties,145.3
+2020-02-01,National excluding Dublin,all residential properties,144.8
+2020-03-01,National excluding Dublin,all residential properties,144.7
+2020-04-01,National excluding Dublin,all residential properties,145.1
+2020-05-01,National excluding Dublin,all residential properties,145.2
+2020-06-01,National excluding Dublin,all residential properties,145.7
+2020-07-01,National excluding Dublin,all residential properties,146.3
+2020-08-01,National excluding Dublin,all residential properties,146.4
+2020-09-01,National excluding Dublin,all residential properties,146.9
+2020-10-01,National excluding Dublin,all residential properties,147.5
+2020-11-01,National excluding Dublin,all residential properties,148.7
+2020-12-01,National excluding Dublin,all residential properties,150.2
+2021-01-01,National excluding Dublin,all residential properties,151.0
+2021-02-01,National excluding Dublin,all residential properties,151.2
+2021-03-01,National excluding Dublin,all residential properties,151.5
+2021-04-01,National excluding Dublin,all residential properties,152.8
+2021-05-01,National excluding Dublin,all residential properties,154.0
+2021-06-01,National excluding Dublin,all residential properties,156.4
+2021-07-01,National excluding Dublin,all residential properties,159.3
+2021-08-01,National excluding Dublin,all residential properties,163.1
+2021-09-01,National excluding Dublin,all residential properties,166.1
+2021-10-01,National excluding Dublin,all residential properties,168.5
+2021-11-01,National excluding Dublin,all residential properties,171.0
+2021-12-01,National excluding Dublin,all residential properties,173.1
+2022-01-01,National excluding Dublin,all residential properties,175.2
+2022-02-01,National excluding Dublin,all residential properties,176.3
+2022-03-01,National excluding Dublin,all residential properties,177.4
+2022-04-01,National excluding Dublin,all residential properties,178.4
+2022-05-01,National excluding Dublin,all residential properties,179.7
+2022-06-01,National excluding Dublin,all residential properties,181.5
+2022-07-01,National excluding Dublin,all residential properties,183.4
+2022-08-01,National excluding Dublin,all residential properties,185.1
+2022-09-01,National excluding Dublin,all residential properties,185.8
+2022-10-01,National excluding Dublin,all residential properties,186.6
+2022-11-01,National excluding Dublin,all residential properties,187.6
+2022-12-01,National excluding Dublin,all residential properties,188.8
+2023-01-01,National excluding Dublin,all residential properties,188.5
+2023-02-01,National excluding Dublin,all residential properties,188.3
+2023-03-01,National excluding Dublin,all residential properties,187.4
+2023-04-01,National excluding Dublin,all residential properties,188.3
+2023-05-01,National excluding Dublin,all residential properties,188.1
+2023-06-01,National excluding Dublin,all residential properties,189.5
+2023-07-01,National excluding Dublin,all residential properties,190.7
+2023-08-01,National excluding Dublin,all residential properties,191.3
+2023-09-01,National excluding Dublin,all residential properties,193.0
+2023-10-01,National excluding Dublin,all residential properties,194.9
+2023-11-01,National excluding Dublin,all residential properties,196.4
+2023-12-01,National excluding Dublin,all residential properties,198.8
+2024-01-01,National excluding Dublin,all residential properties,199.8
+2024-02-01,National excluding Dublin,all residential properties,200.7
+2024-03-01,National excluding Dublin,all residential properties,201.3
+2024-04-01,National excluding Dublin,all residential properties,202.8
+2024-05-01,National excluding Dublin,all residential properties,203.7
+2024-06-01,National excluding Dublin,all residential properties,205.6
+2024-07-01,National excluding Dublin,all residential properties,208.0
+2024-08-01,National excluding Dublin,all residential properties,209.5
+2024-09-01,National excluding Dublin,all residential properties,210.9
+2024-10-01,National excluding Dublin,all residential properties,213.0
+2024-11-01,National excluding Dublin,all residential properties,215.0
+2024-12-01,National excluding Dublin,all residential properties,217.1
+2025-01-01,National excluding Dublin,all residential properties,217.6
+2025-02-01,National excluding Dublin,all residential properties,218.0
+2025-03-01,National excluding Dublin,all residential properties,219.0
+2025-04-01,National excluding Dublin,all residential properties,220.0
+2025-05-01,National excluding Dublin,all residential properties,221.2
+2025-06-01,National excluding Dublin,all residential properties,223.8
+2025-07-01,National excluding Dublin,all residential properties,226.2
+2025-08-01,National excluding Dublin,all residential properties,228.5
+2025-09-01,National excluding Dublin,all residential properties,230.4
+2025-10-01,National excluding Dublin,all residential properties,231.5
+2025-11-01,National excluding Dublin,all residential properties,232.5
+2025-12-01,National excluding Dublin,all residential properties,234.3
+2026-01-01,National excluding Dublin,all residential properties,234.8
+2026-02-01,National excluding Dublin,all residential properties,234.6
+2026-03-01,National excluding Dublin,all residential properties,234.9
+2026-04-01,National excluding Dublin,all residential properties,235.0
+2026-05-01,National excluding Dublin,all residential properties,236.5
+2026-06-01,National excluding Dublin,all residential properties,238.2
+2026-07-01,National excluding Dublin,all residential properties,239.8
+2026-08-01,National excluding Dublin,all residential properties,241.9
+2026-09-01,National excluding Dublin,all residential properties,242.9
+2005-01-01,National excluding Dublin,apartments,200.3
+2005-02-01,National excluding Dublin,apartments,188.6
+2005-03-01,National excluding Dublin,apartments,184.4
+2005-04-01,National excluding Dublin,apartments,182.8
+2005-05-01,National excluding Dublin,apartments,184.0
+2005-06-01,National excluding Dublin,apartments,183.6
+2005-07-01,National excluding Dublin,apartments,187.2
+2005-08-01,National excluding Dublin,apartments,193.7
+2005-09-01,National excluding Dublin,apartments,197.2
+2005-10-01,National excluding Dublin,apartments,205.0
+2005-11-01,National excluding Dublin,apartments,207.8
+2005-12-01,National excluding Dublin,apartments,213.2
+2006-01-01,National excluding Dublin,apartments,216.3
+2006-02-01,National excluding Dublin,apartments,216.2
+2006-03-01,National excluding Dublin,apartments,216.0
+2006-04-01,National excluding Dublin,apartments,217.3
+2006-05-01,National excluding Dublin,apartments,219.3
+2006-06-01,National excluding Dublin,apartments,220.2
+2006-07-01,National excluding Dublin,apartments,223.2
+2006-08-01,National excluding Dublin,apartments,225.7
+2006-09-01,National excluding Dublin,apartments,229.7
+2006-10-01,National excluding Dublin,apartments,233.5
+2006-11-01,National excluding Dublin,apartments,232.5
+2006-12-01,National excluding Dublin,apartments,233.1
+2007-01-01,National excluding Dublin,apartments,235.6
+2007-02-01,National excluding Dublin,apartments,236.1
+2007-03-01,National excluding Dublin,apartments,236.8
+2007-04-01,National excluding Dublin,apartments,238.6
+2007-05-01,National excluding Dublin,apartments,239.4
+2007-06-01,National excluding Dublin,apartments,240.3
+2007-07-01,National excluding Dublin,apartments,237.3
+2007-08-01,National excluding Dublin,apartments,237.3
+2007-09-01,National excluding Dublin,apartments,237.3
+2007-10-01,National excluding Dublin,apartments,238.3
+2007-11-01,National excluding Dublin,apartments,239.3
+2007-12-01,National excluding Dublin,apartments,237.0
+2008-01-01,National excluding Dublin,apartments,232.3
+2008-02-01,National excluding Dublin,apartments,227.7
+2008-03-01,National excluding Dublin,apartments,229.1
+2008-04-01,National excluding Dublin,apartments,225.4
+2008-05-01,National excluding Dublin,apartments,220.4
+2008-06-01,National excluding Dublin,apartments,220.8
+2008-07-01,National excluding Dublin,apartments,220.7
+2008-08-01,National excluding Dublin,apartments,218.2
+2008-09-01,National excluding Dublin,apartments,219.8
+2008-10-01,National excluding Dublin,apartments,213.9
+2008-11-01,National excluding Dublin,apartments,209.3
+2008-12-01,National excluding Dublin,apartments,206.0
+2009-01-01,National excluding Dublin,apartments,194.0
+2009-02-01,National excluding Dublin,apartments,189.5
+2009-03-01,National excluding Dublin,apartments,188.2
+2009-04-01,National excluding Dublin,apartments,179.1
+2009-05-01,National excluding Dublin,apartments,171.9
+2009-06-01,National excluding Dublin,apartments,165.0
+2009-07-01,National excluding Dublin,apartments,162.3
+2009-08-01,National excluding Dublin,apartments,155.9
+2009-09-01,National excluding Dublin,apartments,152.3
+2009-10-01,National excluding Dublin,apartments,150.5
+2009-11-01,National excluding Dublin,apartments,149.2
+2009-12-01,National excluding Dublin,apartments,148.6
+2010-01-01,National excluding Dublin,apartments,148.5
+2010-02-01,National excluding Dublin,apartments,145.7
+2010-03-01,National excluding Dublin,apartments,142.0
+2010-04-01,National excluding Dublin,apartments,143.9
+2010-05-01,National excluding Dublin,apartments,137.8
+2010-06-01,National excluding Dublin,apartments,136.9
+2010-07-01,National excluding Dublin,apartments,134.5
+2010-08-01,National excluding Dublin,apartments,133.4
+2010-09-01,National excluding Dublin,apartments,133.2
+2010-10-01,National excluding Dublin,apartments,130.9
+2010-11-01,National excluding Dublin,apartments,128.5
+2010-12-01,National excluding Dublin,apartments,127.2
+2011-01-01,National excluding Dublin,apartments,127.9
+2011-02-01,National excluding Dublin,apartments,123.8
+2011-03-01,National excluding Dublin,apartments,120.4
+2011-04-01,National excluding Dublin,apartments,119.7
+2011-05-01,National excluding Dublin,apartments,114.7
+2011-06-01,National excluding Dublin,apartments,110.8
+2011-07-01,National excluding Dublin,apartments,104.3
+2011-08-01,National excluding Dublin,apartments,92.3
+2011-09-01,National excluding Dublin,apartments,85.7
+2011-10-01,National excluding Dublin,apartments,81.2
+2011-11-01,National excluding Dublin,apartments,81.7
+2011-12-01,National excluding Dublin,apartments,85.4
+2012-01-01,National excluding Dublin,apartments,87.5
+2012-02-01,National excluding Dublin,apartments,90.1
+2012-03-01,National excluding Dublin,apartments,90.2
+2012-04-01,National excluding Dublin,apartments,87.6
+2012-05-01,National excluding Dublin,apartments,86.3
+2012-06-01,National excluding Dublin,apartments,84.7
+2012-07-01,National excluding Dublin,apartments,85.5
+2012-08-01,National excluding Dublin,apartments,82.5
+2012-09-01,National excluding Dublin,apartments,84.4
+2012-10-01,National excluding Dublin,apartments,85.0
+2012-11-01,National excluding Dublin,apartments,85.2
+2012-12-01,National excluding Dublin,apartments,85.6
+2013-01-01,National excluding Dublin,apartments,87.0
+2013-02-01,National excluding Dublin,apartments,87.6
+2013-03-01,National excluding Dublin,apartments,85.6
+2013-04-01,National excluding Dublin,apartments,83.5
+2013-05-01,National excluding Dublin,apartments,83.2
+2013-06-01,National excluding Dublin,apartments,81.7
+2013-07-01,National excluding Dublin,apartments,82.2
+2013-08-01,National excluding Dublin,apartments,82.9
+2013-09-01,National excluding Dublin,apartments,80.8
+2013-10-01,National excluding Dublin,apartments,80.9
+2013-11-01,National excluding Dublin,apartments,78.5
+2013-12-01,National excluding Dublin,apartments,80.9
+2014-01-01,National excluding Dublin,apartments,80.2
+2014-02-01,National excluding Dublin,apartments,83.0
+2014-03-01,National excluding Dublin,apartments,84.1
+2014-04-01,National excluding Dublin,apartments,85.1
+2014-05-01,National excluding Dublin,apartments,85.3
+2014-06-01,National excluding Dublin,apartments,86.9
+2014-07-01,National excluding Dublin,apartments,90.5
+2014-08-01,National excluding Dublin,apartments,91.7
+2014-09-01,National excluding Dublin,apartments,91.9
+2014-10-01,National excluding Dublin,apartments,92.1
+2014-11-01,National excluding Dublin,apartments,93.6
+2014-12-01,National excluding Dublin,apartments,93.9
+2015-01-01,National excluding Dublin,apartments,94.3
+2015-02-01,National excluding Dublin,apartments,93.7
+2015-03-01,National excluding Dublin,apartments,97.9
+2015-04-01,National excluding Dublin,apartments,97.2
+2015-05-01,National excluding Dublin,apartments,97.5
+2015-06-01,National excluding Dublin,apartments,99.0
+2015-07-01,National excluding Dublin,apartments,100.0
+2015-08-01,National excluding Dublin,apartments,102.9
+2015-09-01,National excluding Dublin,apartments,104.0
+2015-10-01,National excluding Dublin,apartments,104.4
+2015-11-01,National excluding Dublin,apartments,104.7
+2015-12-01,National excluding Dublin,apartments,104.5
+2016-01-01,National excluding Dublin,apartments,105.3
+2016-02-01,National excluding Dublin,apartments,105.6
+2016-03-01,National excluding Dublin,apartments,108.3
+2016-04-01,National excluding Dublin,apartments,109.0
+2016-05-01,National excluding Dublin,apartments,110.4
+2016-06-01,National excluding Dublin,apartments,115.2
+2016-07-01,National excluding Dublin,apartments,116.9
+2016-08-01,National excluding Dublin,apartments,117.0
+2016-09-01,National excluding Dublin,apartments,115.9
+2016-10-01,National excluding Dublin,apartments,116.2
+2016-11-01,National excluding Dublin,apartments,118.2
+2016-12-01,National excluding Dublin,apartments,118.8
+2017-01-01,National excluding Dublin,apartments,122.0
+2017-02-01,National excluding Dublin,apartments,123.4
+2017-03-01,National excluding Dublin,apartments,125.1
+2017-04-01,National excluding Dublin,apartments,128.5
+2017-05-01,National excluding Dublin,apartments,129.0
+2017-06-01,National excluding Dublin,apartments,127.0
+2017-07-01,National excluding Dublin,apartments,129.6
+2017-08-01,National excluding Dublin,apartments,132.8
+2017-09-01,National excluding Dublin,apartments,131.7
+2017-10-01,National excluding Dublin,apartments,134.1
+2017-11-01,National excluding Dublin,apartments,135.2
+2017-12-01,National excluding Dublin,apartments,134.7
+2018-01-01,National excluding Dublin,apartments,132.4
+2018-02-01,National excluding Dublin,apartments,137.8
+2018-03-01,National excluding Dublin,apartments,142.1
+2018-04-01,National excluding Dublin,apartments,149.1
+2018-05-01,National excluding Dublin,apartments,150.1
+2018-06-01,National excluding Dublin,apartments,150.9
+2018-07-01,National excluding Dublin,apartments,152.4
+2018-08-01,National excluding Dublin,apartments,153.9
+2018-09-01,National excluding Dublin,apartments,153.6
+2018-10-01,National excluding Dublin,apartments,154.2
+2018-11-01,National excluding Dublin,apartments,155.8
+2018-12-01,National excluding Dublin,apartments,156.0
+2019-01-01,National excluding Dublin,apartments,154.6
+2019-02-01,National excluding Dublin,apartments,154.0
+2019-03-01,National excluding Dublin,apartments,155.6
+2019-04-01,National excluding Dublin,apartments,156.3
+2019-05-01,National excluding Dublin,apartments,157.4
+2019-06-01,National excluding Dublin,apartments,158.7
+2019-07-01,National excluding Dublin,apartments,159.7
+2019-08-01,National excluding Dublin,apartments,160.2
+2019-09-01,National excluding Dublin,apartments,161.2
+2019-10-01,National excluding Dublin,apartments,162.4
+2019-11-01,National excluding Dublin,apartments,162.1
+2019-12-01,National excluding Dublin,apartments,160.2
+2020-01-01,National excluding Dublin,apartments,156.9
+2020-02-01,National excluding Dublin,apartments,155.9
+2020-03-01,National excluding Dublin,apartments,154.5
+2020-04-01,National excluding Dublin,apartments,155.6
+2020-05-01,National excluding Dublin,apartments,156.7
+2020-06-01,National excluding Dublin,apartments,156.4
+2020-07-01,National excluding Dublin,apartments,158.9
+2020-08-01,National excluding Dublin,apartments,158.6
+2020-09-01,National excluding Dublin,apartments,162.2
+2020-10-01,National excluding Dublin,apartments,164.0
+2020-11-01,National excluding Dublin,apartments,165.2
+2020-12-01,National excluding Dublin,apartments,167.7
+2021-01-01,National excluding Dublin,apartments,167.4
+2021-02-01,National excluding Dublin,apartments,168.7
+2021-03-01,National excluding Dublin,apartments,170.2
+2021-04-01,National excluding Dublin,apartments,173.8
+2021-05-01,National excluding Dublin,apartments,178.3
+2021-06-01,National excluding Dublin,apartments,179.2
+2021-07-01,National excluding Dublin,apartments,182.1
+2021-08-01,National excluding Dublin,apartments,184.1
+2021-09-01,National excluding Dublin,apartments,186.1
+2021-10-01,National excluding Dublin,apartments,189.4
+2021-11-01,National excluding Dublin,apartments,193.7
+2021-12-01,National excluding Dublin,apartments,195.9
+2022-01-01,National excluding Dublin,apartments,196.5
+2022-02-01,National excluding Dublin,apartments,199.3
+2022-03-01,National excluding Dublin,apartments,200.1
+2022-04-01,National excluding Dublin,apartments,201.5
+2022-05-01,National excluding Dublin,apartments,203.3
+2022-06-01,National excluding Dublin,apartments,204.2
+2022-07-01,National excluding Dublin,apartments,205.5
+2022-08-01,National excluding Dublin,apartments,206.3
+2022-09-01,National excluding Dublin,apartments,203.8
+2022-10-01,National excluding Dublin,apartments,204.8
+2022-11-01,National excluding Dublin,apartments,203.1
+2022-12-01,National excluding Dublin,apartments,205.0
+2023-01-01,National excluding Dublin,apartments,206.1
+2023-02-01,National excluding Dublin,apartments,205.1
+2023-03-01,National excluding Dublin,apartments,204.5
+2023-04-01,National excluding Dublin,apartments,206.2
+2023-05-01,National excluding Dublin,apartments,207.2
+2023-06-01,National excluding Dublin,apartments,208.2
+2023-07-01,National excluding Dublin,apartments,208.6
+2023-08-01,National excluding Dublin,apartments,210.7
+2023-09-01,National excluding Dublin,apartments,213.1
+2023-10-01,National excluding Dublin,apartments,215.3
+2023-11-01,National excluding Dublin,apartments,217.6
+2023-12-01,National excluding Dublin,apartments,220.3
+2024-01-01,National excluding Dublin,apartments,220.7
+2024-02-01,National excluding Dublin,apartments,223.6
+2024-03-01,National excluding Dublin,apartments,225.7
+2024-04-01,National excluding Dublin,apartments,227.1
+2024-05-01,National excluding Dublin,apartments,229.1
+2024-06-01,National excluding Dublin,apartments,228.2
+2024-07-01,National excluding Dublin,apartments,229.2
+2024-08-01,National excluding Dublin,apartments,228.5
+2024-09-01,National excluding Dublin,apartments,229.7
+2024-10-01,National excluding Dublin,apartments,230.5
+2024-11-01,National excluding Dublin,apartments,230.8
+2024-12-01,National excluding Dublin,apartments,232.2
+2025-01-01,National excluding Dublin,apartments,232.5
+2025-02-01,National excluding Dublin,apartments,232.9
+2025-03-01,National excluding Dublin,apartments,236.0
+2025-04-01,National excluding Dublin,apartments,240.5
+2025-05-01,National excluding Dublin,apartments,242.3
+2025-06-01,National excluding Dublin,apartments,244.4
+2025-07-01,National excluding Dublin,apartments,247.3
+2025-08-01,National excluding Dublin,apartments,250.3
+2025-09-01,National excluding Dublin,apartments,253.0
+2025-10-01,National excluding Dublin,apartments,255.1
+2025-11-01,National excluding Dublin,apartments,256.5
+2025-12-01,National excluding Dublin,apartments,260.9
+2026-01-01,National excluding Dublin,apartments,262.4
+2026-02-01,National excluding Dublin,apartments,263.1
+2026-03-01,National excluding Dublin,apartments,263.7
+2026-04-01,National excluding Dublin,apartments,263.8
+2026-05-01,National excluding Dublin,apartments,265.9
+2026-06-01,National excluding Dublin,apartments,268.8
+2026-07-01,National excluding Dublin,apartments,269.8
+2026-08-01,National excluding Dublin,apartments,271.1
+2026-09-01,National excluding Dublin,apartments,272.3
+2005-01-01,National excluding Dublin,houses,139.0
+2005-02-01,National excluding Dublin,houses,139.7
+2005-03-01,National excluding Dublin,houses,140.5
+2005-04-01,National excluding Dublin,houses,141.5
+2005-05-01,National excluding Dublin,houses,142.5
+2005-06-01,National excluding Dublin,houses,144.5
+2005-07-01,National excluding Dublin,houses,147.1
+2005-08-01,National excluding Dublin,houses,149.1
+2005-09-01,National excluding Dublin,houses,150.1
+2005-10-01,National excluding Dublin,houses,152.5
+2005-11-01,National excluding Dublin,houses,153.5
+2005-12-01,National excluding Dublin,houses,155.3
+2006-01-01,National excluding Dublin,houses,156.0
+2006-02-01,National excluding Dublin,houses,155.9
+2006-03-01,National excluding Dublin,houses,156.8
+2006-04-01,National excluding Dublin,houses,158.9
+2006-05-01,National excluding Dublin,houses,161.7
+2006-06-01,National excluding Dublin,houses,164.0
+2006-07-01,National excluding Dublin,houses,166.8
+2006-08-01,National excluding Dublin,houses,169.9
+2006-09-01,National excluding Dublin,houses,171.9
+2006-10-01,National excluding Dublin,houses,172.8
+2006-11-01,National excluding Dublin,houses,173.3
+2006-12-01,National excluding Dublin,houses,175.4
+2007-01-01,National excluding Dublin,houses,177.6
+2007-02-01,National excluding Dublin,houses,178.5
+2007-03-01,National excluding Dublin,houses,179.8
+2007-04-01,National excluding Dublin,houses,180.6
+2007-05-01,National excluding Dublin,houses,180.7
+2007-06-01,National excluding Dublin,houses,179.8
+2007-07-01,National excluding Dublin,houses,180.2
+2007-08-01,National excluding Dublin,houses,180.2
+2007-09-01,National excluding Dublin,houses,180.0
+2007-10-01,National excluding Dublin,houses,179.0
+2007-11-01,National excluding Dublin,houses,179.7
+2007-12-01,National excluding Dublin,houses,179.5
+2008-01-01,National excluding Dublin,houses,179.6
+2008-02-01,National excluding Dublin,houses,178.0
+2008-03-01,National excluding Dublin,houses,175.8
+2008-04-01,National excluding Dublin,houses,173.7
+2008-05-01,National excluding Dublin,houses,171.0
+2008-06-01,National excluding Dublin,houses,169.1
+2008-07-01,National excluding Dublin,houses,168.5
+2008-08-01,National excluding Dublin,houses,167.2
+2008-09-01,National excluding Dublin,houses,166.4
+2008-10-01,National excluding Dublin,houses,164.1
+2008-11-01,National excluding Dublin,houses,162.1
+2008-12-01,National excluding Dublin,houses,159.0
+2009-01-01,National excluding Dublin,houses,155.7
+2009-02-01,National excluding Dublin,houses,152.4
+2009-03-01,National excluding Dublin,houses,149.0
+2009-04-01,National excluding Dublin,houses,147.0
+2009-05-01,National excluding Dublin,houses,143.8
+2009-06-01,National excluding Dublin,houses,141.3
+2009-07-01,National excluding Dublin,houses,138.8
+2009-08-01,National excluding Dublin,houses,136.3
+2009-09-01,National excluding Dublin,houses,136.8
+2009-10-01,National excluding Dublin,houses,135.9
+2009-11-01,National excluding Dublin,houses,136.3
+2009-12-01,National excluding Dublin,houses,135.0
+2010-01-01,National excluding Dublin,houses,134.5
+2010-02-01,National excluding Dublin,houses,133.0
+2010-03-01,National excluding Dublin,houses,132.5
+2010-04-01,National excluding Dublin,houses,131.1
+2010-05-01,National excluding Dublin,houses,128.4
+2010-06-01,National excluding Dublin,houses,127.3
+2010-07-01,National excluding Dublin,houses,125.8
+2010-08-01,National excluding Dublin,houses,124.5
+2010-09-01,National excluding Dublin,houses,121.8
+2010-10-01,National excluding Dublin,houses,119.6
+2010-11-01,National excluding Dublin,houses,117.2
+2010-12-01,National excluding Dublin,houses,115.7
+2011-01-01,National excluding Dublin,houses,114.8
+2011-02-01,National excluding Dublin,houses,112.9
+2011-03-01,National excluding Dublin,houses,110.5
+2011-04-01,National excluding Dublin,houses,108.4
+2011-05-01,National excluding Dublin,houses,106.5
+2011-06-01,National excluding Dublin,houses,105.1
+2011-07-01,National excluding Dublin,houses,102.5
+2011-08-01,National excluding Dublin,houses,99.9
+2011-09-01,National excluding Dublin,houses,98.5
+2011-10-01,National excluding Dublin,houses,97.0
+2011-11-01,National excluding Dublin,houses,95.7
+2011-12-01,National excluding Dublin,houses,94.2
+2012-01-01,National excluding Dublin,houses,92.5
+2012-02-01,National excluding Dublin,houses,90.6
+2012-03-01,National excluding Dublin,houses,91.1
+2012-04-01,National excluding Dublin,houses,88.8
+2012-05-01,National excluding Dublin,houses,88.2
+2012-06-01,National excluding Dublin,houses,87.5
+2012-07-01,National excluding Dublin,houses,87.5
+2012-08-01,National excluding Dublin,houses,86.9
+2012-09-01,National excluding Dublin,houses,87.1
+2012-10-01,National excluding Dublin,houses,86.8
+2012-11-01,National excluding Dublin,houses,85.6
+2012-12-01,National excluding Dublin,houses,85.2
+2013-01-01,National excluding Dublin,houses,82.7
+2013-02-01,National excluding Dublin,houses,82.2
+2013-03-01,National excluding Dublin,houses,80.5
+2013-04-01,National excluding Dublin,houses,80.4
+2013-05-01,National excluding Dublin,houses,79.7
+2013-06-01,National excluding Dublin,houses,80.8
+2013-07-01,National excluding Dublin,houses,81.6
+2013-08-01,National excluding Dublin,houses,81.7
+2013-09-01,National excluding Dublin,houses,82.9
+2013-10-01,National excluding Dublin,houses,83.5
+2013-11-01,National excluding Dublin,houses,83.2
+2013-12-01,National excluding Dublin,houses,84.1
+2014-01-01,National excluding Dublin,houses,83.9
+2014-02-01,National excluding Dublin,houses,84.0
+2014-03-01,National excluding Dublin,houses,83.6
+2014-04-01,National excluding Dublin,houses,84.6
+2014-05-01,National excluding Dublin,houses,86.0
+2014-06-01,National excluding Dublin,houses,87.0
+2014-07-01,National excluding Dublin,houses,88.4
+2014-08-01,National excluding Dublin,houses,89.9
+2014-09-01,National excluding Dublin,houses,91.5
+2014-10-01,National excluding Dublin,houses,93.2
+2014-11-01,National excluding Dublin,houses,94.2
+2014-12-01,National excluding Dublin,houses,94.4
+2015-01-01,National excluding Dublin,houses,94.7
+2015-02-01,National excluding Dublin,houses,94.6
+2015-03-01,National excluding Dublin,houses,94.9
+2015-04-01,National excluding Dublin,houses,96.7
+2015-05-01,National excluding Dublin,houses,98.4
+2015-06-01,National excluding Dublin,houses,100.2
+2015-07-01,National excluding Dublin,houses,101.3
+2015-08-01,National excluding Dublin,houses,102.6
+2015-09-01,National excluding Dublin,houses,103.3
+2015-10-01,National excluding Dublin,houses,104.5
+2015-11-01,National excluding Dublin,houses,104.3
+2015-12-01,National excluding Dublin,houses,104.5
+2016-01-01,National excluding Dublin,houses,104.9
+2016-02-01,National excluding Dublin,houses,104.4
+2016-03-01,National excluding Dublin,houses,104.6
+2016-04-01,National excluding Dublin,houses,105.2
+2016-05-01,National excluding Dublin,houses,105.8
+2016-06-01,National excluding Dublin,houses,107.6
+2016-07-01,National excluding Dublin,houses,111.1
+2016-08-01,National excluding Dublin,houses,112.6
+2016-09-01,National excluding Dublin,houses,113.8
+2016-10-01,National excluding Dublin,houses,114.7
+2016-11-01,National excluding Dublin,houses,116.3
+2016-12-01,National excluding Dublin,houses,116.0
+2017-01-01,National excluding Dublin,houses,116.7
+2017-02-01,National excluding Dublin,houses,117.0
+2017-03-01,National excluding Dublin,houses,117.1
+2017-04-01,National excluding Dublin,houses,118.8
+2017-05-01,National excluding Dublin,houses,119.3
+2017-06-01,National excluding Dublin,houses,120.6
+2017-07-01,National excluding Dublin,houses,123.9
+2017-08-01,National excluding Dublin,houses,125.6
+2017-09-01,National excluding Dublin,houses,127.9
+2017-10-01,National excluding Dublin,houses,128.0
+2017-11-01,National excluding Dublin,houses,129.8
+2017-12-01,National excluding Dublin,houses,130.6
+2018-01-01,National excluding Dublin,houses,131.3
+2018-02-01,National excluding Dublin,houses,131.5
+2018-03-01,National excluding Dublin,houses,132.9
+2018-04-01,National excluding Dublin,houses,134.6
+2018-05-01,National excluding Dublin,houses,135.4
+2018-06-01,National excluding Dublin,houses,138.3
+2018-07-01,National excluding Dublin,houses,139.0
+2018-08-01,National excluding Dublin,houses,139.4
+2018-09-01,National excluding Dublin,houses,140.9
+2018-10-01,National excluding Dublin,houses,141.1
+2018-11-01,National excluding Dublin,houses,141.0
+2018-12-01,National excluding Dublin,houses,141.3
+2019-01-01,National excluding Dublin,houses,140.5
+2019-02-01,National excluding Dublin,houses,140.6
+2019-03-01,National excluding Dublin,houses,141.8
+2019-04-01,National excluding Dublin,houses,142.2
+2019-05-01,National excluding Dublin,houses,142.7
+2019-06-01,National excluding Dublin,houses,143.6
+2019-07-01,National excluding Dublin,houses,145.0
+2019-08-01,National excluding Dublin,houses,145.3
+2019-09-01,National excluding Dublin,houses,145.4
+2019-10-01,National excluding Dublin,houses,145.7
+2019-11-01,National excluding Dublin,houses,145.5
+2019-12-01,National excluding Dublin,houses,144.7
+2020-01-01,National excluding Dublin,houses,144.3
+2020-02-01,National excluding Dublin,houses,143.8
+2020-03-01,National excluding Dublin,houses,143.9
+2020-04-01,National excluding Dublin,houses,144.2
+2020-05-01,National excluding Dublin,houses,144.3
+2020-06-01,National excluding Dublin,houses,144.8
+2020-07-01,National excluding Dublin,houses,145.3
+2020-08-01,National excluding Dublin,houses,145.4
+2020-09-01,National excluding Dublin,houses,145.7
+2020-10-01,National excluding Dublin,houses,146.2
+2020-11-01,National excluding Dublin,houses,147.4
+2020-12-01,National excluding Dublin,houses,148.8
+2021-01-01,National excluding Dublin,houses,149.6
+2021-02-01,National excluding Dublin,houses,149.8
+2021-03-01,National excluding Dublin,houses,150.1
+2021-04-01,National excluding Dublin,houses,151.2
+2021-05-01,National excluding Dublin,houses,152.2
+2021-06-01,National excluding Dublin,houses,154.7
+2021-07-01,National excluding Dublin,houses,157.6
+2021-08-01,National excluding Dublin,houses,161.5
+2021-09-01,National excluding Dublin,houses,164.5
+2021-10-01,National excluding Dublin,houses,166.9
+2021-11-01,National excluding Dublin,houses,169.3
+2021-12-01,National excluding Dublin,houses,171.3
+2022-01-01,National excluding Dublin,houses,173.5
+2022-02-01,National excluding Dublin,houses,174.6
+2022-03-01,National excluding Dublin,houses,175.7
+2022-04-01,National excluding Dublin,houses,176.6
+2022-05-01,National excluding Dublin,houses,177.9
+2022-06-01,National excluding Dublin,houses,179.7
+2022-07-01,National excluding Dublin,houses,181.7
+2022-08-01,National excluding Dublin,houses,183.4
+2022-09-01,National excluding Dublin,houses,184.3
+2022-10-01,National excluding Dublin,houses,185.1
+2022-11-01,National excluding Dublin,houses,186.3
+2022-12-01,National excluding Dublin,houses,187.4
+2023-01-01,National excluding Dublin,houses,187.1
+2023-02-01,National excluding Dublin,houses,186.9
+2023-03-01,National excluding Dublin,houses,186.0
+2023-04-01,National excluding Dublin,houses,186.8
+2023-05-01,National excluding Dublin,houses,186.5
+2023-06-01,National excluding Dublin,houses,187.9
+2023-07-01,National excluding Dublin,houses,189.2
+2023-08-01,National excluding Dublin,houses,189.7
+2023-09-01,National excluding Dublin,houses,191.3
+2023-10-01,National excluding Dublin,houses,193.3
+2023-11-01,National excluding Dublin,houses,194.7
+2023-12-01,National excluding Dublin,houses,197.1
+2024-01-01,National excluding Dublin,houses,198.1
+2024-02-01,National excluding Dublin,houses,198.9
+2024-03-01,National excluding Dublin,houses,199.4
+2024-04-01,National excluding Dublin,houses,200.9
+2024-05-01,National excluding Dublin,houses,201.7
+2024-06-01,National excluding Dublin,houses,203.8
+2024-07-01,National excluding Dublin,houses,206.3
+2024-08-01,National excluding Dublin,houses,208.0
+2024-09-01,National excluding Dublin,houses,209.4
+2024-10-01,National excluding Dublin,houses,211.5
+2024-11-01,National excluding Dublin,houses,213.7
+2024-12-01,National excluding Dublin,houses,215.9
+2025-01-01,National excluding Dublin,houses,216.3
+2025-02-01,National excluding Dublin,houses,216.7
+2025-03-01,National excluding Dublin,houses,217.6
+2025-04-01,National excluding Dublin,houses,218.3
+2025-05-01,National excluding Dublin,houses,219.4
+2025-06-01,National excluding Dublin,houses,222.1
+2025-07-01,National excluding Dublin,houses,224.4
+2025-08-01,National excluding Dublin,houses,226.7
+2025-09-01,National excluding Dublin,houses,228.5
+2025-10-01,National excluding Dublin,houses,229.6
+2025-11-01,National excluding Dublin,houses,230.5
+2025-12-01,National excluding Dublin,houses,232.1
+2026-01-01,National excluding Dublin,houses,232.6
+2026-02-01,National excluding Dublin,houses,232.3
+2026-03-01,National excluding Dublin,houses,232.5
+2026-04-01,National excluding Dublin,houses,232.7
+2026-05-01,National excluding Dublin,houses,234.0
+2026-06-01,National excluding Dublin,houses,235.7
+2026-07-01,National excluding Dublin,houses,237.4
+2026-08-01,National excluding Dublin,houses,239.5
+2026-09-01,National excluding Dublin,houses,240.5
+2010-01-01,South Dublin,houses,93.7
+2010-02-01,South Dublin,houses,92.5
+2010-03-01,South Dublin,houses,91.2
+2010-04-01,South Dublin,houses,89.9
+2010-05-01,South Dublin,houses,89.4
+2010-06-01,South Dublin,houses,88.9
+2010-07-01,South Dublin,houses,88.7
+2010-08-01,South Dublin,houses,88.8
+2010-09-01,South Dublin,houses,88.2
+2010-10-01,South Dublin,houses,87.0
+2010-11-01,South Dublin,houses,86.4
+2010-12-01,South Dublin,houses,85.5
+2011-01-01,South Dublin,houses,84.1
+2011-02-01,South Dublin,houses,83.6
+2011-03-01,South Dublin,houses,82.9
+2011-04-01,South Dublin,houses,81.9
+2011-05-01,South Dublin,houses,80.1
+2011-06-01,South Dublin,houses,78.6
+2011-07-01,South Dublin,houses,78.3
+2011-08-01,South Dublin,houses,76.8
+2011-09-01,South Dublin,houses,75.2
+2011-10-01,South Dublin,houses,73.5
+2011-11-01,South Dublin,houses,72.1
+2011-12-01,South Dublin,houses,70.6
+2012-01-01,South Dublin,houses,68.5
+2012-02-01,South Dublin,houses,66.8
+2012-03-01,South Dublin,houses,66.1
+2012-04-01,South Dublin,houses,65.6
+2012-05-01,South Dublin,houses,65.3
+2012-06-01,South Dublin,houses,66.0
+2012-07-01,South Dublin,houses,66.8
+2012-08-01,South Dublin,houses,66.6
+2012-09-01,South Dublin,houses,66.6
+2012-10-01,South Dublin,houses,67.4
+2012-11-01,South Dublin,houses,68.4
+2012-12-01,South Dublin,houses,69.6
+2013-01-01,South Dublin,houses,69.3
+2013-02-01,South Dublin,houses,69.8
+2013-03-01,South Dublin,houses,69.5
+2013-04-01,South Dublin,houses,69.9
+2013-05-01,South Dublin,houses,71.7
+2013-06-01,South Dublin,houses,72.5
+2013-07-01,South Dublin,houses,73.4
+2013-08-01,South Dublin,houses,74.9
+2013-09-01,South Dublin,houses,75.9
+2013-10-01,South Dublin,houses,76.5
+2013-11-01,South Dublin,houses,77.9
+2013-12-01,South Dublin,houses,78.9
+2014-01-01,South Dublin,houses,79.8
+2014-02-01,South Dublin,houses,80.5
+2014-03-01,South Dublin,houses,82.4
+2014-04-01,South Dublin,houses,85.4
+2014-05-01,South Dublin,houses,88.1
+2014-06-01,South Dublin,houses,90.0
+2014-07-01,South Dublin,houses,92.9
+2014-08-01,South Dublin,houses,95.5
+2014-09-01,South Dublin,houses,97.3
+2014-10-01,South Dublin,houses,99.1
+2014-11-01,South Dublin,houses,99.8
+2014-12-01,South Dublin,houses,99.7
+2015-01-01,South Dublin,houses,101.4
+2015-02-01,South Dublin,houses,102.0
+2015-03-01,South Dublin,houses,102.1
+2015-04-01,South Dublin,houses,101.6
+2015-05-01,South Dublin,houses,100.6
+2015-06-01,South Dublin,houses,100.0
+2015-07-01,South Dublin,houses,99.5
+2015-08-01,South Dublin,houses,99.5
+2015-09-01,South Dublin,houses,99.5
+2015-10-01,South Dublin,houses,98.7
+2015-11-01,South Dublin,houses,97.3
+2015-12-01,South Dublin,houses,97.5
+2016-01-01,South Dublin,houses,99.0
+2016-02-01,South Dublin,houses,98.9
+2016-03-01,South Dublin,houses,98.8
+2016-04-01,South Dublin,houses,99.2
+2016-05-01,South Dublin,houses,99.0
+2016-06-01,South Dublin,houses,99.6
+2016-07-01,South Dublin,houses,101.1
+2016-08-01,South Dublin,houses,101.6
+2016-09-01,South Dublin,houses,102.6
+2016-10-01,South Dublin,houses,103.0
+2016-11-01,South Dublin,houses,104.5
+2016-12-01,South Dublin,houses,106.0
+2017-01-01,South Dublin,houses,106.8
+2017-02-01,South Dublin,houses,107.0
+2017-03-01,South Dublin,houses,108.0
+2017-04-01,South Dublin,houses,109.6
+2017-05-01,South Dublin,houses,110.4
+2017-06-01,South Dublin,houses,111.8
+2017-07-01,South Dublin,houses,113.4
+2017-08-01,South Dublin,houses,115.0
+2017-09-01,South Dublin,houses,116.6
+2017-10-01,South Dublin,houses,117.0
+2017-11-01,South Dublin,houses,117.3
+2017-12-01,South Dublin,houses,118.0
+2018-01-01,South Dublin,houses,119.0
+2018-02-01,South Dublin,houses,118.7
+2018-03-01,South Dublin,houses,118.3
+2018-04-01,South Dublin,houses,117.6
+2018-05-01,South Dublin,houses,118.0
+2018-06-01,South Dublin,houses,118.4
+2018-07-01,South Dublin,houses,119.4
+2018-08-01,South Dublin,houses,120.9
+2018-09-01,South Dublin,houses,121.8
+2018-10-01,South Dublin,houses,122.5
+2018-11-01,South Dublin,houses,122.7
+2018-12-01,South Dublin,houses,123.3
+2019-01-01,South Dublin,houses,123.0
+2019-02-01,South Dublin,houses,122.6
+2019-03-01,South Dublin,houses,122.6
+2019-04-01,South Dublin,houses,122.6
+2019-05-01,South Dublin,houses,122.6
+2019-06-01,South Dublin,houses,122.5
+2019-07-01,South Dublin,houses,122.9
+2019-08-01,South Dublin,houses,122.5
+2019-09-01,South Dublin,houses,121.6
+2019-10-01,South Dublin,houses,121.4
+2019-11-01,South Dublin,houses,121.4
+2019-12-01,South Dublin,houses,121.4
+2020-01-01,South Dublin,houses,121.3
+2020-02-01,South Dublin,houses,120.9
+2020-03-01,South Dublin,houses,120.9
+2020-04-01,South Dublin,houses,121.9
+2020-05-01,South Dublin,houses,120.9
+2020-06-01,South Dublin,houses,119.7
+2020-07-01,South Dublin,houses,120.2
+2020-08-01,South Dublin,houses,120.3
+2020-09-01,South Dublin,houses,121.3
+2020-10-01,South Dublin,houses,123.1
+2020-11-01,South Dublin,houses,124.5
+2020-12-01,South Dublin,houses,124.9
+2021-01-01,South Dublin,houses,125.1
+2021-02-01,South Dublin,houses,124.9
+2021-03-01,South Dublin,houses,125.3
+2021-04-01,South Dublin,houses,126.6
+2021-05-01,South Dublin,houses,128.9
+2021-06-01,South Dublin,houses,130.6
+2021-07-01,South Dublin,houses,133.7
+2021-08-01,South Dublin,houses,135.8
+2021-09-01,South Dublin,houses,137.2
+2021-10-01,South Dublin,houses,137.7
+2021-11-01,South Dublin,houses,137.9
+2021-12-01,South Dublin,houses,139.2
+2022-01-01,South Dublin,houses,139.8
+2022-02-01,South Dublin,houses,139.2
+2022-03-01,South Dublin,houses,140.0
+2022-04-01,South Dublin,houses,141.3
+2022-05-01,South Dublin,houses,142.3
+2022-06-01,South Dublin,houses,144.5
+2022-07-01,South Dublin,houses,146.6
+2022-08-01,South Dublin,houses,149.5
+2022-09-01,South Dublin,houses,151.6
+2022-10-01,South Dublin,houses,152.9
+2022-11-01,South Dublin,houses,153.5
+2022-12-01,South Dublin,houses,154.0
+2023-01-01,South Dublin,houses,153.2
+2023-02-01,South Dublin,houses,152.7
+2023-03-01,South Dublin,houses,150.6
+2023-04-01,South Dublin,houses,148.4
+2023-05-01,South Dublin,houses,148.7
+2023-06-01,South Dublin,houses,148.7
+2023-07-01,South Dublin,houses,148.5
+2023-08-01,South Dublin,houses,149.8
+2023-09-01,South Dublin,houses,150.9
+2023-10-01,South Dublin,houses,152.9
+2023-11-01,South Dublin,houses,155.2
+2023-12-01,South Dublin,houses,160.9
+2024-01-01,South Dublin,houses,161.8
+2024-02-01,South Dublin,houses,162.5
+2024-03-01,South Dublin,houses,163.9
+2024-04-01,South Dublin,houses,163.5
+2024-05-01,South Dublin,houses,163.9
+2024-06-01,South Dublin,houses,164.2
+2024-07-01,South Dublin,houses,166.5
+2024-08-01,South Dublin,houses,168.0
+2024-09-01,South Dublin,houses,169.4
+2024-10-01,South Dublin,houses,169.9
+2024-11-01,South Dublin,houses,171.2
+2024-12-01,South Dublin,houses,172.6
+2025-01-01,South Dublin,houses,173.3
+2025-02-01,South Dublin,houses,173.5
+2025-03-01,South Dublin,houses,171.9
+2025-04-01,South Dublin,houses,173.1
+2025-05-01,South Dublin,houses,173.5
+2025-06-01,South Dublin,houses,174.0
+2025-07-01,South Dublin,houses,175.3
+2025-08-01,South Dublin,houses,177.6
+2025-09-01,South Dublin,houses,178.7
+2025-10-01,South Dublin,houses,180.0
+2025-11-01,South Dublin,houses,181.4
+2025-12-01,South Dublin,houses,182.1
+2026-01-01,South Dublin,houses,182.4
+2026-02-01,South Dublin,houses,181.3
+2026-03-01,South Dublin,houses,179.8
+2026-04-01,South Dublin,houses,179.4
+2026-05-01,South Dublin,houses,179.4
+2026-06-01,South Dublin,houses,180.0
+2026-07-01,South Dublin,houses,180.4
+2026-08-01,South Dublin,houses,181.2
+2026-09-01,South Dublin,houses,183.0
+2010-01-01,South-East,houses,139.8
+2010-02-01,South-East,houses,139.5
+2010-03-01,South-East,houses,137.5
+2010-04-01,South-East,houses,136.6
+2010-05-01,South-East,houses,134.4
+2010-06-01,South-East,houses,133.5
+2010-07-01,South-East,houses,130.5
+2010-08-01,South-East,houses,127.6
+2010-09-01,South-East,houses,124.5
+2010-10-01,South-East,houses,121.4
+2010-11-01,South-East,houses,118.1
+2010-12-01,South-East,houses,116.1
+2011-01-01,South-East,houses,115.4
+2011-02-01,South-East,houses,112.8
+2011-03-01,South-East,houses,112.2
+2011-04-01,South-East,houses,106.5
+2011-05-01,South-East,houses,103.6
+2011-06-01,South-East,houses,103.6
+2011-07-01,South-East,houses,101.0
+2011-08-01,South-East,houses,98.5
+2011-09-01,South-East,houses,96.1
+2011-10-01,South-East,houses,95.2
+2011-11-01,South-East,houses,93.7
+2011-12-01,South-East,houses,92.0
+2012-01-01,South-East,houses,91.0
+2012-02-01,South-East,houses,88.3
+2012-03-01,South-East,houses,88.4
+2012-04-01,South-East,houses,87.9
+2012-05-01,South-East,houses,87.5
+2012-06-01,South-East,houses,86.9
+2012-07-01,South-East,houses,85.2
+2012-08-01,South-East,houses,84.9
+2012-09-01,South-East,houses,83.3
+2012-10-01,South-East,houses,83.5
+2012-11-01,South-East,houses,82.4
+2012-12-01,South-East,houses,82.0
+2013-01-01,South-East,houses,80.7
+2013-02-01,South-East,houses,78.8
+2013-03-01,South-East,houses,78.5
+2013-04-01,South-East,houses,78.1
+2013-05-01,South-East,houses,77.8
+2013-06-01,South-East,houses,77.4
+2013-07-01,South-East,houses,77.6
+2013-08-01,South-East,houses,76.5
+2013-09-01,South-East,houses,76.8
+2013-10-01,South-East,houses,78.5
+2013-11-01,South-East,houses,79.1
+2013-12-01,South-East,houses,79.4
+2014-01-01,South-East,houses,79.8
+2014-02-01,South-East,houses,81.2
+2014-03-01,South-East,houses,82.6
+2014-04-01,South-East,houses,83.0
+2014-05-01,South-East,houses,84.4
+2014-06-01,South-East,houses,84.8
+2014-07-01,South-East,houses,84.7
+2014-08-01,South-East,houses,85.6
+2014-09-01,South-East,houses,87.6
+2014-10-01,South-East,houses,89.6
+2014-11-01,South-East,houses,91.9
+2014-12-01,South-East,houses,93.2
+2015-01-01,South-East,houses,94.5
+2015-02-01,South-East,houses,95.4
+2015-03-01,South-East,houses,94.8
+2015-04-01,South-East,houses,96.7
+2015-05-01,South-East,houses,98.2
+2015-06-01,South-East,houses,99.6
+2015-07-01,South-East,houses,101.0
+2015-08-01,South-East,houses,103.0
+2015-09-01,South-East,houses,103.6
+2015-10-01,South-East,houses,104.4
+2015-11-01,South-East,houses,104.2
+2015-12-01,South-East,houses,104.5
+2016-01-01,South-East,houses,104.8
+2016-02-01,South-East,houses,105.1
+2016-03-01,South-East,houses,105.7
+2016-04-01,South-East,houses,105.4
+2016-05-01,South-East,houses,104.7
+2016-06-01,South-East,houses,104.7
+2016-07-01,South-East,houses,107.7
+2016-08-01,South-East,houses,111.2
+2016-09-01,South-East,houses,112.8
+2016-10-01,South-East,houses,115.3
+2016-11-01,South-East,houses,115.8
+2016-12-01,South-East,houses,118.1
+2017-01-01,South-East,houses,120.7
+2017-02-01,South-East,houses,121.0
+2017-03-01,South-East,houses,120.7
+2017-04-01,South-East,houses,120.7
+2017-05-01,South-East,houses,121.6
+2017-06-01,South-East,houses,121.6
+2017-07-01,South-East,houses,122.3
+2017-08-01,South-East,houses,123.5
+2017-09-01,South-East,houses,125.4
+2017-10-01,South-East,houses,127.8
+2017-11-01,South-East,houses,129.1
+2017-12-01,South-East,houses,130.5
+2018-01-01,South-East,houses,131.3
+2018-02-01,South-East,houses,131.3
+2018-03-01,South-East,houses,133.6
+2018-04-01,South-East,houses,136.0
+2018-05-01,South-East,houses,134.1
+2018-06-01,South-East,houses,134.6
+2018-07-01,South-East,houses,135.2
+2018-08-01,South-East,houses,137.1
+2018-09-01,South-East,houses,139.0
+2018-10-01,South-East,houses,140.1
+2018-11-01,South-East,houses,140.9
+2018-12-01,South-East,houses,141.8
+2019-01-01,South-East,houses,142.7
+2019-02-01,South-East,houses,145.1
+2019-03-01,South-East,houses,145.3
+2019-04-01,South-East,houses,145.2
+2019-05-01,South-East,houses,144.1
+2019-06-01,South-East,houses,144.5
+2019-07-01,South-East,houses,145.6
+2019-08-01,South-East,houses,144.7
+2019-09-01,South-East,houses,144.0
+2019-10-01,South-East,houses,145.1
+2019-11-01,South-East,houses,143.6
+2019-12-01,South-East,houses,143.0
+2020-01-01,South-East,houses,143.0
+2020-02-01,South-East,houses,142.8
+2020-03-01,South-East,houses,142.7
+2020-04-01,South-East,houses,142.0
+2020-05-01,South-East,houses,143.4
+2020-06-01,South-East,houses,143.3
+2020-07-01,South-East,houses,143.2
+2020-08-01,South-East,houses,144.3
+2020-09-01,South-East,houses,146.0
+2020-10-01,South-East,houses,146.4
+2020-11-01,South-East,houses,147.5
+2020-12-01,South-East,houses,149.5
+2021-01-01,South-East,houses,150.8
+2021-02-01,South-East,houses,151.9
+2021-03-01,South-East,houses,150.8
+2021-04-01,South-East,houses,151.0
+2021-05-01,South-East,houses,151.9
+2021-06-01,South-East,houses,155.5
+2021-07-01,South-East,houses,158.6
+2021-08-01,South-East,houses,165.7
+2021-09-01,South-East,houses,170.6
+2021-10-01,South-East,houses,174.1
+2021-11-01,South-East,houses,176.7
+2021-12-01,South-East,houses,177.5
+2022-01-01,South-East,houses,178.4
+2022-02-01,South-East,houses,180.2
+2022-03-01,South-East,houses,181.0
+2022-04-01,South-East,houses,182.6
+2022-05-01,South-East,houses,184.8
+2022-06-01,South-East,houses,185.1
+2022-07-01,South-East,houses,187.3
+2022-08-01,South-East,houses,190.7
+2022-09-01,South-East,houses,191.0
+2022-10-01,South-East,houses,191.0
+2022-11-01,South-East,houses,191.1
+2022-12-01,South-East,houses,189.2
+2023-01-01,South-East,houses,191.4
+2023-02-01,South-East,houses,190.8
+2023-03-01,South-East,houses,191.0
+2023-04-01,South-East,houses,192.0
+2023-05-01,South-East,houses,191.6
+2023-06-01,South-East,houses,194.8
+2023-07-01,South-East,houses,197.3
+2023-08-01,South-East,houses,197.1
+2023-09-01,South-East,houses,198.7
+2023-10-01,South-East,houses,200.3
+2023-11-01,South-East,houses,201.1
+2023-12-01,South-East,houses,202.0
+2024-01-01,South-East,houses,201.3
+2024-02-01,South-East,houses,201.4
+2024-03-01,South-East,houses,203.4
+2024-04-01,South-East,houses,204.7
+2024-05-01,South-East,houses,204.2
+2024-06-01,South-East,houses,206.7
+2024-07-01,South-East,houses,209.1
+2024-08-01,South-East,houses,212.7
+2024-09-01,South-East,houses,214.3
+2024-10-01,South-East,houses,216.0
+2024-11-01,South-East,houses,218.8
+2024-12-01,South-East,houses,218.7
+2025-01-01,South-East,houses,217.4
+2025-02-01,South-East,houses,217.3
+2025-03-01,South-East,houses,218.1
+2025-04-01,South-East,houses,218.8
+2025-05-01,South-East,houses,218.4
+2025-06-01,South-East,houses,221.9
+2025-07-01,South-East,houses,226.9
+2025-08-01,South-East,houses,229.4
+2025-09-01,South-East,houses,232.8
+2025-10-01,South-East,houses,233.3
+2025-11-01,South-East,houses,233.9
+2025-12-01,South-East,houses,235.5
+2026-01-01,South-East,houses,236.3
+2026-02-01,South-East,houses,237.2
+2026-03-01,South-East,houses,238.8
+2026-04-01,South-East,houses,238.7
+2026-05-01,South-East,houses,241.8
+2026-06-01,South-East,houses,243.3
+2026-07-01,South-East,houses,245.7
+2026-08-01,South-East,houses,248.8
+2026-09-01,South-East,houses,251.1
+2010-01-01,South-West,houses,125.6
+2010-02-01,South-West,houses,124.5
+2010-03-01,South-West,houses,124.7
+2010-04-01,South-West,houses,123.1
+2010-05-01,South-West,houses,121.3
+2010-06-01,South-West,houses,120.9
+2010-07-01,South-West,houses,119.9
+2010-08-01,South-West,houses,117.7
+2010-09-01,South-West,houses,114.0
+2010-10-01,South-West,houses,111.9
+2010-11-01,South-West,houses,110.0
+2010-12-01,South-West,houses,107.6
+2011-01-01,South-West,houses,105.7
+2011-02-01,South-West,houses,104.1
+2011-03-01,South-West,houses,102.2
+2011-04-01,South-West,houses,100.4
+2011-05-01,South-West,houses,99.7
+2011-06-01,South-West,houses,97.5
+2011-07-01,South-West,houses,96.1
+2011-08-01,South-West,houses,95.8
+2011-09-01,South-West,houses,94.6
+2011-10-01,South-West,houses,94.9
+2011-11-01,South-West,houses,93.5
+2011-12-01,South-West,houses,91.6
+2012-01-01,South-West,houses,91.1
+2012-02-01,South-West,houses,90.2
+2012-03-01,South-West,houses,88.7
+2012-04-01,South-West,houses,86.6
+2012-05-01,South-West,houses,85.3
+2012-06-01,South-West,houses,84.7
+2012-07-01,South-West,houses,84.6
+2012-08-01,South-West,houses,83.7
+2012-09-01,South-West,houses,84.3
+2012-10-01,South-West,houses,84.1
+2012-11-01,South-West,houses,83.5
+2012-12-01,South-West,houses,83.7
+2013-01-01,South-West,houses,83.7
+2013-02-01,South-West,houses,82.7
+2013-03-01,South-West,houses,81.1
+2013-04-01,South-West,houses,80.2
+2013-05-01,South-West,houses,78.4
+2013-06-01,South-West,houses,79.8
+2013-07-01,South-West,houses,79.9
+2013-08-01,South-West,houses,80.4
+2013-09-01,South-West,houses,81.6
+2013-10-01,South-West,houses,82.4
+2013-11-01,South-West,houses,82.6
+2013-12-01,South-West,houses,84.4
+2014-01-01,South-West,houses,84.5
+2014-02-01,South-West,houses,84.9
+2014-03-01,South-West,houses,84.9
+2014-04-01,South-West,houses,85.3
+2014-05-01,South-West,houses,85.2
+2014-06-01,South-West,houses,85.4
+2014-07-01,South-West,houses,87.4
+2014-08-01,South-West,houses,88.8
+2014-09-01,South-West,houses,89.9
+2014-10-01,South-West,houses,91.4
+2014-11-01,South-West,houses,92.5
+2014-12-01,South-West,houses,93.8
+2015-01-01,South-West,houses,94.0
+2015-02-01,South-West,houses,94.9
+2015-03-01,South-West,houses,95.5
+2015-04-01,South-West,houses,97.4
+2015-05-01,South-West,houses,98.7
+2015-06-01,South-West,houses,99.4
+2015-07-01,South-West,houses,100.0
+2015-08-01,South-West,houses,101.2
+2015-09-01,South-West,houses,102.8
+2015-10-01,South-West,houses,104.7
+2015-11-01,South-West,houses,105.6
+2015-12-01,South-West,houses,105.6
+2016-01-01,South-West,houses,108.0
+2016-02-01,South-West,houses,107.0
+2016-03-01,South-West,houses,107.9
+2016-04-01,South-West,houses,107.1
+2016-05-01,South-West,houses,108.4
+2016-06-01,South-West,houses,108.9
+2016-07-01,South-West,houses,111.7
+2016-08-01,South-West,houses,112.3
+2016-09-01,South-West,houses,114.2
+2016-10-01,South-West,houses,114.8
+2016-11-01,South-West,houses,117.1
+2016-12-01,South-West,houses,116.8
+2017-01-01,South-West,houses,117.9
+2017-02-01,South-West,houses,117.2
+2017-03-01,South-West,houses,118.9
+2017-04-01,South-West,houses,120.3
+2017-05-01,South-West,houses,122.0
+2017-06-01,South-West,houses,122.5
+2017-07-01,South-West,houses,126.0
+2017-08-01,South-West,houses,127.3
+2017-09-01,South-West,houses,128.9
+2017-10-01,South-West,houses,129.1
+2017-11-01,South-West,houses,131.4
+2017-12-01,South-West,houses,131.3
+2018-01-01,South-West,houses,133.0
+2018-02-01,South-West,houses,132.7
+2018-03-01,South-West,houses,132.8
+2018-04-01,South-West,houses,134.2
+2018-05-01,South-West,houses,136.7
+2018-06-01,South-West,houses,139.9
+2018-07-01,South-West,houses,140.6
+2018-08-01,South-West,houses,140.7
+2018-09-01,South-West,houses,141.4
+2018-10-01,South-West,houses,141.5
+2018-11-01,South-West,houses,141.9
+2018-12-01,South-West,houses,143.1
+2019-01-01,South-West,houses,143.0
+2019-02-01,South-West,houses,142.2
+2019-03-01,South-West,houses,142.4
+2019-04-01,South-West,houses,142.3
+2019-05-01,South-West,houses,142.5
+2019-06-01,South-West,houses,143.2
+2019-07-01,South-West,houses,144.2
+2019-08-01,South-West,houses,144.6
+2019-09-01,South-West,houses,144.7
+2019-10-01,South-West,houses,144.8
+2019-11-01,South-West,houses,145.5
+2019-12-01,South-West,houses,145.1
+2020-01-01,South-West,houses,146.6
+2020-02-01,South-West,houses,146.4
+2020-03-01,South-West,houses,146.6
+2020-04-01,South-West,houses,147.2
+2020-05-01,South-West,houses,149.2
+2020-06-01,South-West,houses,151.0
+2020-07-01,South-West,houses,150.7
+2020-08-01,South-West,houses,150.6
+2020-09-01,South-West,houses,149.6
+2020-10-01,South-West,houses,149.0
+2020-11-01,South-West,houses,149.9
+2020-12-01,South-West,houses,150.3
+2021-01-01,South-West,houses,152.4
+2021-02-01,South-West,houses,151.1
+2021-03-01,South-West,houses,149.9
+2021-04-01,South-West,houses,150.2
+2021-05-01,South-West,houses,150.6
+2021-06-01,South-West,houses,155.5
+2021-07-01,South-West,houses,158.5
+2021-08-01,South-West,houses,162.9
+2021-09-01,South-West,houses,166.8
+2021-10-01,South-West,houses,168.7
+2021-11-01,South-West,houses,171.0
+2021-12-01,South-West,houses,172.1
+2022-01-01,South-West,houses,172.9
+2022-02-01,South-West,houses,173.1
+2022-03-01,South-West,houses,173.7
+2022-04-01,South-West,houses,176.5
+2022-05-01,South-West,houses,176.8
+2022-06-01,South-West,houses,178.1
+2022-07-01,South-West,houses,179.1
+2022-08-01,South-West,houses,180.4
+2022-09-01,South-West,houses,182.2
+2022-10-01,South-West,houses,184.3
+2022-11-01,South-West,houses,185.5
+2022-12-01,South-West,houses,187.2
+2023-01-01,South-West,houses,186.3
+2023-02-01,South-West,houses,185.7
+2023-03-01,South-West,houses,185.8
+2023-04-01,South-West,houses,185.9
+2023-05-01,South-West,houses,184.1
+2023-06-01,South-West,houses,186.0
+2023-07-01,South-West,houses,188.1
+2023-08-01,South-West,houses,188.4
+2023-09-01,South-West,houses,191.5
+2023-10-01,South-West,houses,192.9
+2023-11-01,South-West,houses,192.7
+2023-12-01,South-West,houses,195.3
+2024-01-01,South-West,houses,196.4
+2024-02-01,South-West,houses,199.4
+2024-03-01,South-West,houses,200.8
+2024-04-01,South-West,houses,203.1
+2024-05-01,South-West,houses,203.7
+2024-06-01,South-West,houses,204.1
+2024-07-01,South-West,houses,206.0
+2024-08-01,South-West,houses,205.6
+2024-09-01,South-West,houses,208.4
+2024-10-01,South-West,houses,210.8
+2024-11-01,South-West,houses,215.3
+2024-12-01,South-West,houses,216.5
+2025-01-01,South-West,houses,218.0
+2025-02-01,South-West,houses,220.0
+2025-03-01,South-West,houses,220.7
+2025-04-01,South-West,houses,220.0
+2025-05-01,South-West,houses,220.1
+2025-06-01,South-West,houses,221.9
+2025-07-01,South-West,houses,222.6
+2025-08-01,South-West,houses,225.3
+2025-09-01,South-West,houses,227.9
+2025-10-01,South-West,houses,230.0
+2025-11-01,South-West,houses,232.0
+2025-12-01,South-West,houses,233.6
+2026-01-01,South-West,houses,232.6
+2026-02-01,South-West,houses,229.8
+2026-03-01,South-West,houses,228.5
+2026-04-01,South-West,houses,228.4
+2026-05-01,South-West,houses,228.4
+2026-06-01,South-West,houses,230.6
+2026-07-01,South-West,houses,232.3
+2026-08-01,South-West,houses,235.0
+2026-09-01,South-West,houses,235.9
+2010-01-01,West,houses,153.8
+2010-02-01,West,houses,151.5
+2010-03-01,West,houses,150.3
+2010-04-01,West,houses,151.5
+2010-05-01,West,houses,146.0
+2010-06-01,West,houses,146.7
+2010-07-01,West,houses,145.8
+2010-08-01,West,houses,143.6
+2010-09-01,West,houses,142.6
+2010-10-01,West,houses,139.0
+2010-11-01,West,houses,136.3
+2010-12-01,West,houses,133.4
+2011-01-01,West,houses,130.2
+2011-02-01,West,houses,125.8
+2011-03-01,West,houses,121.4
+2011-04-01,West,houses,123.7
+2011-05-01,West,houses,122.6
+2011-06-01,West,houses,120.9
+2011-07-01,West,houses,120.1
+2011-08-01,West,houses,117.9
+2011-09-01,West,houses,119.3
+2011-10-01,West,houses,116.8
+2011-11-01,West,houses,116.3
+2011-12-01,West,houses,114.5
+2012-01-01,West,houses,109.2
+2012-02-01,West,houses,107.7
+2012-03-01,West,houses,107.3
+2012-04-01,West,houses,104.4
+2012-05-01,West,houses,100.9
+2012-06-01,West,houses,101.6
+2012-07-01,West,houses,102.0
+2012-08-01,West,houses,99.9
+2012-09-01,West,houses,99.7
+2012-10-01,West,houses,98.6
+2012-11-01,West,houses,97.2
+2012-12-01,West,houses,96.1
+2013-01-01,West,houses,92.3
+2013-02-01,West,houses,91.3
+2013-03-01,West,houses,92.4
+2013-04-01,West,houses,93.9
+2013-05-01,West,houses,92.6
+2013-06-01,West,houses,94.8
+2013-07-01,West,houses,94.8
+2013-08-01,West,houses,94.7
+2013-09-01,West,houses,93.7
+2013-10-01,West,houses,94.1
+2013-11-01,West,houses,94.9
+2013-12-01,West,houses,94.4
+2014-01-01,West,houses,94.8
+2014-02-01,West,houses,93.6
+2014-03-01,West,houses,91.8
+2014-04-01,West,houses,93.5
+2014-05-01,West,houses,94.3
+2014-06-01,West,houses,95.1
+2014-07-01,West,houses,95.6
+2014-08-01,West,houses,96.6
+2014-09-01,West,houses,98.4
+2014-10-01,West,houses,99.3
+2014-11-01,West,houses,100.4
+2014-12-01,West,houses,98.6
+2015-01-01,West,houses,96.8
+2015-02-01,West,houses,95.7
+2015-03-01,West,houses,96.0
+2015-04-01,West,houses,96.9
+2015-05-01,West,houses,98.0
+2015-06-01,West,houses,100.5
+2015-07-01,West,houses,101.2
+2015-08-01,West,houses,101.6
+2015-09-01,West,houses,101.3
+2015-10-01,West,houses,103.0
+2015-11-01,West,houses,104.3
+2015-12-01,West,houses,104.8
+2016-01-01,West,houses,104.7
+2016-02-01,West,houses,106.2
+2016-03-01,West,houses,104.5
+2016-04-01,West,houses,107.0
+2016-05-01,West,houses,107.4
+2016-06-01,West,houses,110.2
+2016-07-01,West,houses,112.7
+2016-08-01,West,houses,114.5
+2016-09-01,West,houses,115.3
+2016-10-01,West,houses,116.8
+2016-11-01,West,houses,119.0
+2016-12-01,West,houses,120.1
+2017-01-01,West,houses,121.9
+2017-02-01,West,houses,123.3
+2017-03-01,West,houses,121.8
+2017-04-01,West,houses,123.9
+2017-05-01,West,houses,123.9
+2017-06-01,West,houses,125.8
+2017-07-01,West,houses,129.7
+2017-08-01,West,houses,132.0
+2017-09-01,West,houses,134.1
+2017-10-01,West,houses,135.8
+2017-11-01,West,houses,137.9
+2017-12-01,West,houses,140.4
+2018-01-01,West,houses,141.5
+2018-02-01,West,houses,141.7
+2018-03-01,West,houses,143.3
+2018-04-01,West,houses,144.6
+2018-05-01,West,houses,145.6
+2018-06-01,West,houses,147.6
+2018-07-01,West,houses,149.9
+2018-08-01,West,houses,150.5
+2018-09-01,West,houses,153.3
+2018-10-01,West,houses,154.2
+2018-11-01,West,houses,153.9
+2018-12-01,West,houses,155.5
+2019-01-01,West,houses,153.7
+2019-02-01,West,houses,154.1
+2019-03-01,West,houses,157.0
+2019-04-01,West,houses,158.5
+2019-05-01,West,houses,160.0
+2019-06-01,West,houses,160.3
+2019-07-01,West,houses,161.9
+2019-08-01,West,houses,162.7
+2019-09-01,West,houses,161.9
+2019-10-01,West,houses,162.5
+2019-11-01,West,houses,162.4
+2019-12-01,West,houses,162.8
+2020-01-01,West,houses,162.7
+2020-02-01,West,houses,163.2
+2020-03-01,West,houses,165.0
+2020-04-01,West,houses,166.2
+2020-05-01,West,houses,166.9
+2020-06-01,West,houses,166.6
+2020-07-01,West,houses,164.9
+2020-08-01,West,houses,164.3
+2020-09-01,West,houses,163.2
+2020-10-01,West,houses,165.8
+2020-11-01,West,houses,167.6
+2020-12-01,West,houses,169.9
+2021-01-01,West,houses,171.5
+2021-02-01,West,houses,171.9
+2021-03-01,West,houses,172.5
+2021-04-01,West,houses,173.7
+2021-05-01,West,houses,175.4
+2021-06-01,West,houses,174.9
+2021-07-01,West,houses,178.8
+2021-08-01,West,houses,182.3
+2021-09-01,West,houses,185.8
+2021-10-01,West,houses,188.2
+2021-11-01,West,houses,190.1
+2021-12-01,West,houses,193.6
+2022-01-01,West,houses,199.8
+2022-02-01,West,houses,200.5
+2022-03-01,West,houses,203.6
+2022-04-01,West,houses,203.0
+2022-05-01,West,houses,206.0
+2022-06-01,West,houses,208.7
+2022-07-01,West,houses,212.0
+2022-08-01,West,houses,215.5
+2022-09-01,West,houses,216.6
+2022-10-01,West,houses,217.5
+2022-11-01,West,houses,219.0
+2022-12-01,West,houses,221.7
+2023-01-01,West,houses,219.5
+2023-02-01,West,houses,217.3
+2023-03-01,West,houses,214.7
+2023-04-01,West,houses,215.0
+2023-05-01,West,houses,216.9
+2023-06-01,West,houses,217.8
+2023-07-01,West,houses,219.7
+2023-08-01,West,houses,220.7
+2023-09-01,West,houses,220.8
+2023-10-01,West,houses,225.1
+2023-11-01,West,houses,227.4
+2023-12-01,West,houses,228.5
+2024-01-01,West,houses,230.0
+2024-02-01,West,houses,229.1
+2024-03-01,West,houses,227.9
+2024-04-01,West,houses,229.6
+2024-05-01,West,houses,232.4
+2024-06-01,West,houses,235.7
+2024-07-01,West,houses,239.0
+2024-08-01,West,houses,243.6
+2024-09-01,West,houses,247.5
+2024-10-01,West,houses,249.4
+2024-11-01,West,houses,251.8
+2024-12-01,West,houses,254.2
+2025-01-01,West,houses,254.6
+2025-02-01,West,houses,253.8
+2025-03-01,West,houses,253.4
+2025-04-01,West,houses,253.7
+2025-05-01,West,houses,255.0
+2025-06-01,West,houses,257.1
+2025-07-01,West,houses,257.8
+2025-08-01,West,houses,261.4
+2025-09-01,West,houses,262.5
+2025-10-01,West,houses,264.0
+2025-11-01,West,houses,269.4
+2025-12-01,West,houses,269.3
+2026-01-01,West,houses,270.3
+2026-02-01,West,houses,267.7
+2026-03-01,West,houses,267.0
+2026-04-01,West,houses,267.7
+2026-05-01,West,houses,268.1
+2026-06-01,West,houses,266.3
+2026-07-01,West,houses,269.8
+2026-08-01,West,houses,274.2
+2026-09-01,West,houses,278.5
